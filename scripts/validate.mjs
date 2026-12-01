@@ -3,7 +3,7 @@
 import { CONFIG, readJSON } from "./lib.mjs";
 const errors = [], warnings = [];
 const inRange = (v, lo, hi) => Number.isFinite(v) && v >= lo && v <= hi;
-const files = (process.argv[2] ? [process.argv[2]] : ["fuel", "trains", "flights"]);
+const files = (process.argv[2] ? [process.argv[2]] : ["fuel", "trains", "flights", "tolls", "trend"]);
 
 if (files.includes("fuel")) {
   const f = readJSON("data/fuel.json");
@@ -43,6 +43,26 @@ if (files.includes("flights")) {
     if (!/^https:\/\//.test(o.sourceUrl || "")) errors.push(`flights: ${o.origin}→${o.dest} senza URL della fonte`);
     if (o.method === "web-research" && !o.evidence) errors.push(`flights: ${o.origin}→${o.dest} ricerca web senza evidenza`);
   }
+}
+if (files.includes("tolls")) {
+  const t = readJSON("data/tolls.json");
+  if (!t) errors.push("tolls.json mancante o non valido");
+  else for (const [k, r] of Object.entries(t.routes || {})) {
+    if (!CONFIG.destinations[k]) errors.push(`tolls: destinazione sconosciuta ${k}`);
+    for (const s of r.segments || []) {
+      if (!inRange(s.priceEUR, 0.1, 300)) errors.push(`tolls: ${k} tratta ${s.from}→${s.to} prezzo ${s.priceEUR} fuori intervallo`);
+      if (!/^https:\/\//.test(s.url || "") || !s.evidence) errors.push(`tolls: ${k} tratta ${s.from}→${s.to} senza URL o evidenza`);
+    }
+    for (const v of r.vignettes || []) {
+      if (!inRange(v.priceEUR, 1, 500)) errors.push(`tolls: ${k} vignetta ${v.country} prezzo ${v.priceEUR} fuori intervallo`);
+      if (!/^https:\/\//.test(v.url || "") || !v.evidence) errors.push(`tolls: ${k} vignetta ${v.country} senza URL o evidenza`);
+    }
+    if (r.complete && r.checkedAt && Date.now() - Date.parse(r.checkedAt) > 45 * 864e5) warnings.push(`tolls: ${k} verificato più di 45 giorni fa`);
+  }
+}
+if (files.includes("trend")) {
+  const tr = readJSON("data/flights-trend.json");
+  if (tr) for (const [k, r] of Object.entries(tr.routes || {})) if (!inRange(r.current, 5, 3000)) errors.push(`trend: ${k} prezzo ${r.current} fuori intervallo`);
 }
 warnings.forEach((w) => console.log("AVVISO  " + w));
 errors.forEach((e) => console.log("ERRORE  " + e));

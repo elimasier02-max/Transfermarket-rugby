@@ -17,5 +17,7 @@ Sei l'Agente NOME della squadra RovigoGo. Lavori in autonomia, senza utente pres
 |---|---|---|---|
 | RovigoGo · Agente Treni | Treni | treni.md | 04:17 |
 | RovigoGo · Agente Voli | Voli | voli.md | 04:43 |
+| RovigoGo · Agente Tracker Voli | Tracker Voli | tracker-voli.md | 05:19 |
+| RovigoGo · Agente Pedaggi | Pedaggi | pedaggi.md | lunedì 06:11 |
 | RovigoGo · Agente Carburanti | Carburanti | carburanti.md | 09:37 |
 | RovigoGo · Agente Supervisore | Supervisore | supervisore.md | 10:23 |

@@ -1,0 +1,1878 @@
+{
+ "updatedAt": "2026-12-01T15:12:49.612Z",
+ "basedOn": "2026-12-01T14:53:41.300Z",
+ "previousSnapshot": null,
+ "routes": {
+  "VCE|Madrid|2026-12-04": {
+   "current": 139.98,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 139.98,
+   "max": 139.98,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 139.98
+    }
+   ]
+  },
+  "VCE|London|2026-12-04": {
+   "current": 87.98,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 87.98,
+   "max": 87.98,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 87.98
+    }
+   ]
+  },
+  "VCE|Copenhagen|2026-12-04": {
+   "current": 152.98,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 152.98,
+   "max": 152.98,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 152.98
+    }
+   ]
+  },
+  "VCE|Barcelona|2026-12-04": {
+   "current": 230.98,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 230.98,
+   "max": 230.98,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 230.98
+    }
+   ]
+  },
+  "TSF|Warsaw|2026-12-04": {
+   "current": 106.87,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 106.87,
+   "max": 106.87,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 106.87
+    }
+   ]
+  },
+  "TSF|Paris|2026-12-04": {
+   "current": 136.56,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 136.56,
+   "max": 136.56,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 136.56
+    }
+   ]
+  },
+  "TSF|Berlin|2026-12-04": {
+   "current": 144.36,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 144.36,
+   "max": 144.36,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 144.36
+    }
+   ]
+  },
+  "TSF|Prague|2026-12-04": {
+   "current": 210.12,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 210.12,
+   "max": 210.12,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 210.12
+    }
+   ]
+  },
+  "TSF|Vienna|2026-12-04": {
+   "current": 188.58,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 188.58,
+   "max": 188.58,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 188.58
+    }
+   ]
+  },
+  "TSF|Budapest|2026-12-04": {
+   "current": 181.95,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 181.95,
+   "max": 181.95,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 181.95
+    }
+   ]
+  },
+  "BLQ|Warsaw|2026-12-04": {
+   "current": 117.99,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 117.99,
+   "max": 117.99,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 117.99
+    }
+   ]
+  },
+  "BLQ|Budapest|2026-12-04": {
+   "current": 126.87,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 126.87,
+   "max": 126.87,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 126.87
+    }
+   ]
+  },
+  "BLQ|Madrid|2026-12-04": {
+   "current": 231.26,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 231.26,
+   "max": 231.26,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 231.26
+    }
+   ]
+  },
+  "BLQ|Paris|2026-12-04": {
+   "current": 205.11,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 205.11,
+   "max": 205.11,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 205.11
+    }
+   ]
+  },
+  "BLQ|Barcelona|2026-12-04": {
+   "current": 235.98,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 235.98,
+   "max": 235.98,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 235.98
+    }
+   ]
+  },
+  "BLQ|London|2026-12-04": {
+   "current": 220.27,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 220.27,
+   "max": 220.27,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 220.27
+    }
+   ]
+  },
+  "BLQ|Vienna|2026-12-04": {
+   "current": 280.98,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 280.98,
+   "max": 280.98,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 280.98
+    }
+   ]
+  },
+  "VCE|London|2026-12-11": {
+   "current": 57.98,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 57.98,
+   "max": 57.98,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 57.98
+    }
+   ]
+  },
+  "VCE|Copenhagen|2026-12-11": {
+   "current": 101.18,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 101.18,
+   "max": 101.18,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 101.18
+    }
+   ]
+  },
+  "VCE|Barcelona|2026-12-11": {
+   "current": 65.91,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 65.91,
+   "max": 65.91,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 65.91
+    }
+   ]
+  },
+  "VCE|Madrid|2026-12-11": {
+   "current": 99.58,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 99.58,
+   "max": 99.58,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 99.58
+    }
+   ]
+  },
+  "TSF|Prague|2026-12-11": {
+   "current": 68.5,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 68.5,
+   "max": 68.5,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 68.5
+    }
+   ]
+  },
+  "TSF|Warsaw|2026-12-11": {
+   "current": 44.98,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 44.98,
+   "max": 44.98,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 44.98
+    }
+   ]
+  },
+  "TSF|Paris|2026-12-11": {
+   "current": 60.8,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 60.8,
+   "max": 60.8,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 60.8
+    }
+   ]
+  },
+  "TSF|Budapest|2026-12-11": {
+   "current": 84.98,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 84.98,
+   "max": 84.98,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 84.98
+    }
+   ]
+  },
+  "TSF|Vienna|2026-12-11": {
+   "current": 163.12,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 163.12,
+   "max": 163.12,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 163.12
+    }
+   ]
+  },
+  "TSF|Berlin|2026-12-11": {
+   "current": 103.68,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 103.68,
+   "max": 103.68,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 103.68
+    }
+   ]
+  },
+  "BLQ|Barcelona|2026-12-11": {
+   "current": 107.98,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 107.98,
+   "max": 107.98,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 107.98
+    }
+   ]
+  },
+  "BLQ|Warsaw|2026-12-11": {
+   "current": 73.58,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 73.58,
+   "max": 73.58,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 73.58
+    }
+   ]
+  },
+  "BLQ|Paris|2026-12-11": {
+   "current": 109.8,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 109.8,
+   "max": 109.8,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 109.8
+    }
+   ]
+  },
+  "BLQ|Madrid|2026-12-11": {
+   "current": 131.45,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 131.45,
+   "max": 131.45,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 131.45
+    }
+   ]
+  },
+  "BLQ|London|2026-12-11": {
+   "current": 131.5,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 131.5,
+   "max": 131.5,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 131.5
+    }
+   ]
+  },
+  "BLQ|Budapest|2026-12-11": {
+   "current": 119.61,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 119.61,
+   "max": 119.61,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 119.61
+    }
+   ]
+  },
+  "BLQ|Vienna|2026-12-11": {
+   "current": 114.98,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 114.98,
+   "max": 114.98,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 114.98
+    }
+   ]
+  },
+  "VCE|London|2026-12-18": {
+   "current": 102.98,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 102.98,
+   "max": 102.98,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 102.98
+    }
+   ]
+  },
+  "VCE|Copenhagen|2026-12-18": {
+   "current": 190.98,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 190.98,
+   "max": 190.98,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 190.98
+    }
+   ]
+  },
+  "VCE|Barcelona|2026-12-18": {
+   "current": 95.98,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 95.98,
+   "max": 95.98,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 95.98
+    }
+   ]
+  },
+  "VCE|Madrid|2026-12-18": {
+   "current": 71.22,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 71.22,
+   "max": 71.22,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 71.22
+    }
+   ]
+  },
+  "TSF|Berlin|2026-12-18": {
+   "current": 122.12,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 122.12,
+   "max": 122.12,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 122.12
+    }
+   ]
+  },
+  "TSF|Paris|2026-12-18": {
+   "current": 141.98,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 141.98,
+   "max": 141.98,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 141.98
+    }
+   ]
+  },
+  "TSF|Warsaw|2026-12-18": {
+   "current": 38.98,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 38.98,
+   "max": 38.98,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 38.98
+    }
+   ]
+  },
+  "TSF|Prague|2026-12-18": {
+   "current": 77.58,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 77.58,
+   "max": 77.58,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 77.58
+    }
+   ]
+  },
+  "TSF|Vienna|2026-12-18": {
+   "current": 120.73,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 120.73,
+   "max": 120.73,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 120.73
+    }
+   ]
+  },
+  "TSF|Budapest|2026-12-18": {
+   "current": 114.66,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 114.66,
+   "max": 114.66,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 114.66
+    }
+   ]
+  },
+  "BLQ|London|2026-12-18": {
+   "current": 105.98,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 105.98,
+   "max": 105.98,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 105.98
+    }
+   ]
+  },
+  "BLQ|Vienna|2026-12-18": {
+   "current": 88.98,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 88.98,
+   "max": 88.98,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 88.98
+    }
+   ]
+  },
+  "BLQ|Paris|2026-12-18": {
+   "current": 173.58,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 173.58,
+   "max": 173.58,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 173.58
+    }
+   ]
+  },
+  "BLQ|Barcelona|2026-12-18": {
+   "current": 171.12,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 171.12,
+   "max": 171.12,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 171.12
+    }
+   ]
+  },
+  "BLQ|Warsaw|2026-12-18": {
+   "current": 97.11,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 97.11,
+   "max": 97.11,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 97.11
+    }
+   ]
+  },
+  "BLQ|Budapest|2026-12-18": {
+   "current": 111.9,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 111.9,
+   "max": 111.9,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 111.9
+    }
+   ]
+  },
+  "BLQ|Madrid|2026-12-18": {
+   "current": 238.98,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 238.98,
+   "max": 238.98,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 238.98
+    }
+   ]
+  },
+  "VCE|Madrid|2027-01-01": {
+   "current": 212.7,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 212.7,
+   "max": 212.7,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 212.7
+    }
+   ]
+  },
+  "VCE|Barcelona|2027-01-01": {
+   "current": 174.73,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 174.73,
+   "max": 174.73,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 174.73
+    }
+   ]
+  },
+  "VCE|London|2027-01-01": {
+   "current": 146.53,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 146.53,
+   "max": 146.53,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 146.53
+    }
+   ]
+  },
+  "VCE|Copenhagen|2027-01-01": {
+   "current": 235.5,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 235.5,
+   "max": 235.5,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 235.5
+    }
+   ]
+  },
+  "TSF|Vienna|2027-01-01": {
+   "current": 194.73,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 194.73,
+   "max": 194.73,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 194.73
+    }
+   ]
+  },
+  "TSF|Budapest|2027-01-01": {
+   "current": 162.7,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 162.7,
+   "max": 162.7,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 162.7
+    }
+   ]
+  },
+  "TSF|Warsaw|2027-01-01": {
+   "current": 123.51,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 123.51,
+   "max": 123.51,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 123.51
+    }
+   ]
+  },
+  "TSF|Prague|2027-01-01": {
+   "current": 129.98,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 129.98,
+   "max": 129.98,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 129.98
+    }
+   ]
+  },
+  "TSF|Paris|2027-01-01": {
+   "current": 220.94,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 220.94,
+   "max": 220.94,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 220.94
+    }
+   ]
+  },
+  "TSF|Berlin|2027-01-01": {
+   "current": 211.66,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 211.66,
+   "max": 211.66,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 211.66
+    }
+   ]
+  },
+  "BLQ|Budapest|2027-01-01": {
+   "current": 188.98,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 188.98,
+   "max": 188.98,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 188.98
+    }
+   ]
+  },
+  "BLQ|Warsaw|2027-01-01": {
+   "current": 149.98,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 149.98,
+   "max": 149.98,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 149.98
+    }
+   ]
+  },
+  "BLQ|Barcelona|2027-01-01": {
+   "current": 215.98,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 215.98,
+   "max": 215.98,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 215.98
+    }
+   ]
+  },
+  "BLQ|Vienna|2027-01-01": {
+   "current": 180.98,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 180.98,
+   "max": 180.98,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 180.98
+    }
+   ]
+  },
+  "BLQ|Madrid|2027-01-01": {
+   "current": 282.39,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 282.39,
+   "max": 282.39,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 282.39
+    }
+   ]
+  },
+  "BLQ|Paris|2027-01-01": {
+   "current": 312.98,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 312.98,
+   "max": 312.98,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 312.98
+    }
+   ]
+  },
+  "BLQ|London|2027-01-01": {
+   "current": 223.93,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 223.93,
+   "max": 223.93,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 223.93
+    }
+   ]
+  },
+  "VCE|London|2027-01-08": {
+   "current": 39.98,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 39.98,
+   "max": 39.98,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 39.98
+    }
+   ]
+  },
+  "VCE|Madrid|2027-01-08": {
+   "current": 86.98,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 86.98,
+   "max": 86.98,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 86.98
+    }
+   ]
+  },
+  "VCE|Barcelona|2027-01-08": {
+   "current": 75.5,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 75.5,
+   "max": 75.5,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 75.5
+    }
+   ]
+  },
+  "VCE|Copenhagen|2027-01-08": {
+   "current": 73.98,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 73.98,
+   "max": 73.98,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 73.98
+    }
+   ]
+  },
+  "TSF|Prague|2027-01-08": {
+   "current": 91.98,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 91.98,
+   "max": 91.98,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 91.98
+    }
+   ]
+  },
+  "TSF|Vienna|2027-01-08": {
+   "current": 69.75,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 69.75,
+   "max": 69.75,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 69.75
+    }
+   ]
+  },
+  "TSF|Warsaw|2027-01-08": {
+   "current": 32.52,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 32.52,
+   "max": 32.52,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 32.52
+    }
+   ]
+  },
+  "TSF|Budapest|2027-01-08": {
+   "current": 72.98,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 72.98,
+   "max": 72.98,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 72.98
+    }
+   ]
+  },
+  "TSF|Paris|2027-01-08": {
+   "current": 68.98,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 68.98,
+   "max": 68.98,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 68.98
+    }
+   ]
+  },
+  "TSF|Berlin|2027-01-08": {
+   "current": 88.76,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 88.76,
+   "max": 88.76,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 88.76
+    }
+   ]
+  },
+  "BLQ|Madrid|2027-01-08": {
+   "current": 125.57,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 125.57,
+   "max": 125.57,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 125.57
+    }
+   ]
+  },
+  "BLQ|Warsaw|2027-01-08": {
+   "current": 64.97,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 64.97,
+   "max": 64.97,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 64.97
+    }
+   ]
+  },
+  "BLQ|Barcelona|2027-01-08": {
+   "current": 106.96,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 106.96,
+   "max": 106.96,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 106.96
+    }
+   ]
+  },
+  "BLQ|London|2027-01-08": {
+   "current": 97.94,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 97.94,
+   "max": 97.94,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 97.94
+    }
+   ]
+  },
+  "VCE|London|2027-01-15": {
+   "current": 36.98,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 36.98,
+   "max": 36.98,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 36.98
+    }
+   ]
+  },
+  "VCE|Madrid|2027-01-15": {
+   "current": 43.98,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 43.98,
+   "max": 43.98,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 43.98
+    }
+   ]
+  },
+  "VCE|Copenhagen|2027-01-15": {
+   "current": 70.18,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 70.18,
+   "max": 70.18,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 70.18
+    }
+   ]
+  },
+  "VCE|Barcelona|2027-01-15": {
+   "current": 57.98,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 57.98,
+   "max": 57.98,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 57.98
+    }
+   ]
+  },
+  "TSF|Warsaw|2027-01-15": {
+   "current": 72.36,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 72.36,
+   "max": 72.36,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 72.36
+    }
+   ]
+  },
+  "TSF|Vienna|2027-01-15": {
+   "current": 88.23,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 88.23,
+   "max": 88.23,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 88.23
+    }
+   ]
+  },
+  "TSF|Budapest|2027-01-15": {
+   "current": 55.72,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 55.72,
+   "max": 55.72,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 55.72
+    }
+   ]
+  },
+  "TSF|Paris|2027-01-15": {
+   "current": 49.06,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 49.06,
+   "max": 49.06,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 49.06
+    }
+   ]
+  },
+  "TSF|Prague|2027-01-15": {
+   "current": 116.98,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 116.98,
+   "max": 116.98,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 116.98
+    }
+   ]
+  },
+  "TSF|Berlin|2027-01-15": {
+   "current": 64.16,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 64.16,
+   "max": 64.16,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 64.16
+    }
+   ]
+  },
+  "BLQ|Warsaw|2027-01-15": {
+   "current": 41.48,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 41.48,
+   "max": 41.48,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 41.48
+    }
+   ]
+  },
+  "BLQ|Barcelona|2027-01-15": {
+   "current": 84.98,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 84.98,
+   "max": 84.98,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 84.98
+    }
+   ]
+  },
+  "BLQ|Madrid|2027-01-15": {
+   "current": 90.98,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 90.98,
+   "max": 90.98,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 90.98
+    }
+   ]
+  },
+  "BLQ|London|2027-01-15": {
+   "current": 92.02,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 92.02,
+   "max": 92.02,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 92.02
+    }
+   ]
+  },
+  "VCE|Madrid|2027-01-22": {
+   "current": 61.98,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 61.98,
+   "max": 61.98,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 61.98
+    }
+   ]
+  },
+  "VCE|London|2027-01-22": {
+   "current": 42.04,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 42.04,
+   "max": 42.04,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 42.04
+    }
+   ]
+  },
+  "VCE|Barcelona|2027-01-22": {
+   "current": 76.98,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 76.98,
+   "max": 76.98,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 76.98
+    }
+   ]
+  },
+  "VCE|Copenhagen|2027-01-22": {
+   "current": 77.98,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 77.98,
+   "max": 77.98,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 77.98
+    }
+   ]
+  },
+  "TSF|Warsaw|2027-01-22": {
+   "current": 32.27,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 32.27,
+   "max": 32.27,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 32.27
+    }
+   ]
+  },
+  "TSF|Prague|2027-01-22": {
+   "current": 98.05,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 98.05,
+   "max": 98.05,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 98.05
+    }
+   ]
+  },
+  "TSF|Paris|2027-01-22": {
+   "current": 34.98,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 34.98,
+   "max": 34.98,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 34.98
+    }
+   ]
+  },
+  "TSF|Vienna|2027-01-22": {
+   "current": 66.08,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 66.08,
+   "max": 66.08,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 66.08
+    }
+   ]
+  },
+  "TSF|Budapest|2027-01-22": {
+   "current": 55.98,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 55.98,
+   "max": 55.98,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 55.98
+    }
+   ]
+  },
+  "TSF|Berlin|2027-01-22": {
+   "current": 71.66,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 71.66,
+   "max": 71.66,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 71.66
+    }
+   ]
+  },
+  "BLQ|Warsaw|2027-01-22": {
+   "current": 38.98,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 38.98,
+   "max": 38.98,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 38.98
+    }
+   ]
+  },
+  "BLQ|Barcelona|2027-01-22": {
+   "current": 102.97,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 102.97,
+   "max": 102.97,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 102.97
+    }
+   ]
+  },
+  "BLQ|London|2027-01-22": {
+   "current": 77.38,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 77.38,
+   "max": 77.38,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 77.38
+    }
+   ]
+  },
+  "BLQ|Madrid|2027-01-22": {
+   "current": 118.09,
+   "previous": null,
+   "changePct": null,
+   "trend": "nuovo",
+   "min": 118.09,
+   "max": 118.09,
+   "days": 1,
+   "firstSeen": "2026-12-01",
+   "isLowest": false,
+   "series": [
+    {
+     "date": "2026-12-01",
+     "price": 118.09
+    }
+   ]
+  }
+ },
+ "alerts": []
+}
