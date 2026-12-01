@@ -1,5 +1,5 @@
 # Agente Pedaggi (una volta alla settimana)
-Obiettivo: pedaggio **esatto** in auto (classe A) da Rovigo verso ogni destinazione, solo andata, più le vignette estere.
+Obiettivo: pedaggio **esatto** in auto (classe A) da Rovigo verso ogni destinazione, andata e ritorno, più le vignette estere.
 
 1. Per ogni destinazione (al massimo 5 per esecuzione, partendo da quelle mai verificate o verificate da più tempo):
    - individua il percorso autostradale più comune da Rovigo (casello Rovigo, A13) verso la destinazione;
