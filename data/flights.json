@@ -1,0 +1,3304 @@
+{
+ "updatedAt": "2026-12-01T14:53:41.300Z",
+ "weekends": [
+  {
+   "out": "2026-12-04",
+   "ret": "2026-12-06"
+  },
+  {
+   "out": "2026-12-11",
+   "ret": "2026-12-13"
+  },
+  {
+   "out": "2026-12-18",
+   "ret": "2026-12-20"
+  },
+  {
+   "out": "2026-12-25",
+   "ret": "2026-12-27"
+  },
+  {
+   "out": "2027-01-01",
+   "ret": "2027-01-03"
+  },
+  {
+   "out": "2027-01-08",
+   "ret": "2027-01-10"
+  },
+  {
+   "out": "2027-01-15",
+   "ret": "2027-01-17"
+  },
+  {
+   "out": "2027-01-22",
+   "ret": "2027-01-24"
+  }
+ ],
+ "offers": [
+  {
+   "dest": "Madrid",
+   "origin": "VCE",
+   "destAirport": "MAD",
+   "destAirportName": "Madrid",
+   "weekend": "2026-12-04",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-04T06:15:00",
+    "arrival": "2026-12-04T08:55:00",
+    "flight": "FR1207",
+    "price": 37.99
+   },
+   "ret": {
+    "date": "2026-12-06T09:40:00",
+    "arrival": "2026-12-06T12:10:00",
+    "flight": "FR1206",
+    "price": 101.99
+   },
+   "pricePerPerson": 139.98,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-04&dateIn=2026-12-06&isReturn=true&originIata=VCE&destinationIata=MAD",
+   "foundAt": "2026-12-01T14:53:43.123Z"
+  },
+  {
+   "dest": "London",
+   "origin": "VCE",
+   "destAirport": "LTN",
+   "destAirportName": "Londra (Luton)",
+   "weekend": "2026-12-04",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-04T19:00:00",
+    "arrival": "2026-12-04T20:10:00",
+    "flight": "FR742",
+    "price": 68.99
+   },
+   "ret": {
+    "date": "2026-12-06T07:25:00",
+    "arrival": "2026-12-06T10:35:00",
+    "flight": "FR524",
+    "price": 18.99
+   },
+   "pricePerPerson": 87.98,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-04&dateIn=2026-12-06&isReturn=true&originIata=VCE&destinationIata=LTN",
+   "foundAt": "2026-12-01T14:53:43.945Z"
+  },
+  {
+   "dest": "London",
+   "origin": "VCE",
+   "destAirport": "STN",
+   "destAirportName": "Londra (Stansted)",
+   "weekend": "2026-12-04",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-04T16:45:00",
+    "arrival": "2026-12-04T18:00:00",
+    "flight": "FR793",
+    "price": 78.74
+   },
+   "ret": {
+    "date": "2026-12-06T06:50:00",
+    "arrival": "2026-12-06T09:55:00",
+    "flight": "FR798",
+    "price": 20.29
+   },
+   "pricePerPerson": 99.03,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-04&dateIn=2026-12-06&isReturn=true&originIata=VCE&destinationIata=STN",
+   "foundAt": "2026-12-01T14:53:44.768Z"
+  },
+  {
+   "dest": "Warsaw",
+   "origin": "VCE",
+   "destAirport": "WAW",
+   "destAirportName": "Varsavia (Chopin)",
+   "weekend": "2026-12-04",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-04T06:05:00",
+    "arrival": "2026-12-04T08:05:00",
+    "flight": "FR550",
+    "price": 86.79
+   },
+   "ret": null,
+   "pricePerPerson": null,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-04&dateIn=2026-12-06&isReturn=true&originIata=VCE&destinationIata=WAW",
+   "foundAt": "2026-12-01T14:53:45.586Z"
+  },
+  {
+   "dest": "Copenhagen",
+   "origin": "VCE",
+   "destAirport": "CPH",
+   "destAirportName": "Copenaghen",
+   "weekend": "2026-12-04",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-04T22:10:00",
+    "arrival": "2026-12-05T00:20:00",
+    "flight": "FR782",
+    "price": 107.99
+   },
+   "ret": {
+    "date": "2026-12-06T13:05:00",
+    "arrival": "2026-12-06T15:15:00",
+    "flight": "FR783",
+    "price": 44.99
+   },
+   "pricePerPerson": 152.98,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-04&dateIn=2026-12-06&isReturn=true&originIata=VCE&destinationIata=CPH",
+   "foundAt": "2026-12-01T14:53:46.412Z"
+  },
+  {
+   "dest": "Barcelona",
+   "origin": "VCE",
+   "destAirport": "BCN",
+   "destAirportName": "Barcellona El Prat",
+   "weekend": "2026-12-04",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-04T11:20:00",
+    "arrival": "2026-12-04T13:15:00",
+    "flight": "FR776",
+    "price": 180.99
+   },
+   "ret": {
+    "date": "2026-12-06T08:30:00",
+    "arrival": "2026-12-06T10:25:00",
+    "flight": "FR878",
+    "price": 49.99
+   },
+   "pricePerPerson": 230.98,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-04&dateIn=2026-12-06&isReturn=true&originIata=VCE&destinationIata=BCN",
+   "foundAt": "2026-12-01T14:53:47.233Z"
+  },
+  {
+   "dest": "Warsaw",
+   "origin": "TSF",
+   "destAirport": "WMI",
+   "destAirportName": "Varsavia (Modlin)",
+   "weekend": "2026-12-04",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-04T16:20:00",
+    "arrival": "2026-12-04T18:05:00",
+    "flight": "FR1461",
+    "price": 89.27
+   },
+   "ret": {
+    "date": "2026-12-06T11:05:00",
+    "arrival": "2026-12-06T13:00:00",
+    "flight": "FR1460",
+    "price": 17.6
+   },
+   "pricePerPerson": 106.87,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-04&dateIn=2026-12-06&isReturn=true&originIata=TSF&destinationIata=WMI",
+   "foundAt": "2026-12-01T14:53:48.950Z"
+  },
+  {
+   "dest": "Paris",
+   "origin": "TSF",
+   "destAirport": "BVA",
+   "destAirportName": "Parigi (Beauvais)",
+   "weekend": "2026-12-04",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-04T13:10:00",
+    "arrival": "2026-12-04T15:05:00",
+    "flight": "FR1539",
+    "price": 115.99
+   },
+   "ret": {
+    "date": "2026-12-06T10:10:00",
+    "arrival": "2026-12-06T11:45:00",
+    "flight": "FR1540",
+    "price": 20.57
+   },
+   "pricePerPerson": 136.56,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-04&dateIn=2026-12-06&isReturn=true&originIata=TSF&destinationIata=BVA",
+   "foundAt": "2026-12-01T14:53:49.774Z"
+  },
+  {
+   "dest": "Berlin",
+   "origin": "TSF",
+   "destAirport": "BER",
+   "destAirportName": "Berlino Brandeburgo",
+   "weekend": "2026-12-04",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-04T18:10:00",
+    "arrival": "2026-12-04T19:45:00",
+    "flight": "FR9165",
+    "price": 122.99
+   },
+   "ret": {
+    "date": "2026-12-06T19:40:00",
+    "arrival": "2026-12-06T21:15:00",
+    "flight": "FR9164",
+    "price": 21.37
+   },
+   "pricePerPerson": 144.36,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-04&dateIn=2026-12-06&isReturn=true&originIata=TSF&destinationIata=BER",
+   "foundAt": "2026-12-01T14:53:50.599Z"
+  },
+  {
+   "dest": "Prague",
+   "origin": "TSF",
+   "destAirport": "PRG",
+   "destAirportName": "Praga",
+   "weekend": "2026-12-04",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-04T19:45:00",
+    "arrival": "2026-12-04T21:05:00",
+    "flight": "FR1531",
+    "price": 145.13
+   },
+   "ret": {
+    "date": "2026-12-06T17:55:00",
+    "arrival": "2026-12-06T19:15:00",
+    "flight": "FR1530",
+    "price": 64.99
+   },
+   "pricePerPerson": 210.12,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-04&dateIn=2026-12-06&isReturn=true&originIata=TSF&destinationIata=PRG",
+   "foundAt": "2026-12-01T14:53:51.466Z"
+  },
+  {
+   "dest": "Vienna",
+   "origin": "TSF",
+   "destAirport": "VIE",
+   "destAirportName": "Vienna",
+   "weekend": "2026-12-04",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-04T08:40:00",
+    "arrival": "2026-12-04T09:55:00",
+    "flight": "FR50",
+    "price": 148.99
+   },
+   "ret": {
+    "date": "2026-12-06T20:05:00",
+    "arrival": "2026-12-06T21:20:00",
+    "flight": "FR51",
+    "price": 39.59
+   },
+   "pricePerPerson": 188.58,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-04&dateIn=2026-12-06&isReturn=true&originIata=TSF&destinationIata=VIE",
+   "foundAt": "2026-12-01T14:53:52.287Z"
+  },
+  {
+   "dest": "Budapest",
+   "origin": "TSF",
+   "destAirport": "BUD",
+   "destAirportName": "Budapest",
+   "weekend": "2026-12-04",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-04T20:30:00",
+    "arrival": "2026-12-04T21:50:00",
+    "flight": "FR4306",
+    "price": 156.96
+   },
+   "ret": {
+    "date": "2026-12-06T15:35:00",
+    "arrival": "2026-12-06T17:00:00",
+    "flight": "FR4305",
+    "price": 24.99
+   },
+   "pricePerPerson": 181.95,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-04&dateIn=2026-12-06&isReturn=true&originIata=TSF&destinationIata=BUD",
+   "foundAt": "2026-12-01T14:53:53.109Z"
+  },
+  {
+   "dest": "Warsaw",
+   "origin": "BLQ",
+   "destAirport": "WAW",
+   "destAirportName": "Varsavia (Chopin)",
+   "weekend": "2026-12-04",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-04T15:50:00",
+    "arrival": "2026-12-04T17:55:00",
+    "flight": "FR1283",
+    "price": 96.83
+   },
+   "ret": {
+    "date": "2026-12-06T12:35:00",
+    "arrival": "2026-12-06T14:40:00",
+    "flight": "FR1284",
+    "price": 21.16
+   },
+   "pricePerPerson": 117.99,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-04&dateIn=2026-12-06&isReturn=true&originIata=BLQ&destinationIata=WAW",
+   "foundAt": "2026-12-01T14:53:54.819Z"
+  },
+  {
+   "dest": "Budapest",
+   "origin": "BLQ",
+   "destAirport": "BUD",
+   "destAirportName": "Budapest",
+   "weekend": "2026-12-04",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-04T15:45:00",
+    "arrival": "2026-12-04T17:15:00",
+    "flight": "FR3826",
+    "price": 109.88
+   },
+   "ret": {
+    "date": "2026-12-06T07:50:00",
+    "arrival": "2026-12-06T09:20:00",
+    "flight": "FR3827",
+    "price": 16.99
+   },
+   "pricePerPerson": 126.87,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-04&dateIn=2026-12-06&isReturn=true&originIata=BLQ&destinationIata=BUD",
+   "foundAt": "2026-12-01T14:53:55.645Z"
+  },
+  {
+   "dest": "Madrid",
+   "origin": "BLQ",
+   "destAirport": "MAD",
+   "destAirportName": "Madrid",
+   "weekend": "2026-12-04",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-04T10:35:00",
+    "arrival": "2026-12-04T13:05:00",
+    "flight": "FR3813",
+    "price": 116.13
+   },
+   "ret": {
+    "date": "2026-12-06T14:45:00",
+    "arrival": "2026-12-06T17:05:00",
+    "flight": "FR3831",
+    "price": 115.13
+   },
+   "pricePerPerson": 231.26,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-04&dateIn=2026-12-06&isReturn=true&originIata=BLQ&destinationIata=MAD",
+   "foundAt": "2026-12-01T14:53:56.517Z"
+  },
+  {
+   "dest": "London",
+   "origin": "BLQ",
+   "destAirport": "LTN",
+   "destAirportName": "Londra (Luton)",
+   "weekend": "2026-12-04",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-04T15:55:00",
+    "arrival": "2026-12-04T17:15:00",
+    "flight": "FR3407",
+    "price": 157.96
+   },
+   "ret": null,
+   "pricePerPerson": null,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-04&dateIn=2026-12-06&isReturn=true&originIata=BLQ&destinationIata=LTN",
+   "foundAt": "2026-12-01T14:53:57.354Z"
+  },
+  {
+   "dest": "Paris",
+   "origin": "BLQ",
+   "destAirport": "BVA",
+   "destAirportName": "Parigi (Beauvais)",
+   "weekend": "2026-12-04",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-04T19:15:00",
+    "arrival": "2026-12-04T21:10:00",
+    "flight": "FR3214",
+    "price": 158.99
+   },
+   "ret": {
+    "date": "2026-12-06T17:00:00",
+    "arrival": "2026-12-06T18:40:00",
+    "flight": "FR3215",
+    "price": 46.12
+   },
+   "pricePerPerson": 205.11,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-04&dateIn=2026-12-06&isReturn=true&originIata=BLQ&destinationIata=BVA",
+   "foundAt": "2026-12-01T14:53:58.187Z"
+  },
+  {
+   "dest": "Barcelona",
+   "origin": "BLQ",
+   "destAirport": "BCN",
+   "destAirportName": "Barcellona El Prat",
+   "weekend": "2026-12-04",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-04T05:50:00",
+    "arrival": "2026-12-04T07:35:00",
+    "flight": "FR2097",
+    "price": 186.99
+   },
+   "ret": {
+    "date": "2026-12-06T20:50:00",
+    "arrival": "2026-12-06T22:35:00",
+    "flight": "FR575",
+    "price": 48.99
+   },
+   "pricePerPerson": 235.98,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-04&dateIn=2026-12-06&isReturn=true&originIata=BLQ&destinationIata=BCN",
+   "foundAt": "2026-12-01T14:53:59.010Z"
+  },
+  {
+   "dest": "London",
+   "origin": "BLQ",
+   "destAirport": "STN",
+   "destAirportName": "Londra (Stansted)",
+   "weekend": "2026-12-04",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-04T10:15:00",
+    "arrival": "2026-12-04T11:30:00",
+    "flight": "FR195",
+    "price": 191.99
+   },
+   "ret": {
+    "date": "2026-12-06T08:05:00",
+    "arrival": "2026-12-06T11:10:00",
+    "flight": "FR194",
+    "price": 28.28
+   },
+   "pricePerPerson": 220.27,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-04&dateIn=2026-12-06&isReturn=true&originIata=BLQ&destinationIata=STN",
+   "foundAt": "2026-12-01T14:53:59.833Z"
+  },
+  {
+   "dest": "Copenhagen",
+   "origin": "BLQ",
+   "destAirport": "CPH",
+   "destAirportName": "Copenaghen",
+   "weekend": "2026-12-04",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-04T16:55:00",
+    "arrival": "2026-12-04T19:05:00",
+    "flight": "FR2676",
+    "price": 232.96
+   },
+   "ret": null,
+   "pricePerPerson": null,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-04&dateIn=2026-12-06&isReturn=true&originIata=BLQ&destinationIata=CPH",
+   "foundAt": "2026-12-01T14:54:00.649Z"
+  },
+  {
+   "dest": "Vienna",
+   "origin": "BLQ",
+   "destAirport": "VIE",
+   "destAirportName": "Vienna",
+   "weekend": "2026-12-04",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-04T10:05:00",
+    "arrival": "2026-12-04T11:25:00",
+    "flight": "FR4768",
+    "price": 249.99
+   },
+   "ret": {
+    "date": "2026-12-06T07:45:00",
+    "arrival": "2026-12-06T09:05:00",
+    "flight": "FR4767",
+    "price": 30.99
+   },
+   "pricePerPerson": 280.98,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-04&dateIn=2026-12-06&isReturn=true&originIata=BLQ&destinationIata=VIE",
+   "foundAt": "2026-12-01T14:54:01.494Z"
+  },
+  {
+   "dest": "London",
+   "origin": "VCE",
+   "destAirport": "LTN",
+   "destAirportName": "Londra (Luton)",
+   "weekend": "2026-12-11",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-11T12:25:00",
+    "arrival": "2026-12-11T13:35:00",
+    "flight": "FR525",
+    "price": 16.99
+   },
+   "ret": {
+    "date": "2026-12-13T07:25:00",
+    "arrival": "2026-12-13T10:35:00",
+    "flight": "FR524",
+    "price": 40.99
+   },
+   "pricePerPerson": 57.98,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-11&dateIn=2026-12-13&isReturn=true&originIata=VCE&destinationIata=LTN",
+   "foundAt": "2026-12-01T14:54:03.342Z"
+  },
+  {
+   "dest": "London",
+   "origin": "VCE",
+   "destAirport": "STN",
+   "destAirportName": "Londra (Stansted)",
+   "weekend": "2026-12-11",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-11T20:55:00",
+    "arrival": "2026-12-11T22:10:00",
+    "flight": "FR795",
+    "price": 17.99
+   },
+   "ret": {
+    "date": "2026-12-13T06:50:00",
+    "arrival": "2026-12-13T09:55:00",
+    "flight": "FR798",
+    "price": 45.99
+   },
+   "pricePerPerson": 63.98,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-11&dateIn=2026-12-13&isReturn=true&originIata=VCE&destinationIata=STN",
+   "foundAt": "2026-12-01T14:54:04.164Z"
+  },
+  {
+   "dest": "Warsaw",
+   "origin": "VCE",
+   "destAirport": "WAW",
+   "destAirportName": "Varsavia (Chopin)",
+   "weekend": "2026-12-11",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-11T06:05:00",
+    "arrival": "2026-12-11T08:05:00",
+    "flight": "FR550",
+    "price": 20.99
+   },
+   "ret": null,
+   "pricePerPerson": null,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-11&dateIn=2026-12-13&isReturn=true&originIata=VCE&destinationIata=WAW",
+   "foundAt": "2026-12-01T14:54:04.988Z"
+  },
+  {
+   "dest": "Copenhagen",
+   "origin": "VCE",
+   "destAirport": "CPH",
+   "destAirportName": "Copenaghen",
+   "weekend": "2026-12-11",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-11T22:10:00",
+    "arrival": "2026-12-12T00:20:00",
+    "flight": "FR782",
+    "price": 25.19
+   },
+   "ret": {
+    "date": "2026-12-13T13:05:00",
+    "arrival": "2026-12-13T15:15:00",
+    "flight": "FR783",
+    "price": 75.99
+   },
+   "pricePerPerson": 101.18,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-11&dateIn=2026-12-13&isReturn=true&originIata=VCE&destinationIata=CPH",
+   "foundAt": "2026-12-01T14:54:05.809Z"
+  },
+  {
+   "dest": "Barcelona",
+   "origin": "VCE",
+   "destAirport": "BCN",
+   "destAirportName": "Barcellona El Prat",
+   "weekend": "2026-12-11",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-11T19:15:00",
+    "arrival": "2026-12-11T21:10:00",
+    "flight": "FR879",
+    "price": 37.92
+   },
+   "ret": {
+    "date": "2026-12-13T08:30:00",
+    "arrival": "2026-12-13T10:25:00",
+    "flight": "FR878",
+    "price": 27.99
+   },
+   "pricePerPerson": 65.91,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-11&dateIn=2026-12-13&isReturn=true&originIata=VCE&destinationIata=BCN",
+   "foundAt": "2026-12-01T14:54:06.631Z"
+  },
+  {
+   "dest": "Madrid",
+   "origin": "VCE",
+   "destAirport": "MAD",
+   "destAirportName": "Madrid",
+   "weekend": "2026-12-11",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-11T06:15:00",
+    "arrival": "2026-12-11T08:55:00",
+    "flight": "FR1207",
+    "price": 40.99
+   },
+   "ret": {
+    "date": "2026-12-13T09:40:00",
+    "arrival": "2026-12-13T12:10:00",
+    "flight": "FR1206",
+    "price": 58.59
+   },
+   "pricePerPerson": 99.58,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-11&dateIn=2026-12-13&isReturn=true&originIata=VCE&destinationIata=MAD",
+   "foundAt": "2026-12-01T14:54:07.473Z"
+  },
+  {
+   "dest": "Prague",
+   "origin": "TSF",
+   "destAirport": "PRG",
+   "destAirportName": "Praga",
+   "weekend": "2026-12-11",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-11T19:45:00",
+    "arrival": "2026-12-11T21:05:00",
+    "flight": "FR1531",
+    "price": 20.51
+   },
+   "ret": {
+    "date": "2026-12-13T11:10:00",
+    "arrival": "2026-12-13T12:30:00",
+    "flight": "FR7943",
+    "price": 47.99
+   },
+   "pricePerPerson": 68.5,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-11&dateIn=2026-12-13&isReturn=true&originIata=TSF&destinationIata=PRG",
+   "foundAt": "2026-12-01T14:54:09.185Z"
+  },
+  {
+   "dest": "Warsaw",
+   "origin": "TSF",
+   "destAirport": "WMI",
+   "destAirportName": "Varsavia (Modlin)",
+   "weekend": "2026-12-11",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-11T16:20:00",
+    "arrival": "2026-12-11T18:05:00",
+    "flight": "FR1461",
+    "price": 26.99
+   },
+   "ret": {
+    "date": "2026-12-13T11:05:00",
+    "arrival": "2026-12-13T13:00:00",
+    "flight": "FR1460",
+    "price": 17.99
+   },
+   "pricePerPerson": 44.98,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-11&dateIn=2026-12-13&isReturn=true&originIata=TSF&destinationIata=WMI",
+   "foundAt": "2026-12-01T14:54:10.003Z"
+  },
+  {
+   "dest": "Paris",
+   "origin": "TSF",
+   "destAirport": "BVA",
+   "destAirportName": "Parigi (Beauvais)",
+   "weekend": "2026-12-11",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-11T13:10:00",
+    "arrival": "2026-12-11T15:05:00",
+    "flight": "FR1539",
+    "price": 31.99
+   },
+   "ret": {
+    "date": "2026-12-13T10:10:00",
+    "arrival": "2026-12-13T11:45:00",
+    "flight": "FR1540",
+    "price": 28.81
+   },
+   "pricePerPerson": 60.8,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-11&dateIn=2026-12-13&isReturn=true&originIata=TSF&destinationIata=BVA",
+   "foundAt": "2026-12-01T14:54:10.827Z"
+  },
+  {
+   "dest": "Budapest",
+   "origin": "TSF",
+   "destAirport": "BUD",
+   "destAirportName": "Budapest",
+   "weekend": "2026-12-11",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-11T20:30:00",
+    "arrival": "2026-12-11T21:50:00",
+    "flight": "FR4306",
+    "price": 35.99
+   },
+   "ret": {
+    "date": "2026-12-13T15:35:00",
+    "arrival": "2026-12-13T17:00:00",
+    "flight": "FR4305",
+    "price": 48.99
+   },
+   "pricePerPerson": 84.98,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-11&dateIn=2026-12-13&isReturn=true&originIata=TSF&destinationIata=BUD",
+   "foundAt": "2026-12-01T14:54:11.691Z"
+  },
+  {
+   "dest": "Vienna",
+   "origin": "TSF",
+   "destAirport": "VIE",
+   "destAirportName": "Vienna",
+   "weekend": "2026-12-11",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-11T08:40:00",
+    "arrival": "2026-12-11T09:55:00",
+    "flight": "FR50",
+    "price": 37.99
+   },
+   "ret": {
+    "date": "2026-12-13T20:05:00",
+    "arrival": "2026-12-13T21:20:00",
+    "flight": "FR51",
+    "price": 125.13
+   },
+   "pricePerPerson": 163.12,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-11&dateIn=2026-12-13&isReturn=true&originIata=TSF&destinationIata=VIE",
+   "foundAt": "2026-12-01T14:54:12.540Z"
+  },
+  {
+   "dest": "Berlin",
+   "origin": "TSF",
+   "destAirport": "BER",
+   "destAirportName": "Berlino Brandeburgo",
+   "weekend": "2026-12-11",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-11T18:10:00",
+    "arrival": "2026-12-11T19:45:00",
+    "flight": "FR9165",
+    "price": 52.09
+   },
+   "ret": {
+    "date": "2026-12-13T19:40:00",
+    "arrival": "2026-12-13T21:15:00",
+    "flight": "FR9164",
+    "price": 51.59
+   },
+   "pricePerPerson": 103.68,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-11&dateIn=2026-12-13&isReturn=true&originIata=TSF&destinationIata=BER",
+   "foundAt": "2026-12-01T14:54:13.362Z"
+  },
+  {
+   "dest": "Copenhagen",
+   "origin": "BLQ",
+   "destAirport": "CPH",
+   "destAirportName": "Copenaghen",
+   "weekend": "2026-12-11",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-11T16:55:00",
+    "arrival": "2026-12-11T19:05:00",
+    "flight": "FR2676",
+    "price": 23.99
+   },
+   "ret": null,
+   "pricePerPerson": null,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-11&dateIn=2026-12-13&isReturn=true&originIata=BLQ&destinationIata=CPH",
+   "foundAt": "2026-12-01T14:54:15.208Z"
+  },
+  {
+   "dest": "Barcelona",
+   "origin": "BLQ",
+   "destAirport": "BCN",
+   "destAirportName": "Barcellona El Prat",
+   "weekend": "2026-12-11",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-11T05:50:00",
+    "arrival": "2026-12-11T07:35:00",
+    "flight": "FR2097",
+    "price": 24.99
+   },
+   "ret": {
+    "date": "2026-12-13T12:30:00",
+    "arrival": "2026-12-13T14:15:00",
+    "flight": "FR2098",
+    "price": 82.99
+   },
+   "pricePerPerson": 107.98,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-11&dateIn=2026-12-13&isReturn=true&originIata=BLQ&destinationIata=BCN",
+   "foundAt": "2026-12-01T14:54:16.157Z"
+  },
+  {
+   "dest": "Warsaw",
+   "origin": "BLQ",
+   "destAirport": "WAW",
+   "destAirportName": "Varsavia (Chopin)",
+   "weekend": "2026-12-11",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-11T15:50:00",
+    "arrival": "2026-12-11T17:55:00",
+    "flight": "FR1283",
+    "price": 46.59
+   },
+   "ret": {
+    "date": "2026-12-13T12:35:00",
+    "arrival": "2026-12-13T14:40:00",
+    "flight": "FR1284",
+    "price": 26.99
+   },
+   "pricePerPerson": 73.58,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-11&dateIn=2026-12-13&isReturn=true&originIata=BLQ&destinationIata=WAW",
+   "foundAt": "2026-12-01T14:54:16.996Z"
+  },
+  {
+   "dest": "Paris",
+   "origin": "BLQ",
+   "destAirport": "BVA",
+   "destAirportName": "Parigi (Beauvais)",
+   "weekend": "2026-12-11",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-11T19:15:00",
+    "arrival": "2026-12-11T21:10:00",
+    "flight": "FR3214",
+    "price": 47.81
+   },
+   "ret": {
+    "date": "2026-12-13T17:00:00",
+    "arrival": "2026-12-13T18:40:00",
+    "flight": "FR3215",
+    "price": 61.99
+   },
+   "pricePerPerson": 109.8,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-11&dateIn=2026-12-13&isReturn=true&originIata=BLQ&destinationIata=BVA",
+   "foundAt": "2026-12-01T14:54:17.847Z"
+  },
+  {
+   "dest": "Madrid",
+   "origin": "BLQ",
+   "destAirport": "MAD",
+   "destAirportName": "Madrid",
+   "weekend": "2026-12-11",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-11T10:35:00",
+    "arrival": "2026-12-11T13:05:00",
+    "flight": "FR3813",
+    "price": 58.46
+   },
+   "ret": {
+    "date": "2026-12-13T14:45:00",
+    "arrival": "2026-12-13T17:05:00",
+    "flight": "FR3831",
+    "price": 72.99
+   },
+   "pricePerPerson": 131.45,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-11&dateIn=2026-12-13&isReturn=true&originIata=BLQ&destinationIata=MAD",
+   "foundAt": "2026-12-01T14:54:18.671Z"
+  },
+  {
+   "dest": "London",
+   "origin": "BLQ",
+   "destAirport": "STN",
+   "destAirportName": "Londra (Stansted)",
+   "weekend": "2026-12-11",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-11T10:15:00",
+    "arrival": "2026-12-11T11:30:00",
+    "flight": "FR195",
+    "price": 77.51
+   },
+   "ret": {
+    "date": "2026-12-13T08:05:00",
+    "arrival": "2026-12-13T11:10:00",
+    "flight": "FR194",
+    "price": 53.99
+   },
+   "pricePerPerson": 131.5,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-11&dateIn=2026-12-13&isReturn=true&originIata=BLQ&destinationIata=STN",
+   "foundAt": "2026-12-01T14:54:19.491Z"
+  },
+  {
+   "dest": "Budapest",
+   "origin": "BLQ",
+   "destAirport": "BUD",
+   "destAirportName": "Budapest",
+   "weekend": "2026-12-11",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-11T15:45:00",
+    "arrival": "2026-12-11T17:15:00",
+    "flight": "FR3826",
+    "price": 82.14
+   },
+   "ret": {
+    "date": "2026-12-13T07:50:00",
+    "arrival": "2026-12-13T09:20:00",
+    "flight": "FR3827",
+    "price": 37.47
+   },
+   "pricePerPerson": 119.61,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-11&dateIn=2026-12-13&isReturn=true&originIata=BLQ&destinationIata=BUD",
+   "foundAt": "2026-12-01T14:54:20.313Z"
+  },
+  {
+   "dest": "Vienna",
+   "origin": "BLQ",
+   "destAirport": "VIE",
+   "destAirportName": "Vienna",
+   "weekend": "2026-12-11",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-11T10:05:00",
+    "arrival": "2026-12-11T11:25:00",
+    "flight": "FR4768",
+    "price": 89.99
+   },
+   "ret": {
+    "date": "2026-12-13T07:45:00",
+    "arrival": "2026-12-13T09:05:00",
+    "flight": "FR4767",
+    "price": 24.99
+   },
+   "pricePerPerson": 114.98,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-11&dateIn=2026-12-13&isReturn=true&originIata=BLQ&destinationIata=VIE",
+   "foundAt": "2026-12-01T14:54:21.165Z"
+  },
+  {
+   "dest": "London",
+   "origin": "BLQ",
+   "destAirport": "LTN",
+   "destAirportName": "Londra (Luton)",
+   "weekend": "2026-12-11",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-11T15:55:00",
+    "arrival": "2026-12-11T17:15:00",
+    "flight": "FR3407",
+    "price": 95.99
+   },
+   "ret": null,
+   "pricePerPerson": null,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-11&dateIn=2026-12-13&isReturn=true&originIata=BLQ&destinationIata=LTN",
+   "foundAt": "2026-12-01T14:54:21.979Z"
+  },
+  {
+   "dest": "London",
+   "origin": "VCE",
+   "destAirport": "STN",
+   "destAirportName": "Londra (Stansted)",
+   "weekend": "2026-12-18",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-18T20:55:00",
+    "arrival": "2026-12-18T22:10:00",
+    "flight": "FR795",
+    "price": 15.99
+   },
+   "ret": {
+    "date": "2026-12-20T06:50:00",
+    "arrival": "2026-12-20T09:55:00",
+    "flight": "FR798",
+    "price": 86.99
+   },
+   "pricePerPerson": 102.98,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-18&dateIn=2026-12-20&isReturn=true&originIata=VCE&destinationIata=STN",
+   "foundAt": "2026-12-01T14:54:23.820Z"
+  },
+  {
+   "dest": "London",
+   "origin": "VCE",
+   "destAirport": "LTN",
+   "destAirportName": "Londra (Luton)",
+   "weekend": "2026-12-18",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-18T12:25:00",
+    "arrival": "2026-12-18T13:35:00",
+    "flight": "FR525",
+    "price": 16.99
+   },
+   "ret": {
+    "date": "2026-12-20T20:55:00",
+    "arrival": "2026-12-21T00:05:00",
+    "flight": "FR761",
+    "price": 89.99
+   },
+   "pricePerPerson": 106.98,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-18&dateIn=2026-12-20&isReturn=true&originIata=VCE&destinationIata=LTN",
+   "foundAt": "2026-12-01T14:54:24.649Z"
+  },
+  {
+   "dest": "Copenhagen",
+   "origin": "VCE",
+   "destAirport": "CPH",
+   "destAirportName": "Copenaghen",
+   "weekend": "2026-12-18",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-18T22:10:00",
+    "arrival": "2026-12-19T00:20:00",
+    "flight": "FR782",
+    "price": 17.99
+   },
+   "ret": {
+    "date": "2026-12-20T13:05:00",
+    "arrival": "2026-12-20T15:15:00",
+    "flight": "FR783",
+    "price": 172.99
+   },
+   "pricePerPerson": 190.98,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-18&dateIn=2026-12-20&isReturn=true&originIata=VCE&destinationIata=CPH",
+   "foundAt": "2026-12-01T14:54:25.537Z"
+  },
+  {
+   "dest": "Warsaw",
+   "origin": "VCE",
+   "destAirport": "WAW",
+   "destAirportName": "Varsavia (Chopin)",
+   "weekend": "2026-12-18",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-18T06:05:00",
+    "arrival": "2026-12-18T08:05:00",
+    "flight": "FR550",
+    "price": 17.99
+   },
+   "ret": null,
+   "pricePerPerson": null,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-18&dateIn=2026-12-20&isReturn=true&originIata=VCE&destinationIata=WAW",
+   "foundAt": "2026-12-01T14:54:26.359Z"
+  },
+  {
+   "dest": "Barcelona",
+   "origin": "VCE",
+   "destAirport": "BCN",
+   "destAirportName": "Barcellona El Prat",
+   "weekend": "2026-12-18",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-18T11:20:00",
+    "arrival": "2026-12-18T13:15:00",
+    "flight": "FR776",
+    "price": 25.99
+   },
+   "ret": {
+    "date": "2026-12-20T13:25:00",
+    "arrival": "2026-12-20T15:20:00",
+    "flight": "FR777",
+    "price": 69.99
+   },
+   "pricePerPerson": 95.98,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-18&dateIn=2026-12-20&isReturn=true&originIata=VCE&destinationIata=BCN",
+   "foundAt": "2026-12-01T14:54:27.184Z"
+  },
+  {
+   "dest": "Madrid",
+   "origin": "VCE",
+   "destAirport": "MAD",
+   "destAirportName": "Madrid",
+   "weekend": "2026-12-18",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-18T06:15:00",
+    "arrival": "2026-12-18T08:55:00",
+    "flight": "FR1207",
+    "price": 28.23
+   },
+   "ret": {
+    "date": "2026-12-20T09:40:00",
+    "arrival": "2026-12-20T12:10:00",
+    "flight": "FR1206",
+    "price": 42.99
+   },
+   "pricePerPerson": 71.22,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-18&dateIn=2026-12-20&isReturn=true&originIata=VCE&destinationIata=MAD",
+   "foundAt": "2026-12-01T14:54:28.010Z"
+  },
+  {
+   "dest": "Berlin",
+   "origin": "TSF",
+   "destAirport": "BER",
+   "destAirportName": "Berlino Brandeburgo",
+   "weekend": "2026-12-18",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-18T18:10:00",
+    "arrival": "2026-12-18T19:45:00",
+    "flight": "FR9165",
+    "price": 17.99
+   },
+   "ret": {
+    "date": "2026-12-20T19:40:00",
+    "arrival": "2026-12-20T21:15:00",
+    "flight": "FR9164",
+    "price": 104.13
+   },
+   "pricePerPerson": 122.12,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-18&dateIn=2026-12-20&isReturn=true&originIata=TSF&destinationIata=BER",
+   "foundAt": "2026-12-01T14:54:29.678Z"
+  },
+  {
+   "dest": "Paris",
+   "origin": "TSF",
+   "destAirport": "BVA",
+   "destAirportName": "Parigi (Beauvais)",
+   "weekend": "2026-12-18",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-18T13:10:00",
+    "arrival": "2026-12-18T15:05:00",
+    "flight": "FR1539",
+    "price": 19.99
+   },
+   "ret": {
+    "date": "2026-12-20T10:10:00",
+    "arrival": "2026-12-20T11:45:00",
+    "flight": "FR1540",
+    "price": 121.99
+   },
+   "pricePerPerson": 141.98,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-18&dateIn=2026-12-20&isReturn=true&originIata=TSF&destinationIata=BVA",
+   "foundAt": "2026-12-01T14:54:30.501Z"
+  },
+  {
+   "dest": "Warsaw",
+   "origin": "TSF",
+   "destAirport": "WMI",
+   "destAirportName": "Varsavia (Modlin)",
+   "weekend": "2026-12-18",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-18T16:20:00",
+    "arrival": "2026-12-18T18:05:00",
+    "flight": "FR1461",
+    "price": 20.99
+   },
+   "ret": {
+    "date": "2026-12-20T11:05:00",
+    "arrival": "2026-12-20T13:00:00",
+    "flight": "FR1460",
+    "price": 17.99
+   },
+   "pricePerPerson": 38.98,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-18&dateIn=2026-12-20&isReturn=true&originIata=TSF&destinationIata=WMI",
+   "foundAt": "2026-12-01T14:54:31.326Z"
+  },
+  {
+   "dest": "Prague",
+   "origin": "TSF",
+   "destAirport": "PRG",
+   "destAirportName": "Praga",
+   "weekend": "2026-12-18",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-18T19:45:00",
+    "arrival": "2026-12-18T21:05:00",
+    "flight": "FR1531",
+    "price": 24.99
+   },
+   "ret": {
+    "date": "2026-12-20T11:10:00",
+    "arrival": "2026-12-20T12:30:00",
+    "flight": "FR7943",
+    "price": 52.59
+   },
+   "pricePerPerson": 77.58,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-18&dateIn=2026-12-20&isReturn=true&originIata=TSF&destinationIata=PRG",
+   "foundAt": "2026-12-01T14:54:32.206Z"
+  },
+  {
+   "dest": "Vienna",
+   "origin": "TSF",
+   "destAirport": "VIE",
+   "destAirportName": "Vienna",
+   "weekend": "2026-12-18",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-18T08:40:00",
+    "arrival": "2026-12-18T09:55:00",
+    "flight": "FR50",
+    "price": 27.74
+   },
+   "ret": {
+    "date": "2026-12-20T20:05:00",
+    "arrival": "2026-12-20T21:20:00",
+    "flight": "FR51",
+    "price": 92.99
+   },
+   "pricePerPerson": 120.73,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-18&dateIn=2026-12-20&isReturn=true&originIata=TSF&destinationIata=VIE",
+   "foundAt": "2026-12-01T14:54:33.028Z"
+  },
+  {
+   "dest": "Budapest",
+   "origin": "TSF",
+   "destAirport": "BUD",
+   "destAirportName": "Budapest",
+   "weekend": "2026-12-18",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-18T20:30:00",
+    "arrival": "2026-12-18T21:50:00",
+    "flight": "FR4306",
+    "price": 56.99
+   },
+   "ret": {
+    "date": "2026-12-20T15:35:00",
+    "arrival": "2026-12-20T17:00:00",
+    "flight": "FR4305",
+    "price": 57.67
+   },
+   "pricePerPerson": 114.66,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-18&dateIn=2026-12-20&isReturn=true&originIata=TSF&destinationIata=BUD",
+   "foundAt": "2026-12-01T14:54:33.850Z"
+  },
+  {
+   "dest": "Copenhagen",
+   "origin": "BLQ",
+   "destAirport": "CPH",
+   "destAirportName": "Copenaghen",
+   "weekend": "2026-12-18",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-18T16:55:00",
+    "arrival": "2026-12-18T19:05:00",
+    "flight": "FR2676",
+    "price": 19.99
+   },
+   "ret": null,
+   "pricePerPerson": null,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-18&dateIn=2026-12-20&isReturn=true&originIata=BLQ&destinationIata=CPH",
+   "foundAt": "2026-12-01T14:54:35.513Z"
+  },
+  {
+   "dest": "London",
+   "origin": "BLQ",
+   "destAirport": "LTN",
+   "destAirportName": "Londra (Luton)",
+   "weekend": "2026-12-18",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-18T15:55:00",
+    "arrival": "2026-12-18T17:15:00",
+    "flight": "FR3407",
+    "price": 23.45
+   },
+   "ret": null,
+   "pricePerPerson": null,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-18&dateIn=2026-12-20&isReturn=true&originIata=BLQ&destinationIata=LTN",
+   "foundAt": "2026-12-01T14:54:36.337Z"
+  },
+  {
+   "dest": "London",
+   "origin": "BLQ",
+   "destAirport": "STN",
+   "destAirportName": "Londra (Stansted)",
+   "weekend": "2026-12-18",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-18T10:15:00",
+    "arrival": "2026-12-18T11:30:00",
+    "flight": "FR195",
+    "price": 31.99
+   },
+   "ret": {
+    "date": "2026-12-20T08:05:00",
+    "arrival": "2026-12-20T11:10:00",
+    "flight": "FR194",
+    "price": 73.99
+   },
+   "pricePerPerson": 105.98,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-18&dateIn=2026-12-20&isReturn=true&originIata=BLQ&destinationIata=STN",
+   "foundAt": "2026-12-01T14:54:37.162Z"
+  },
+  {
+   "dest": "Vienna",
+   "origin": "BLQ",
+   "destAirport": "VIE",
+   "destAirportName": "Vienna",
+   "weekend": "2026-12-18",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-18T21:00:00",
+    "arrival": "2026-12-18T22:20:00",
+    "flight": "FR4770",
+    "price": 31.99
+   },
+   "ret": {
+    "date": "2026-12-20T07:45:00",
+    "arrival": "2026-12-20T09:05:00",
+    "flight": "FR4767",
+    "price": 56.99
+   },
+   "pricePerPerson": 88.98,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-18&dateIn=2026-12-20&isReturn=true&originIata=BLQ&destinationIata=VIE",
+   "foundAt": "2026-12-01T14:54:38.084Z"
+  },
+  {
+   "dest": "Paris",
+   "origin": "BLQ",
+   "destAirport": "BVA",
+   "destAirportName": "Parigi (Beauvais)",
+   "weekend": "2026-12-18",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-18T19:15:00",
+    "arrival": "2026-12-18T21:10:00",
+    "flight": "FR3214",
+    "price": 47.59
+   },
+   "ret": {
+    "date": "2026-12-20T17:00:00",
+    "arrival": "2026-12-20T18:40:00",
+    "flight": "FR3215",
+    "price": 125.99
+   },
+   "pricePerPerson": 173.58,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-18&dateIn=2026-12-20&isReturn=true&originIata=BLQ&destinationIata=BVA",
+   "foundAt": "2026-12-01T14:54:38.910Z"
+  },
+  {
+   "dest": "Barcelona",
+   "origin": "BLQ",
+   "destAirport": "BCN",
+   "destAirportName": "Barcellona El Prat",
+   "weekend": "2026-12-18",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-18T05:50:00",
+    "arrival": "2026-12-18T07:35:00",
+    "flight": "FR2097",
+    "price": 59.99
+   },
+   "ret": {
+    "date": "2026-12-20T12:30:00",
+    "arrival": "2026-12-20T14:15:00",
+    "flight": "FR2098",
+    "price": 111.13
+   },
+   "pricePerPerson": 171.12,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-18&dateIn=2026-12-20&isReturn=true&originIata=BLQ&destinationIata=BCN",
+   "foundAt": "2026-12-01T14:54:39.738Z"
+  },
+  {
+   "dest": "Warsaw",
+   "origin": "BLQ",
+   "destAirport": "WAW",
+   "destAirportName": "Varsavia (Chopin)",
+   "weekend": "2026-12-18",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-18T15:50:00",
+    "arrival": "2026-12-18T17:55:00",
+    "flight": "FR1283",
+    "price": 73.86
+   },
+   "ret": {
+    "date": "2026-12-20T12:35:00",
+    "arrival": "2026-12-20T14:40:00",
+    "flight": "FR1284",
+    "price": 23.25
+   },
+   "pricePerPerson": 97.11,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-18&dateIn=2026-12-20&isReturn=true&originIata=BLQ&destinationIata=WAW",
+   "foundAt": "2026-12-01T14:54:40.566Z"
+  },
+  {
+   "dest": "Budapest",
+   "origin": "BLQ",
+   "destAirport": "BUD",
+   "destAirportName": "Budapest",
+   "weekend": "2026-12-18",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-18T15:45:00",
+    "arrival": "2026-12-18T17:15:00",
+    "flight": "FR3826",
+    "price": 88.99
+   },
+   "ret": {
+    "date": "2026-12-20T07:50:00",
+    "arrival": "2026-12-20T09:20:00",
+    "flight": "FR3827",
+    "price": 22.91
+   },
+   "pricePerPerson": 111.9,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-18&dateIn=2026-12-20&isReturn=true&originIata=BLQ&destinationIata=BUD",
+   "foundAt": "2026-12-01T14:54:41.395Z"
+  },
+  {
+   "dest": "Madrid",
+   "origin": "BLQ",
+   "destAirport": "MAD",
+   "destAirportName": "Madrid",
+   "weekend": "2026-12-18",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2026-12-18T10:35:00",
+    "arrival": "2026-12-18T13:05:00",
+    "flight": "FR3813",
+    "price": 102.99
+   },
+   "ret": {
+    "date": "2026-12-20T14:45:00",
+    "arrival": "2026-12-20T17:05:00",
+    "flight": "FR3831",
+    "price": 135.99
+   },
+   "pricePerPerson": 238.98,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2026-12-18&dateIn=2026-12-20&isReturn=true&originIata=BLQ&destinationIata=MAD",
+   "foundAt": "2026-12-01T14:54:42.251Z"
+  },
+  {
+   "dest": "Warsaw",
+   "origin": "VCE",
+   "destAirport": "WAW",
+   "destAirportName": "Varsavia (Chopin)",
+   "weekend": "2027-01-01",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-01T06:05:00",
+    "arrival": "2027-01-01T08:05:00",
+    "flight": "FR550",
+    "price": 27.99
+   },
+   "ret": null,
+   "pricePerPerson": null,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-01&dateIn=2027-01-03&isReturn=true&originIata=VCE&destinationIata=WAW",
+   "foundAt": "2026-12-01T14:54:46.396Z"
+  },
+  {
+   "dest": "Madrid",
+   "origin": "VCE",
+   "destAirport": "MAD",
+   "destAirportName": "Madrid",
+   "weekend": "2027-01-01",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-01T06:15:00",
+    "arrival": "2027-01-01T08:55:00",
+    "flight": "FR1207",
+    "price": 43.99
+   },
+   "ret": {
+    "date": "2027-01-03T09:40:00",
+    "arrival": "2027-01-03T12:10:00",
+    "flight": "FR1206",
+    "price": 168.71
+   },
+   "pricePerPerson": 212.7,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-01&dateIn=2027-01-03&isReturn=true&originIata=VCE&destinationIata=MAD",
+   "foundAt": "2026-12-01T14:54:47.217Z"
+  },
+  {
+   "dest": "Barcelona",
+   "origin": "VCE",
+   "destAirport": "BCN",
+   "destAirportName": "Barcellona El Prat",
+   "weekend": "2027-01-01",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-01T19:15:00",
+    "arrival": "2027-01-01T21:10:00",
+    "flight": "FR879",
+    "price": 78.99
+   },
+   "ret": {
+    "date": "2027-01-03T08:30:00",
+    "arrival": "2027-01-03T10:25:00",
+    "flight": "FR878",
+    "price": 95.74
+   },
+   "pricePerPerson": 174.73,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-01&dateIn=2027-01-03&isReturn=true&originIata=VCE&destinationIata=BCN",
+   "foundAt": "2026-12-01T14:54:48.039Z"
+  },
+  {
+   "dest": "London",
+   "origin": "VCE",
+   "destAirport": "STN",
+   "destAirportName": "Londra (Stansted)",
+   "weekend": "2027-01-01",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-01T16:45:00",
+    "arrival": "2027-01-01T18:00:00",
+    "flight": "FR793",
+    "price": 110.86
+   },
+   "ret": {
+    "date": "2027-01-03T06:50:00",
+    "arrival": "2027-01-03T09:55:00",
+    "flight": "FR798",
+    "price": 35.67
+   },
+   "pricePerPerson": 146.53,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-01&dateIn=2027-01-03&isReturn=true&originIata=VCE&destinationIata=STN",
+   "foundAt": "2026-12-01T14:54:49.017Z"
+  },
+  {
+   "dest": "London",
+   "origin": "VCE",
+   "destAirport": "LTN",
+   "destAirportName": "Londra (Luton)",
+   "weekend": "2027-01-01",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-01T19:00:00",
+    "arrival": "2027-01-01T20:10:00",
+    "flight": "FR742",
+    "price": 115.16
+   },
+   "ret": {
+    "date": "2027-01-03T07:25:00",
+    "arrival": "2027-01-03T10:35:00",
+    "flight": "FR524",
+    "price": 48.99
+   },
+   "pricePerPerson": 164.15,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-01&dateIn=2027-01-03&isReturn=true&originIata=VCE&destinationIata=LTN",
+   "foundAt": "2026-12-01T14:54:49.841Z"
+  },
+  {
+   "dest": "Copenhagen",
+   "origin": "VCE",
+   "destAirport": "CPH",
+   "destAirportName": "Copenaghen",
+   "weekend": "2027-01-01",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-01T22:10:00",
+    "arrival": "2027-01-02T00:20:00",
+    "flight": "FR782",
+    "price": 160.51
+   },
+   "ret": {
+    "date": "2027-01-03T13:05:00",
+    "arrival": "2027-01-03T15:15:00",
+    "flight": "FR783",
+    "price": 74.99
+   },
+   "pricePerPerson": 235.5,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-01&dateIn=2027-01-03&isReturn=true&originIata=VCE&destinationIata=CPH",
+   "foundAt": "2026-12-01T14:54:50.659Z"
+  },
+  {
+   "dest": "Vienna",
+   "origin": "TSF",
+   "destAirport": "VIE",
+   "destAirportName": "Vienna",
+   "weekend": "2027-01-01",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-01T08:40:00",
+    "arrival": "2027-01-01T09:55:00",
+    "flight": "FR50",
+    "price": 43.74
+   },
+   "ret": {
+    "date": "2027-01-03T20:05:00",
+    "arrival": "2027-01-03T21:20:00",
+    "flight": "FR51",
+    "price": 150.99
+   },
+   "pricePerPerson": 194.73,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-01&dateIn=2027-01-03&isReturn=true&originIata=TSF&destinationIata=VIE",
+   "foundAt": "2026-12-01T14:54:52.344Z"
+  },
+  {
+   "dest": "Budapest",
+   "origin": "TSF",
+   "destAirport": "BUD",
+   "destAirportName": "Budapest",
+   "weekend": "2027-01-01",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-01T20:30:00",
+    "arrival": "2027-01-01T21:50:00",
+    "flight": "FR4306",
+    "price": 45.99
+   },
+   "ret": {
+    "date": "2027-01-03T15:35:00",
+    "arrival": "2027-01-03T17:00:00",
+    "flight": "FR4305",
+    "price": 116.71
+   },
+   "pricePerPerson": 162.7,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-01&dateIn=2027-01-03&isReturn=true&originIata=TSF&destinationIata=BUD",
+   "foundAt": "2026-12-01T14:54:53.194Z"
+  },
+  {
+   "dest": "Warsaw",
+   "origin": "TSF",
+   "destAirport": "WMI",
+   "destAirportName": "Varsavia (Modlin)",
+   "weekend": "2027-01-01",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-01T16:20:00",
+    "arrival": "2027-01-01T18:05:00",
+    "flight": "FR1461",
+    "price": 50.99
+   },
+   "ret": {
+    "date": "2027-01-03T11:05:00",
+    "arrival": "2027-01-03T13:00:00",
+    "flight": "FR1460",
+    "price": 72.52
+   },
+   "pricePerPerson": 123.51,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-01&dateIn=2027-01-03&isReturn=true&originIata=TSF&destinationIata=WMI",
+   "foundAt": "2026-12-01T14:54:54.016Z"
+  },
+  {
+   "dest": "Prague",
+   "origin": "TSF",
+   "destAirport": "PRG",
+   "destAirportName": "Praga",
+   "weekend": "2027-01-01",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-01T19:45:00",
+    "arrival": "2027-01-01T21:05:00",
+    "flight": "FR1531",
+    "price": 59.99
+   },
+   "ret": {
+    "date": "2027-01-03T11:10:00",
+    "arrival": "2027-01-03T12:30:00",
+    "flight": "FR7943",
+    "price": 69.99
+   },
+   "pricePerPerson": 129.98,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-01&dateIn=2027-01-03&isReturn=true&originIata=TSF&destinationIata=PRG",
+   "foundAt": "2026-12-01T14:54:54.839Z"
+  },
+  {
+   "dest": "Paris",
+   "origin": "TSF",
+   "destAirport": "BVA",
+   "destAirportName": "Parigi (Beauvais)",
+   "weekend": "2027-01-01",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-01T13:10:00",
+    "arrival": "2027-01-01T15:05:00",
+    "flight": "FR1539",
+    "price": 159.99
+   },
+   "ret": {
+    "date": "2027-01-03T10:10:00",
+    "arrival": "2027-01-03T11:45:00",
+    "flight": "FR1540",
+    "price": 60.95
+   },
+   "pricePerPerson": 220.94,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-01&dateIn=2027-01-03&isReturn=true&originIata=TSF&destinationIata=BVA",
+   "foundAt": "2026-12-01T14:54:55.659Z"
+  },
+  {
+   "dest": "Berlin",
+   "origin": "TSF",
+   "destAirport": "BER",
+   "destAirportName": "Berlino Brandeburgo",
+   "weekend": "2027-01-01",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-01T18:10:00",
+    "arrival": "2027-01-01T19:45:00",
+    "flight": "FR9165",
+    "price": 176.99
+   },
+   "ret": {
+    "date": "2027-01-03T19:40:00",
+    "arrival": "2027-01-03T21:15:00",
+    "flight": "FR9164",
+    "price": 34.67
+   },
+   "pricePerPerson": 211.66,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-01&dateIn=2027-01-03&isReturn=true&originIata=TSF&destinationIata=BER",
+   "foundAt": "2026-12-01T14:54:56.483Z"
+  },
+  {
+   "dest": "Budapest",
+   "origin": "BLQ",
+   "destAirport": "BUD",
+   "destAirportName": "Budapest",
+   "weekend": "2027-01-01",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-01T15:45:00",
+    "arrival": "2027-01-01T17:15:00",
+    "flight": "FR3826",
+    "price": 39.99
+   },
+   "ret": {
+    "date": "2027-01-03T07:50:00",
+    "arrival": "2027-01-03T09:20:00",
+    "flight": "FR3827",
+    "price": 148.99
+   },
+   "pricePerPerson": 188.98,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-01&dateIn=2027-01-03&isReturn=true&originIata=BLQ&destinationIata=BUD",
+   "foundAt": "2026-12-01T14:54:58.158Z"
+  },
+  {
+   "dest": "Warsaw",
+   "origin": "BLQ",
+   "destAirport": "WAW",
+   "destAirportName": "Varsavia (Chopin)",
+   "weekend": "2027-01-01",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-01T15:50:00",
+    "arrival": "2027-01-01T17:55:00",
+    "flight": "FR1283",
+    "price": 51.99
+   },
+   "ret": {
+    "date": "2027-01-03T12:35:00",
+    "arrival": "2027-01-03T14:40:00",
+    "flight": "FR1284",
+    "price": 97.99
+   },
+   "pricePerPerson": 149.98,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-01&dateIn=2027-01-03&isReturn=true&originIata=BLQ&destinationIata=WAW",
+   "foundAt": "2026-12-01T14:54:58.977Z"
+  },
+  {
+   "dest": "Barcelona",
+   "origin": "BLQ",
+   "destAirport": "BCN",
+   "destAirportName": "Barcellona El Prat",
+   "weekend": "2027-01-01",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-01T05:50:00",
+    "arrival": "2027-01-01T07:35:00",
+    "flight": "FR2097",
+    "price": 66.99
+   },
+   "ret": {
+    "date": "2027-01-03T12:30:00",
+    "arrival": "2027-01-03T14:15:00",
+    "flight": "FR2098",
+    "price": 148.99
+   },
+   "pricePerPerson": 215.98,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-01&dateIn=2027-01-03&isReturn=true&originIata=BLQ&destinationIata=BCN",
+   "foundAt": "2026-12-01T14:54:59.804Z"
+  },
+  {
+   "dest": "Vienna",
+   "origin": "BLQ",
+   "destAirport": "VIE",
+   "destAirportName": "Vienna",
+   "weekend": "2027-01-01",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-01T20:20:00",
+    "arrival": "2027-01-01T21:40:00",
+    "flight": "FR4770",
+    "price": 68.99
+   },
+   "ret": {
+    "date": "2027-01-03T07:45:00",
+    "arrival": "2027-01-03T09:05:00",
+    "flight": "FR4767",
+    "price": 111.99
+   },
+   "pricePerPerson": 180.98,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-01&dateIn=2027-01-03&isReturn=true&originIata=BLQ&destinationIata=VIE",
+   "foundAt": "2026-12-01T14:55:00.632Z"
+  },
+  {
+   "dest": "London",
+   "origin": "BLQ",
+   "destAirport": "LTN",
+   "destAirportName": "Londra (Luton)",
+   "weekend": "2027-01-01",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-01T15:55:00",
+    "arrival": "2027-01-01T17:15:00",
+    "flight": "FR3407",
+    "price": 121.61
+   },
+   "ret": null,
+   "pricePerPerson": null,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-01&dateIn=2027-01-03&isReturn=true&originIata=BLQ&destinationIata=LTN",
+   "foundAt": "2026-12-01T14:55:01.452Z"
+  },
+  {
+   "dest": "Madrid",
+   "origin": "BLQ",
+   "destAirport": "MAD",
+   "destAirportName": "Madrid",
+   "weekend": "2027-01-01",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-01T10:35:00",
+    "arrival": "2027-01-01T13:05:00",
+    "flight": "FR3813",
+    "price": 126.4
+   },
+   "ret": {
+    "date": "2027-01-03T14:45:00",
+    "arrival": "2027-01-03T17:05:00",
+    "flight": "FR3831",
+    "price": 155.99
+   },
+   "pricePerPerson": 282.39,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-01&dateIn=2027-01-03&isReturn=true&originIata=BLQ&destinationIata=MAD",
+   "foundAt": "2026-12-01T14:55:02.276Z"
+  },
+  {
+   "dest": "Copenhagen",
+   "origin": "BLQ",
+   "destAirport": "CPH",
+   "destAirportName": "Copenaghen",
+   "weekend": "2027-01-01",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-01T16:55:00",
+    "arrival": "2027-01-01T19:05:00",
+    "flight": "FR2676",
+    "price": 138.99
+   },
+   "ret": null,
+   "pricePerPerson": null,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-01&dateIn=2027-01-03&isReturn=true&originIata=BLQ&destinationIata=CPH",
+   "foundAt": "2026-12-01T14:55:03.115Z"
+  },
+  {
+   "dest": "Paris",
+   "origin": "BLQ",
+   "destAirport": "BVA",
+   "destAirportName": "Parigi (Beauvais)",
+   "weekend": "2027-01-01",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-01T19:15:00",
+    "arrival": "2027-01-01T21:10:00",
+    "flight": "FR3214",
+    "price": 152.99
+   },
+   "ret": {
+    "date": "2027-01-03T17:00:00",
+    "arrival": "2027-01-03T18:40:00",
+    "flight": "FR3215",
+    "price": 159.99
+   },
+   "pricePerPerson": 312.98,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-01&dateIn=2027-01-03&isReturn=true&originIata=BLQ&destinationIata=BVA",
+   "foundAt": "2026-12-01T14:55:03.943Z"
+  },
+  {
+   "dest": "London",
+   "origin": "BLQ",
+   "destAirport": "STN",
+   "destAirportName": "Londra (Stansted)",
+   "weekend": "2027-01-01",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-01T10:15:00",
+    "arrival": "2027-01-01T11:30:00",
+    "flight": "FR195",
+    "price": 157.99
+   },
+   "ret": {
+    "date": "2027-01-03T08:05:00",
+    "arrival": "2027-01-03T11:10:00",
+    "flight": "FR194",
+    "price": 65.94
+   },
+   "pricePerPerson": 223.93,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-01&dateIn=2027-01-03&isReturn=true&originIata=BLQ&destinationIata=STN",
+   "foundAt": "2026-12-01T14:55:04.774Z"
+  },
+  {
+   "dest": "London",
+   "origin": "VCE",
+   "destAirport": "LTN",
+   "destAirportName": "Londra (Luton)",
+   "weekend": "2027-01-08",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-08T19:00:00",
+    "arrival": "2027-01-08T20:10:00",
+    "flight": "FR742",
+    "price": 16.99
+   },
+   "ret": {
+    "date": "2027-01-10T07:25:00",
+    "arrival": "2027-01-10T10:35:00",
+    "flight": "FR524",
+    "price": 22.99
+   },
+   "pricePerPerson": 39.98,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-08&dateIn=2027-01-10&isReturn=true&originIata=VCE&destinationIata=LTN",
+   "foundAt": "2026-12-01T14:55:06.511Z"
+  },
+  {
+   "dest": "Warsaw",
+   "origin": "VCE",
+   "destAirport": "WAW",
+   "destAirportName": "Varsavia (Chopin)",
+   "weekend": "2027-01-08",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-08T06:05:00",
+    "arrival": "2027-01-08T08:05:00",
+    "flight": "FR550",
+    "price": 16.99
+   },
+   "ret": null,
+   "pricePerPerson": null,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-08&dateIn=2027-01-10&isReturn=true&originIata=VCE&destinationIata=WAW",
+   "foundAt": "2026-12-01T14:55:07.334Z"
+  },
+  {
+   "dest": "Madrid",
+   "origin": "VCE",
+   "destAirport": "MAD",
+   "destAirportName": "Madrid",
+   "weekend": "2027-01-08",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-08T06:15:00",
+    "arrival": "2027-01-08T08:55:00",
+    "flight": "FR1207",
+    "price": 31.99
+   },
+   "ret": {
+    "date": "2027-01-10T09:40:00",
+    "arrival": "2027-01-10T12:10:00",
+    "flight": "FR1206",
+    "price": 54.99
+   },
+   "pricePerPerson": 86.98,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-08&dateIn=2027-01-10&isReturn=true&originIata=VCE&destinationIata=MAD",
+   "foundAt": "2026-12-01T14:55:08.154Z"
+  },
+  {
+   "dest": "Barcelona",
+   "origin": "VCE",
+   "destAirport": "BCN",
+   "destAirportName": "Barcellona El Prat",
+   "weekend": "2027-01-08",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-08T19:15:00",
+    "arrival": "2027-01-08T21:10:00",
+    "flight": "FR879",
+    "price": 33.87
+   },
+   "ret": {
+    "date": "2027-01-10T13:25:00",
+    "arrival": "2027-01-10T15:20:00",
+    "flight": "FR777",
+    "price": 41.63
+   },
+   "pricePerPerson": 75.5,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-08&dateIn=2027-01-10&isReturn=true&originIata=VCE&destinationIata=BCN",
+   "foundAt": "2026-12-01T14:55:08.984Z"
+  },
+  {
+   "dest": "London",
+   "origin": "VCE",
+   "destAirport": "STN",
+   "destAirportName": "Londra (Stansted)",
+   "weekend": "2027-01-08",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-08T16:45:00",
+    "arrival": "2027-01-08T18:00:00",
+    "flight": "FR793",
+    "price": 44.02
+   },
+   "ret": {
+    "date": "2027-01-10T11:45:00",
+    "arrival": "2027-01-10T14:50:00",
+    "flight": "FR794",
+    "price": 29.99
+   },
+   "pricePerPerson": 74.01,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-08&dateIn=2027-01-10&isReturn=true&originIata=VCE&destinationIata=STN",
+   "foundAt": "2026-12-01T14:55:09.812Z"
+  },
+  {
+   "dest": "Copenhagen",
+   "origin": "VCE",
+   "destAirport": "CPH",
+   "destAirportName": "Copenaghen",
+   "weekend": "2027-01-08",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-08T22:10:00",
+    "arrival": "2027-01-09T00:20:00",
+    "flight": "FR782",
+    "price": 50.99
+   },
+   "ret": {
+    "date": "2027-01-10T13:05:00",
+    "arrival": "2027-01-10T15:15:00",
+    "flight": "FR783",
+    "price": 22.99
+   },
+   "pricePerPerson": 73.98,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-08&dateIn=2027-01-10&isReturn=true&originIata=VCE&destinationIata=CPH",
+   "foundAt": "2026-12-01T14:55:10.634Z"
+  },
+  {
+   "dest": "Prague",
+   "origin": "TSF",
+   "destAirport": "PRG",
+   "destAirportName": "Praga",
+   "weekend": "2027-01-08",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-08T19:45:00",
+    "arrival": "2027-01-08T21:05:00",
+    "flight": "FR1531",
+    "price": 14.99
+   },
+   "ret": {
+    "date": "2027-01-10T17:55:00",
+    "arrival": "2027-01-10T19:15:00",
+    "flight": "FR1530",
+    "price": 76.99
+   },
+   "pricePerPerson": 91.98,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-08&dateIn=2027-01-10&isReturn=true&originIata=TSF&destinationIata=PRG",
+   "foundAt": "2026-12-01T14:55:12.376Z"
+  },
+  {
+   "dest": "Vienna",
+   "origin": "TSF",
+   "destAirport": "VIE",
+   "destAirportName": "Vienna",
+   "weekend": "2027-01-08",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-08T08:40:00",
+    "arrival": "2027-01-08T09:55:00",
+    "flight": "FR50",
+    "price": 16.99
+   },
+   "ret": {
+    "date": "2027-01-10T19:35:00",
+    "arrival": "2027-01-10T20:50:00",
+    "flight": "FR51",
+    "price": 52.76
+   },
+   "pricePerPerson": 69.75,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-08&dateIn=2027-01-10&isReturn=true&originIata=TSF&destinationIata=VIE",
+   "foundAt": "2026-12-01T14:55:13.201Z"
+  },
+  {
+   "dest": "Warsaw",
+   "origin": "TSF",
+   "destAirport": "WMI",
+   "destAirportName": "Varsavia (Modlin)",
+   "weekend": "2027-01-08",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-08T16:20:00",
+    "arrival": "2027-01-08T18:05:00",
+    "flight": "FR1461",
+    "price": 17.53
+   },
+   "ret": {
+    "date": "2027-01-10T11:05:00",
+    "arrival": "2027-01-10T13:00:00",
+    "flight": "FR1460",
+    "price": 14.99
+   },
+   "pricePerPerson": 32.52,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-08&dateIn=2027-01-10&isReturn=true&originIata=TSF&destinationIata=WMI",
+   "foundAt": "2026-12-01T14:55:14.032Z"
+  },
+  {
+   "dest": "Budapest",
+   "origin": "TSF",
+   "destAirport": "BUD",
+   "destAirportName": "Budapest",
+   "weekend": "2027-01-08",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-08T20:30:00",
+    "arrival": "2027-01-08T21:50:00",
+    "flight": "FR4306",
+    "price": 20.99
+   },
+   "ret": {
+    "date": "2027-01-10T15:35:00",
+    "arrival": "2027-01-10T17:00:00",
+    "flight": "FR4305",
+    "price": 51.99
+   },
+   "pricePerPerson": 72.98,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-08&dateIn=2027-01-10&isReturn=true&originIata=TSF&destinationIata=BUD",
+   "foundAt": "2026-12-01T14:55:14.855Z"
+  },
+  {
+   "dest": "Paris",
+   "origin": "TSF",
+   "destAirport": "BVA",
+   "destAirportName": "Parigi (Beauvais)",
+   "weekend": "2027-01-08",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-08T13:10:00",
+    "arrival": "2027-01-08T15:05:00",
+    "flight": "FR1539",
+    "price": 23.99
+   },
+   "ret": {
+    "date": "2027-01-10T10:10:00",
+    "arrival": "2027-01-10T11:45:00",
+    "flight": "FR1540",
+    "price": 44.99
+   },
+   "pricePerPerson": 68.98,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-08&dateIn=2027-01-10&isReturn=true&originIata=TSF&destinationIata=BVA",
+   "foundAt": "2026-12-01T14:55:15.679Z"
+  },
+  {
+   "dest": "Berlin",
+   "origin": "TSF",
+   "destAirport": "BER",
+   "destAirportName": "Berlino Brandeburgo",
+   "weekend": "2027-01-08",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-08T18:10:00",
+    "arrival": "2027-01-08T19:45:00",
+    "flight": "FR9165",
+    "price": 70.99
+   },
+   "ret": {
+    "date": "2027-01-10T19:40:00",
+    "arrival": "2027-01-10T21:15:00",
+    "flight": "FR9164",
+    "price": 17.77
+   },
+   "pricePerPerson": 88.76,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-08&dateIn=2027-01-10&isReturn=true&originIata=TSF&destinationIata=BER",
+   "foundAt": "2026-12-01T14:55:16.501Z"
+  },
+  {
+   "dest": "Madrid",
+   "origin": "BLQ",
+   "destAirport": "MAD",
+   "destAirportName": "Madrid",
+   "weekend": "2027-01-08",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-08T10:35:00",
+    "arrival": "2027-01-08T13:05:00",
+    "flight": "FR3813",
+    "price": 27.58
+   },
+   "ret": {
+    "date": "2027-01-10T14:45:00",
+    "arrival": "2027-01-10T17:05:00",
+    "flight": "FR3831",
+    "price": 97.99
+   },
+   "pricePerPerson": 125.57,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-08&dateIn=2027-01-10&isReturn=true&originIata=BLQ&destinationIata=MAD",
+   "foundAt": "2026-12-01T14:55:18.216Z"
+  },
+  {
+   "dest": "Warsaw",
+   "origin": "BLQ",
+   "destAirport": "WAW",
+   "destAirportName": "Varsavia (Chopin)",
+   "weekend": "2027-01-08",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-08T15:50:00",
+    "arrival": "2027-01-08T17:55:00",
+    "flight": "FR1283",
+    "price": 28.98
+   },
+   "ret": {
+    "date": "2027-01-10T12:35:00",
+    "arrival": "2027-01-10T14:40:00",
+    "flight": "FR1284",
+    "price": 35.99
+   },
+   "pricePerPerson": 64.97,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-08&dateIn=2027-01-10&isReturn=true&originIata=BLQ&destinationIata=WAW",
+   "foundAt": "2026-12-01T14:55:19.041Z"
+  },
+  {
+   "dest": "Barcelona",
+   "origin": "BLQ",
+   "destAirport": "BCN",
+   "destAirportName": "Barcellona El Prat",
+   "weekend": "2027-01-08",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-08T05:50:00",
+    "arrival": "2027-01-08T07:35:00",
+    "flight": "FR2097",
+    "price": 31.97
+   },
+   "ret": {
+    "date": "2027-01-10T12:30:00",
+    "arrival": "2027-01-10T14:15:00",
+    "flight": "FR2098",
+    "price": 74.99
+   },
+   "pricePerPerson": 106.96,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-08&dateIn=2027-01-10&isReturn=true&originIata=BLQ&destinationIata=BCN",
+   "foundAt": "2026-12-01T14:55:19.870Z"
+  },
+  {
+   "dest": "London",
+   "origin": "BLQ",
+   "destAirport": "LTN",
+   "destAirportName": "Londra (Luton)",
+   "weekend": "2027-01-08",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-08T15:55:00",
+    "arrival": "2027-01-08T17:15:00",
+    "flight": "FR3407",
+    "price": 41.99
+   },
+   "ret": null,
+   "pricePerPerson": null,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-08&dateIn=2027-01-10&isReturn=true&originIata=BLQ&destinationIata=LTN",
+   "foundAt": "2026-12-01T14:55:20.690Z"
+  },
+  {
+   "dest": "London",
+   "origin": "BLQ",
+   "destAirport": "STN",
+   "destAirportName": "Londra (Stansted)",
+   "weekend": "2027-01-08",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-08T10:15:00",
+    "arrival": "2027-01-08T11:30:00",
+    "flight": "FR195",
+    "price": 53.95
+   },
+   "ret": {
+    "date": "2027-01-10T08:05:00",
+    "arrival": "2027-01-10T11:10:00",
+    "flight": "FR194",
+    "price": 43.99
+   },
+   "pricePerPerson": 97.94,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-08&dateIn=2027-01-10&isReturn=true&originIata=BLQ&destinationIata=STN",
+   "foundAt": "2026-12-01T14:55:21.513Z"
+  },
+  {
+   "dest": "Budapest",
+   "origin": "BLQ",
+   "destAirport": "BUD",
+   "destAirportName": "Budapest",
+   "weekend": "2027-01-08",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-08T15:45:00",
+    "arrival": "2027-01-08T17:15:00",
+    "flight": "FR3826",
+    "price": 74.99
+   },
+   "ret": null,
+   "pricePerPerson": null,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-08&dateIn=2027-01-10&isReturn=true&originIata=BLQ&destinationIata=BUD",
+   "foundAt": "2026-12-01T14:55:22.346Z"
+  },
+  {
+   "dest": "Copenhagen",
+   "origin": "BLQ",
+   "destAirport": "CPH",
+   "destAirportName": "Copenaghen",
+   "weekend": "2027-01-08",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-08T16:55:00",
+    "arrival": "2027-01-08T19:05:00",
+    "flight": "FR2676",
+    "price": 80.99
+   },
+   "ret": null,
+   "pricePerPerson": null,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-08&dateIn=2027-01-10&isReturn=true&originIata=BLQ&destinationIata=CPH",
+   "foundAt": "2026-12-01T14:55:23.170Z"
+  },
+  {
+   "dest": "Warsaw",
+   "origin": "VCE",
+   "destAirport": "WAW",
+   "destAirportName": "Varsavia (Chopin)",
+   "weekend": "2027-01-15",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-15T06:05:00",
+    "arrival": "2027-01-15T08:05:00",
+    "flight": "FR550",
+    "price": 14.99
+   },
+   "ret": null,
+   "pricePerPerson": null,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-15&dateIn=2027-01-17&isReturn=true&originIata=VCE&destinationIata=WAW",
+   "foundAt": "2026-12-01T14:55:24.922Z"
+  },
+  {
+   "dest": "London",
+   "origin": "VCE",
+   "destAirport": "LTN",
+   "destAirportName": "Londra (Luton)",
+   "weekend": "2027-01-15",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-15T19:00:00",
+    "arrival": "2027-01-15T20:10:00",
+    "flight": "FR742",
+    "price": 16.99
+   },
+   "ret": {
+    "date": "2027-01-17T07:25:00",
+    "arrival": "2027-01-17T10:35:00",
+    "flight": "FR524",
+    "price": 19.99
+   },
+   "pricePerPerson": 36.98,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-15&dateIn=2027-01-17&isReturn=true&originIata=VCE&destinationIata=LTN",
+   "foundAt": "2026-12-01T14:55:25.744Z"
+  },
+  {
+   "dest": "Madrid",
+   "origin": "VCE",
+   "destAirport": "MAD",
+   "destAirportName": "Madrid",
+   "weekend": "2027-01-15",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-15T06:15:00",
+    "arrival": "2027-01-15T08:55:00",
+    "flight": "FR1207",
+    "price": 21.99
+   },
+   "ret": {
+    "date": "2027-01-17T09:40:00",
+    "arrival": "2027-01-17T12:10:00",
+    "flight": "FR1206",
+    "price": 21.99
+   },
+   "pricePerPerson": 43.98,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-15&dateIn=2027-01-17&isReturn=true&originIata=VCE&destinationIata=MAD",
+   "foundAt": "2026-12-01T14:55:26.568Z"
+  },
+  {
+   "dest": "London",
+   "origin": "VCE",
+   "destAirport": "STN",
+   "destAirportName": "Londra (Stansted)",
+   "weekend": "2027-01-15",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-15T16:45:00",
+    "arrival": "2027-01-15T18:00:00",
+    "flight": "FR793",
+    "price": 22.99
+   },
+   "ret": {
+    "date": "2027-01-17T11:45:00",
+    "arrival": "2027-01-17T14:50:00",
+    "flight": "FR794",
+    "price": 30.73
+   },
+   "pricePerPerson": 53.72,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-15&dateIn=2027-01-17&isReturn=true&originIata=VCE&destinationIata=STN",
+   "foundAt": "2026-12-01T14:55:27.399Z"
+  },
+  {
+   "dest": "Copenhagen",
+   "origin": "VCE",
+   "destAirport": "CPH",
+   "destAirportName": "Copenaghen",
+   "weekend": "2027-01-15",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-15T22:10:00",
+    "arrival": "2027-01-16T00:20:00",
+    "flight": "FR782",
+    "price": 35.51
+   },
+   "ret": {
+    "date": "2027-01-17T13:05:00",
+    "arrival": "2027-01-17T15:15:00",
+    "flight": "FR783",
+    "price": 34.67
+   },
+   "pricePerPerson": 70.18,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-15&dateIn=2027-01-17&isReturn=true&originIata=VCE&destinationIata=CPH",
+   "foundAt": "2026-12-01T14:55:28.242Z"
+  },
+  {
+   "dest": "Barcelona",
+   "origin": "VCE",
+   "destAirport": "BCN",
+   "destAirportName": "Barcellona El Prat",
+   "weekend": "2027-01-15",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-15T19:15:00",
+    "arrival": "2027-01-15T21:10:00",
+    "flight": "FR879",
+    "price": 37.99
+   },
+   "ret": {
+    "date": "2027-01-17T13:25:00",
+    "arrival": "2027-01-17T15:20:00",
+    "flight": "FR777",
+    "price": 19.99
+   },
+   "pricePerPerson": 57.98,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-15&dateIn=2027-01-17&isReturn=true&originIata=VCE&destinationIata=BCN",
+   "foundAt": "2026-12-01T14:55:29.071Z"
+  },
+  {
+   "dest": "Warsaw",
+   "origin": "TSF",
+   "destAirport": "WMI",
+   "destAirportName": "Varsavia (Modlin)",
+   "weekend": "2027-01-15",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-15T16:20:00",
+    "arrival": "2027-01-15T18:05:00",
+    "flight": "FR1461",
+    "price": 14.99
+   },
+   "ret": {
+    "date": "2027-01-17T11:05:00",
+    "arrival": "2027-01-17T13:00:00",
+    "flight": "FR1460",
+    "price": 57.37
+   },
+   "pricePerPerson": 72.36,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-15&dateIn=2027-01-17&isReturn=true&originIata=TSF&destinationIata=WMI",
+   "foundAt": "2026-12-01T14:55:30.746Z"
+  },
+  {
+   "dest": "Vienna",
+   "origin": "TSF",
+   "destAirport": "VIE",
+   "destAirportName": "Vienna",
+   "weekend": "2027-01-15",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-15T08:40:00",
+    "arrival": "2027-01-15T09:55:00",
+    "flight": "FR50",
+    "price": 15.99
+   },
+   "ret": {
+    "date": "2027-01-17T19:35:00",
+    "arrival": "2027-01-17T20:50:00",
+    "flight": "FR51",
+    "price": 72.24
+   },
+   "pricePerPerson": 88.23,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-15&dateIn=2027-01-17&isReturn=true&originIata=TSF&destinationIata=VIE",
+   "foundAt": "2026-12-01T14:55:31.570Z"
+  },
+  {
+   "dest": "Budapest",
+   "origin": "TSF",
+   "destAirport": "BUD",
+   "destAirportName": "Budapest",
+   "weekend": "2027-01-15",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-15T20:30:00",
+    "arrival": "2027-01-15T21:50:00",
+    "flight": "FR4306",
+    "price": 24.99
+   },
+   "ret": {
+    "date": "2027-01-17T15:35:00",
+    "arrival": "2027-01-17T17:00:00",
+    "flight": "FR4305",
+    "price": 30.73
+   },
+   "pricePerPerson": 55.72,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-15&dateIn=2027-01-17&isReturn=true&originIata=TSF&destinationIata=BUD",
+   "foundAt": "2026-12-01T14:55:32.394Z"
+  },
+  {
+   "dest": "Paris",
+   "origin": "TSF",
+   "destAirport": "BVA",
+   "destAirportName": "Parigi (Beauvais)",
+   "weekend": "2027-01-15",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-15T13:10:00",
+    "arrival": "2027-01-15T15:05:00",
+    "flight": "FR1539",
+    "price": 29.07
+   },
+   "ret": {
+    "date": "2027-01-17T10:10:00",
+    "arrival": "2027-01-17T11:45:00",
+    "flight": "FR1540",
+    "price": 19.99
+   },
+   "pricePerPerson": 49.06,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-15&dateIn=2027-01-17&isReturn=true&originIata=TSF&destinationIata=BVA",
+   "foundAt": "2026-12-01T14:55:33.221Z"
+  },
+  {
+   "dest": "Prague",
+   "origin": "TSF",
+   "destAirport": "PRG",
+   "destAirportName": "Praga",
+   "weekend": "2027-01-15",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-15T19:45:00",
+    "arrival": "2027-01-15T21:05:00",
+    "flight": "FR1531",
+    "price": 33.99
+   },
+   "ret": {
+    "date": "2027-01-17T17:55:00",
+    "arrival": "2027-01-17T19:15:00",
+    "flight": "FR1530",
+    "price": 82.99
+   },
+   "pricePerPerson": 116.98,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-15&dateIn=2027-01-17&isReturn=true&originIata=TSF&destinationIata=PRG",
+   "foundAt": "2026-12-01T14:55:34.039Z"
+  },
+  {
+   "dest": "Berlin",
+   "origin": "TSF",
+   "destAirport": "BER",
+   "destAirportName": "Berlino Brandeburgo",
+   "weekend": "2027-01-15",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-15T18:10:00",
+    "arrival": "2027-01-15T19:45:00",
+    "flight": "FR9165",
+    "price": 40.99
+   },
+   "ret": {
+    "date": "2027-01-17T19:40:00",
+    "arrival": "2027-01-17T21:15:00",
+    "flight": "FR9164",
+    "price": 23.17
+   },
+   "pricePerPerson": 64.16,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-15&dateIn=2027-01-17&isReturn=true&originIata=TSF&destinationIata=BER",
+   "foundAt": "2026-12-01T14:55:34.859Z"
+  },
+  {
+   "dest": "Budapest",
+   "origin": "BLQ",
+   "destAirport": "BUD",
+   "destAirportName": "Budapest",
+   "weekend": "2027-01-15",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-15T15:45:00",
+    "arrival": "2027-01-15T17:15:00",
+    "flight": "FR3826",
+    "price": 19.99
+   },
+   "ret": null,
+   "pricePerPerson": null,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-15&dateIn=2027-01-17&isReturn=true&originIata=BLQ&destinationIata=BUD",
+   "foundAt": "2026-12-01T14:55:36.626Z"
+  },
+  {
+   "dest": "Warsaw",
+   "origin": "BLQ",
+   "destAirport": "WAW",
+   "destAirportName": "Varsavia (Chopin)",
+   "weekend": "2027-01-15",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-15T15:50:00",
+    "arrival": "2027-01-15T17:55:00",
+    "flight": "FR1283",
+    "price": 21.49
+   },
+   "ret": {
+    "date": "2027-01-17T12:35:00",
+    "arrival": "2027-01-17T14:40:00",
+    "flight": "FR1284",
+    "price": 19.99
+   },
+   "pricePerPerson": 41.48,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-15&dateIn=2027-01-17&isReturn=true&originIata=BLQ&destinationIata=WAW",
+   "foundAt": "2026-12-01T14:55:37.445Z"
+  },
+  {
+   "dest": "Copenhagen",
+   "origin": "BLQ",
+   "destAirport": "CPH",
+   "destAirportName": "Copenaghen",
+   "weekend": "2027-01-15",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-15T16:55:00",
+    "arrival": "2027-01-15T19:05:00",
+    "flight": "FR2676",
+    "price": 34.99
+   },
+   "ret": null,
+   "pricePerPerson": null,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-15&dateIn=2027-01-17&isReturn=true&originIata=BLQ&destinationIata=CPH",
+   "foundAt": "2026-12-01T14:55:38.266Z"
+  },
+  {
+   "dest": "London",
+   "origin": "BLQ",
+   "destAirport": "LTN",
+   "destAirportName": "Londra (Luton)",
+   "weekend": "2027-01-15",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-15T15:55:00",
+    "arrival": "2027-01-15T17:15:00",
+    "flight": "FR3407",
+    "price": 35.17
+   },
+   "ret": null,
+   "pricePerPerson": null,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-15&dateIn=2027-01-17&isReturn=true&originIata=BLQ&destinationIata=LTN",
+   "foundAt": "2026-12-01T14:55:39.090Z"
+  },
+  {
+   "dest": "Barcelona",
+   "origin": "BLQ",
+   "destAirport": "BCN",
+   "destAirportName": "Barcellona El Prat",
+   "weekend": "2027-01-15",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-15T05:50:00",
+    "arrival": "2027-01-15T07:35:00",
+    "flight": "FR2097",
+    "price": 38.99
+   },
+   "ret": {
+    "date": "2027-01-17T12:30:00",
+    "arrival": "2027-01-17T14:15:00",
+    "flight": "FR2098",
+    "price": 45.99
+   },
+   "pricePerPerson": 84.98,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-15&dateIn=2027-01-17&isReturn=true&originIata=BLQ&destinationIata=BCN",
+   "foundAt": "2026-12-01T14:55:39.911Z"
+  },
+  {
+   "dest": "Madrid",
+   "origin": "BLQ",
+   "destAirport": "MAD",
+   "destAirportName": "Madrid",
+   "weekend": "2027-01-15",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-15T10:35:00",
+    "arrival": "2027-01-15T13:05:00",
+    "flight": "FR3813",
+    "price": 45.99
+   },
+   "ret": {
+    "date": "2027-01-17T14:45:00",
+    "arrival": "2027-01-17T17:05:00",
+    "flight": "FR3831",
+    "price": 44.99
+   },
+   "pricePerPerson": 90.98,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-15&dateIn=2027-01-17&isReturn=true&originIata=BLQ&destinationIata=MAD",
+   "foundAt": "2026-12-01T14:55:40.739Z"
+  },
+  {
+   "dest": "London",
+   "origin": "BLQ",
+   "destAirport": "STN",
+   "destAirportName": "Londra (Stansted)",
+   "weekend": "2027-01-15",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-15T10:15:00",
+    "arrival": "2027-01-15T11:30:00",
+    "flight": "FR195",
+    "price": 75.03
+   },
+   "ret": {
+    "date": "2027-01-17T08:05:00",
+    "arrival": "2027-01-17T11:10:00",
+    "flight": "FR194",
+    "price": 16.99
+   },
+   "pricePerPerson": 92.02,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-15&dateIn=2027-01-17&isReturn=true&originIata=BLQ&destinationIata=STN",
+   "foundAt": "2026-12-01T14:55:41.564Z"
+  },
+  {
+   "dest": "Warsaw",
+   "origin": "VCE",
+   "destAirport": "WAW",
+   "destAirportName": "Varsavia (Chopin)",
+   "weekend": "2027-01-22",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-22T06:05:00",
+    "arrival": "2027-01-22T08:05:00",
+    "flight": "FR550",
+    "price": 16.99
+   },
+   "ret": null,
+   "pricePerPerson": null,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-22&dateIn=2027-01-24&isReturn=true&originIata=VCE&destinationIata=WAW",
+   "foundAt": "2026-12-01T14:55:43.234Z"
+  },
+  {
+   "dest": "Madrid",
+   "origin": "VCE",
+   "destAirport": "MAD",
+   "destAirportName": "Madrid",
+   "weekend": "2027-01-22",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-22T06:15:00",
+    "arrival": "2027-01-22T08:55:00",
+    "flight": "FR1207",
+    "price": 24.99
+   },
+   "ret": {
+    "date": "2027-01-24T09:40:00",
+    "arrival": "2027-01-24T12:10:00",
+    "flight": "FR1206",
+    "price": 36.99
+   },
+   "pricePerPerson": 61.98,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-22&dateIn=2027-01-24&isReturn=true&originIata=VCE&destinationIata=MAD",
+   "foundAt": "2026-12-01T14:55:44.056Z"
+  },
+  {
+   "dest": "London",
+   "origin": "VCE",
+   "destAirport": "LTN",
+   "destAirportName": "Londra (Luton)",
+   "weekend": "2027-01-22",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-22T19:00:00",
+    "arrival": "2027-01-22T20:10:00",
+    "flight": "FR742",
+    "price": 25.05
+   },
+   "ret": {
+    "date": "2027-01-24T07:25:00",
+    "arrival": "2027-01-24T10:35:00",
+    "flight": "FR524",
+    "price": 16.99
+   },
+   "pricePerPerson": 42.04,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-22&dateIn=2027-01-24&isReturn=true&originIata=VCE&destinationIata=LTN",
+   "foundAt": "2026-12-01T14:55:44.880Z"
+  },
+  {
+   "dest": "Barcelona",
+   "origin": "VCE",
+   "destAirport": "BCN",
+   "destAirportName": "Barcellona El Prat",
+   "weekend": "2027-01-22",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-22T19:15:00",
+    "arrival": "2027-01-22T21:10:00",
+    "flight": "FR879",
+    "price": 39.99
+   },
+   "ret": {
+    "date": "2027-01-24T13:25:00",
+    "arrival": "2027-01-24T15:20:00",
+    "flight": "FR777",
+    "price": 36.99
+   },
+   "pricePerPerson": 76.98,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-22&dateIn=2027-01-24&isReturn=true&originIata=VCE&destinationIata=BCN",
+   "foundAt": "2026-12-01T14:55:45.702Z"
+  },
+  {
+   "dest": "London",
+   "origin": "VCE",
+   "destAirport": "STN",
+   "destAirportName": "Londra (Stansted)",
+   "weekend": "2027-01-22",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-22T09:30:00",
+    "arrival": "2027-01-22T10:45:00",
+    "flight": "FR799",
+    "price": 41.62
+   },
+   "ret": {
+    "date": "2027-01-24T11:45:00",
+    "arrival": "2027-01-24T14:50:00",
+    "flight": "FR794",
+    "price": 36.99
+   },
+   "pricePerPerson": 78.61,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-22&dateIn=2027-01-24&isReturn=true&originIata=VCE&destinationIata=STN",
+   "foundAt": "2026-12-01T14:55:46.522Z"
+  },
+  {
+   "dest": "Copenhagen",
+   "origin": "VCE",
+   "destAirport": "CPH",
+   "destAirportName": "Copenaghen",
+   "weekend": "2027-01-22",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-22T22:10:00",
+    "arrival": "2027-01-23T00:20:00",
+    "flight": "FR782",
+    "price": 42.99
+   },
+   "ret": {
+    "date": "2027-01-24T13:05:00",
+    "arrival": "2027-01-24T15:15:00",
+    "flight": "FR783",
+    "price": 34.99
+   },
+   "pricePerPerson": 77.98,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-22&dateIn=2027-01-24&isReturn=true&originIata=VCE&destinationIata=CPH",
+   "foundAt": "2026-12-01T14:55:47.346Z"
+  },
+  {
+   "dest": "Warsaw",
+   "origin": "TSF",
+   "destAirport": "WMI",
+   "destAirportName": "Varsavia (Modlin)",
+   "weekend": "2027-01-22",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-22T16:20:00",
+    "arrival": "2027-01-22T18:05:00",
+    "flight": "FR1461",
+    "price": 17.28
+   },
+   "ret": {
+    "date": "2027-01-24T11:05:00",
+    "arrival": "2027-01-24T13:00:00",
+    "flight": "FR1460",
+    "price": 14.99
+   },
+   "pricePerPerson": 32.27,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-22&dateIn=2027-01-24&isReturn=true&originIata=TSF&destinationIata=WMI",
+   "foundAt": "2026-12-01T14:55:49.013Z"
+  },
+  {
+   "dest": "Prague",
+   "origin": "TSF",
+   "destAirport": "PRG",
+   "destAirportName": "Praga",
+   "weekend": "2027-01-22",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-22T19:45:00",
+    "arrival": "2027-01-22T21:05:00",
+    "flight": "FR1531",
+    "price": 18.39
+   },
+   "ret": {
+    "date": "2027-01-24T17:55:00",
+    "arrival": "2027-01-24T19:15:00",
+    "flight": "FR1530",
+    "price": 79.66
+   },
+   "pricePerPerson": 98.05,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-22&dateIn=2027-01-24&isReturn=true&originIata=TSF&destinationIata=PRG",
+   "foundAt": "2026-12-01T14:55:49.849Z"
+  },
+  {
+   "dest": "Paris",
+   "origin": "TSF",
+   "destAirport": "BVA",
+   "destAirportName": "Parigi (Beauvais)",
+   "weekend": "2027-01-22",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-22T13:10:00",
+    "arrival": "2027-01-22T15:05:00",
+    "flight": "FR1539",
+    "price": 18.99
+   },
+   "ret": {
+    "date": "2027-01-24T10:10:00",
+    "arrival": "2027-01-24T11:45:00",
+    "flight": "FR1540",
+    "price": 15.99
+   },
+   "pricePerPerson": 34.98,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-22&dateIn=2027-01-24&isReturn=true&originIata=TSF&destinationIata=BVA",
+   "foundAt": "2026-12-01T14:55:50.681Z"
+  },
+  {
+   "dest": "Vienna",
+   "origin": "TSF",
+   "destAirport": "VIE",
+   "destAirportName": "Vienna",
+   "weekend": "2027-01-22",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-22T08:40:00",
+    "arrival": "2027-01-22T09:55:00",
+    "flight": "FR50",
+    "price": 22.34
+   },
+   "ret": {
+    "date": "2027-01-24T19:35:00",
+    "arrival": "2027-01-24T20:50:00",
+    "flight": "FR51",
+    "price": 43.74
+   },
+   "pricePerPerson": 66.08,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-22&dateIn=2027-01-24&isReturn=true&originIata=TSF&destinationIata=VIE",
+   "foundAt": "2026-12-01T14:55:51.504Z"
+  },
+  {
+   "dest": "Budapest",
+   "origin": "TSF",
+   "destAirport": "BUD",
+   "destAirportName": "Budapest",
+   "weekend": "2027-01-22",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-22T20:30:00",
+    "arrival": "2027-01-22T21:50:00",
+    "flight": "FR4306",
+    "price": 22.99
+   },
+   "ret": {
+    "date": "2027-01-24T15:35:00",
+    "arrival": "2027-01-24T17:00:00",
+    "flight": "FR4305",
+    "price": 32.99
+   },
+   "pricePerPerson": 55.98,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-22&dateIn=2027-01-24&isReturn=true&originIata=TSF&destinationIata=BUD",
+   "foundAt": "2026-12-01T14:55:52.329Z"
+  },
+  {
+   "dest": "Berlin",
+   "origin": "TSF",
+   "destAirport": "BER",
+   "destAirportName": "Berlino Brandeburgo",
+   "weekend": "2027-01-22",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-22T18:10:00",
+    "arrival": "2027-01-22T19:45:00",
+    "flight": "FR9165",
+    "price": 37.62
+   },
+   "ret": {
+    "date": "2027-01-24T19:40:00",
+    "arrival": "2027-01-24T21:15:00",
+    "flight": "FR9164",
+    "price": 34.04
+   },
+   "pricePerPerson": 71.66,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-22&dateIn=2027-01-24&isReturn=true&originIata=TSF&destinationIata=BER",
+   "foundAt": "2026-12-01T14:55:53.148Z"
+  },
+  {
+   "dest": "Warsaw",
+   "origin": "BLQ",
+   "destAirport": "WAW",
+   "destAirportName": "Varsavia (Chopin)",
+   "weekend": "2027-01-22",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-22T15:50:00",
+    "arrival": "2027-01-22T17:55:00",
+    "flight": "FR1283",
+    "price": 18.99
+   },
+   "ret": {
+    "date": "2027-01-24T12:35:00",
+    "arrival": "2027-01-24T14:40:00",
+    "flight": "FR1284",
+    "price": 19.99
+   },
+   "pricePerPerson": 38.98,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-22&dateIn=2027-01-24&isReturn=true&originIata=BLQ&destinationIata=WAW",
+   "foundAt": "2026-12-01T14:55:54.876Z"
+  },
+  {
+   "dest": "Budapest",
+   "origin": "BLQ",
+   "destAirport": "BUD",
+   "destAirportName": "Budapest",
+   "weekend": "2027-01-22",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-22T15:45:00",
+    "arrival": "2027-01-22T17:15:00",
+    "flight": "FR3826",
+    "price": 19.99
+   },
+   "ret": null,
+   "pricePerPerson": null,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-22&dateIn=2027-01-24&isReturn=true&originIata=BLQ&destinationIata=BUD",
+   "foundAt": "2026-12-01T14:55:55.698Z"
+  },
+  {
+   "dest": "Barcelona",
+   "origin": "BLQ",
+   "destAirport": "BCN",
+   "destAirportName": "Barcellona El Prat",
+   "weekend": "2027-01-22",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-22T05:50:00",
+    "arrival": "2027-01-22T07:35:00",
+    "flight": "FR2097",
+    "price": 28.98
+   },
+   "ret": {
+    "date": "2027-01-24T20:50:00",
+    "arrival": "2027-01-24T22:35:00",
+    "flight": "FR575",
+    "price": 73.99
+   },
+   "pricePerPerson": 102.97,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-22&dateIn=2027-01-24&isReturn=true&originIata=BLQ&destinationIata=BCN",
+   "foundAt": "2026-12-01T14:55:56.518Z"
+  },
+  {
+   "dest": "London",
+   "origin": "BLQ",
+   "destAirport": "LTN",
+   "destAirportName": "Londra (Luton)",
+   "weekend": "2027-01-22",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-22T15:55:00",
+    "arrival": "2027-01-22T17:15:00",
+    "flight": "FR3407",
+    "price": 30.46
+   },
+   "ret": null,
+   "pricePerPerson": null,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-22&dateIn=2027-01-24&isReturn=true&originIata=BLQ&destinationIata=LTN",
+   "foundAt": "2026-12-01T14:55:57.339Z"
+  },
+  {
+   "dest": "Copenhagen",
+   "origin": "BLQ",
+   "destAirport": "CPH",
+   "destAirportName": "Copenaghen",
+   "weekend": "2027-01-22",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-22T16:55:00",
+    "arrival": "2027-01-22T19:05:00",
+    "flight": "FR2676",
+    "price": 30.81
+   },
+   "ret": null,
+   "pricePerPerson": null,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-22&dateIn=2027-01-24&isReturn=true&originIata=BLQ&destinationIata=CPH",
+   "foundAt": "2026-12-01T14:55:58.169Z"
+  },
+  {
+   "dest": "London",
+   "origin": "BLQ",
+   "destAirport": "STN",
+   "destAirportName": "Londra (Stansted)",
+   "weekend": "2027-01-22",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-22T10:15:00",
+    "arrival": "2027-01-22T11:30:00",
+    "flight": "FR195",
+    "price": 54.99
+   },
+   "ret": {
+    "date": "2027-01-24T08:05:00",
+    "arrival": "2027-01-24T11:10:00",
+    "flight": "FR194",
+    "price": 22.39
+   },
+   "pricePerPerson": 77.38,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-22&dateIn=2027-01-24&isReturn=true&originIata=BLQ&destinationIata=STN",
+   "foundAt": "2026-12-01T14:55:58.986Z"
+  },
+  {
+   "dest": "Madrid",
+   "origin": "BLQ",
+   "destAirport": "MAD",
+   "destAirportName": "Madrid",
+   "weekend": "2027-01-22",
+   "method": "ryanair-fare-finder",
+   "airline": "Ryanair",
+   "out": {
+    "date": "2027-01-22T10:35:00",
+    "arrival": "2027-01-22T13:05:00",
+    "flight": "FR3813",
+    "price": 57.1
+   },
+   "ret": {
+    "date": "2027-01-24T14:45:00",
+    "arrival": "2027-01-24T17:05:00",
+    "flight": "FR3831",
+    "price": 60.99
+   },
+   "pricePerPerson": 118.09,
+   "sourceUrl": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&dateOut=2027-01-22&dateIn=2027-01-24&isReturn=true&originIata=BLQ&destinationIata=MAD",
+   "foundAt": "2026-12-01T14:55:59.809Z"
+  }
+ ],
+ "errors": []
+}
