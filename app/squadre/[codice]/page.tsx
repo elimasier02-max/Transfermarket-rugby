@@ -2,6 +2,9 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { accento, campionatoHref, campo, coloriSociali, getCampionato, getGirone, getSocieta, getSquadra, getSquadraBySlug, gironeHref, logoUrl, societaHref, squadraHref, squadre } from "@/lib/data";
 import Logo from "@/components/Logo";
+import TabellaPartite from "@/components/TabellaPartite";
+import { eta, getClassifica, giocata, giocatoriDiSquadra, giocatoreHref, partiteDi } from "@/lib/data";
+import { etichettaValore, totaliStagione } from "@/lib/giocatori";
 import Colori from "@/components/Colori";
 import { Breadcrumb, DatiMancanti, LinkEsterno, Section, StatoBadge, Valore } from "@/components/ui";
 
@@ -21,6 +24,10 @@ export default async function PaginaSquadra({ params }: { params: Promise<{ codi
   const c = getCampionato(s.campionato);
   const g = getGirone(c.id, s.gironeSlug);
   const col = accento(soc);
+  const rosa = giocatoriDiSquadra(s.codice, c.stagione).sort((a, b) => (a.ruolo ?? "").localeCompare(b.ruolo ?? "") || a.cognome.localeCompare(b.cognome));
+  const pt = partiteDi({ squadra: s.codice, stagione: c.stagione });
+  const riga = getClassifica(c.id, s.gironeSlug)?.righe.find((r) => r.squadra === s.codice);
+  const giocate = pt.filter(giocata);
   const altre = (soc?.squadre ?? []).filter((x) => x !== s.codice).map((x) => getSquadra(x)!);
   return (
     <>
@@ -45,9 +52,29 @@ export default async function PaginaSquadra({ params }: { params: Promise<{ codi
 
       <div className="grid gap-x-6 lg:grid-cols-3">
         <div className="lg:col-span-2">
-          <Section title="Rosa"><DatiMancanti titolo="Rosa non ancora caricata" testo="La rosa 2026/27 comparirà quando sarà raccolta da fonti ufficiali (sito e social della società, comunicati). Non vengono riprese rose di stagioni precedenti." /></Section>
-          <Section title="Calendario e risultati"><DatiMancanti titolo="Calendario non ancora caricato" testo="Partite giocate e da giocare della squadra nella stagione." /></Section>
-          <Section title="Statistiche di squadra"><DatiMancanti titolo="Statistiche non disponibili" testo="Vittorie, pareggi, sconfitte, punti e mete saranno calcolati solo da risultati verificati." /></Section>
+          <Section title={`Rosa ${c.stagione}${rosa.length ? ` (${rosa.length})` : ""}`}>
+            {rosa.length ? (
+              <div className="overflow-x-auto">
+                <table className="dati">
+                  <thead><tr><th>#</th><th>Giocatore</th><th>Ruolo</th><th className="text-right">Età</th><th>Naz.</th><th className="text-right">Pres.</th><th className="text-right">Punti</th><th className="text-right">Stima del portale</th></tr></thead>
+                  <tbody>{rosa.map((g) => { const t = totaliStagione(g, c.stagione); return (
+                    <tr key={g.id}><td className="text-slate-500">{g.maglia ?? ""}</td><td><Link href={giocatoreHref(g)} className="font-medium">{g.nome} {g.cognome}</Link></td><td className="text-slate-600">{g.ruolo ?? "—"}</td><td className="text-right tabular-nums">{eta(g.dataNascita) ?? "—"}</td><td className="text-slate-600">{g.nazionalita ?? "—"}</td><td className="text-right tabular-nums">{t.presenze ?? "—"}</td><td className="text-right tabular-nums">{t.punti ?? "—"}</td><td className="text-right text-sm">{etichettaValore(g)}</td></tr>
+                  ); })}</tbody>
+                </table>
+              </div>
+            ) : <DatiMancanti titolo="Rosa non ancora caricata" testo="La rosa 2026/27 comparirà quando sarà raccolta da fonti ufficiali (sito e social della società, comunicati). Non vengono riprese rose di stagioni precedenti." />}
+          </Section>
+          <Section title="Calendario e risultati">{pt.length ? <TabellaPartite lista={pt} raggruppa={false} /> : <DatiMancanti titolo="Calendario non ancora caricato" testo="Partite giocate e da giocare della squadra nella stagione." />}</Section>
+          <Section title="Statistiche di squadra">
+            {riga ? (
+              <dl className="grid grid-cols-3 gap-4 text-center sm:grid-cols-6">
+                {([["Giocate", riga.g], ["Vinte", riga.v], ["Pari", riga.n], ["Perse", riga.p], ["Punti fatti", riga.pf], ["Punti subiti", riga.ps], ["Differenza", riga.pf - riga.ps], ["Mete fatte", riga.mf ?? "—"], ["Mete subite", riga.ms ?? "—"], ["Bonus", riga.bo != null || riga.bd != null ? (riga.bo ?? 0) + (riga.bd ?? 0) : "—"], ["Punti classifica", riga.punti]] as [string, number | string][]).map(([k, v]) => (
+                  <div key={k} className="rounded-md bg-soft p-2"><dd className="text-xl font-semibold tabular-nums">{v}</dd><dt className="text-xs text-slate-500">{k}</dt></div>
+                ))}
+              </dl>
+            ) : <DatiMancanti titolo="Statistiche non disponibili" testo="Vittorie, pareggi, sconfitte, punti e mete saranno calcolati solo da risultati verificati." />}
+            {riga && giocate.length > 0 && <p className="mt-2 text-xs text-slate-500">Da {giocate.length} partite con risultato verificato.</p>}
+          </Section>
         </div>
         <div>
           <Section title="Informazioni">

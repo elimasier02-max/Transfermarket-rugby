@@ -171,6 +171,113 @@ for c in campionati:
     c["squadre"] = [q["codice"] for q in squadre if q["campionato"] == c["id"]]
     c["gironi"] = [g["slug"] for g in gironi if g["campionato"] == c["id"]]
 
+
+# ---------------- Giocatori, partite, classifiche (Fase 2 -> Fase 3) ----------------
+# Fogli facoltativi in fonti-xlsx/: rose.xlsx, partite.xlsx, classifiche.xlsx.
+# I modelli vuoti con le colonne giuste sono in fonti-xlsx/modelli/ (generati da questo script).
+MODELLI = {
+    "rose.xlsx": {
+        "Giocatori": ["ID giocatore", "Nome", "Cognome", "Genere", "Data di nascita (gg/mm/aaaa)", "Nazionalità sportiva", "Ruolo", "Altezza (cm)", "Peso (kg)", "Foto (URL ufficiale)", "Fonte foto", "Codice squadra", "Maglia", "Stagione", "Biografia sportiva", "Stato", "Fonte"],
+        "Statistiche": ["ID giocatore", "Stagione", "Campionato", "Codice squadra", "Presenze", "Da titolare", "Minuti", "Mete", "Trasformazioni", "Punizioni", "Drop", "Punti", "Gialli", "Rossi", "Fonte"],
+        "Carriera": ["ID giocatore", "Stagione", "Squadra", "Campionato", "Paese", "Fonte"],
+        "Nazionali": ["ID giocatore", "Selezione", "Stagione", "Presenze", "Fonte"],
+        "Valori reali": ["ID giocatore", "Tipo (ingaggio / trasferimento)", "Cifra", "Fonte", "Data"],
+    },
+    "partite.xlsx": {
+        "Partite": ["ID partita", "Stagione", "Campionato (ID)", "Girone", "Giornata", "Fase", "Data (gg/mm/aaaa)", "Ora", "Codice squadra casa", "Codice squadra ospite", "Campo", "Punti casa", "Punti ospite", "Mete casa", "Mete ospite", "Bonus casa", "Bonus ospite", "Parziale", "Arbitro", "Stato", "Fonte", "Data fonte"],
+        "Eventi": ["ID partita", "Tipo (meta / trasformazione / punizione / drop / meta tecnica / giallo / rosso)", "Codice squadra", "ID giocatore", "Nome giocatore", "Minuto"],
+    },
+    "classifiche.xlsx": {
+        "Classifiche": ["Campionato (ID)", "Girone", "Stagione", "Aggiornata al", "Fonte", "Codice squadra", "G", "V", "N", "P", "PF", "PS", "MF", "MS", "BO", "BD", "Penalità", "Punti"],
+    },
+}
+(SRC / "modelli").mkdir(exist_ok=True)
+for f, fogli in MODELLI.items():
+    wb = openpyxl.Workbook(); wb.remove(wb.active)
+    for nome, cols in fogli.items():
+        ws = wb.create_sheet(nome); ws.append(cols)
+    wb.save(SRC / "modelli" / f)
+
+def num(v):
+    try:
+        return int(float(v)) if v not in ("", None) else None
+    except ValueError:
+        return None
+
+def opt(file, sheet):
+    if not (SRC / file).exists():
+        return []
+    try:
+        return rows(file, sheet)
+    except (KeyError, IndexError):
+        return []
+
+def col(r, prefix):
+    for k, v in r.items():
+        if k.startswith(prefix):
+            return v
+    return ""
+
+giocatori = {}
+for r in opt("rose.xlsx", "Giocatori"):
+    gid = col(r, "ID giocatore")
+    if not gid:
+        continue
+    giocatori[gid] = {"id": gid, "nome": col(r, "Nome"), "cognome": col(r, "Cognome"), "genere": col(r, "Genere"),
+        "dataNascita": col(r, "Data di nascita") or None, "nazionalita": col(r, "Nazionalità") or None, "ruolo": col(r, "Ruolo") or None,
+        "altezza": num(col(r, "Altezza")), "peso": num(col(r, "Peso")), "foto": col(r, "Foto") or None, "fotoFonte": col(r, "Fonte foto") or None,
+        "squadra": col(r, "Codice squadra") or None, "maglia": col(r, "Maglia") or None, "stagione": col(r, "Stagione") or "2026/27",
+        "biografia": col(r, "Biografia") or None, "carriera": [], "statistiche": [], "nazionali": [], "valoriReali": [],
+        "fonti": [{"campo": "Scheda", "stato": col(r, "Stato") or NR, "fonte": col(r, "Fonte")}]}
+for r in opt("rose.xlsx", "Statistiche"):
+    g = giocatori.get(col(r, "ID giocatore"))
+    if g:
+        g["statistiche"].append({"stagione": col(r, "Stagione"), "campionato": col(r, "Campionato"), "squadra": col(r, "Codice squadra"),
+            **{k: num(col(r, c)) for k, c in [("presenze", "Presenze"), ("titolare", "Da titolare"), ("minuti", "Minuti"), ("mete", "Mete"), ("trasformazioni", "Trasformazioni"),
+                                              ("punizioni", "Punizioni"), ("drop", "Drop"), ("punti", "Punti"), ("gialli", "Gialli"), ("rossi", "Rossi")]}, "fonte": col(r, "Fonte")})
+for r in opt("rose.xlsx", "Carriera"):
+    g = giocatori.get(col(r, "ID giocatore"))
+    if g:
+        g["carriera"].append({"stagione": col(r, "Stagione"), "squadra": col(r, "Squadra"), "campionato": col(r, "Campionato"), "paese": col(r, "Paese"), "fonte": col(r, "Fonte")})
+for r in opt("rose.xlsx", "Nazionali"):
+    g = giocatori.get(col(r, "ID giocatore"))
+    if g:
+        g["nazionali"].append({"selezione": col(r, "Selezione"), "stagione": col(r, "Stagione"), "presenze": num(col(r, "Presenze")), "fonte": col(r, "Fonte")})
+for r in opt("rose.xlsx", "Valori reali"):
+    g = giocatori.get(col(r, "ID giocatore"))
+    if g:
+        g["valoriReali"].append({"tipo": col(r, "Tipo"), "cifra": col(r, "Cifra"), "fonte": col(r, "Fonte"), "data": col(r, "Data")})
+
+gir_slug = {(g["campionato"], g["nome"]): g["slug"] for g in gironi}
+def girone_slug(camp, v):
+    return gir_slug.get((camp, v), slug(v)) if v else ""
+
+partite = {}
+for r in opt("partite.xlsx", "Partite"):
+    pid = col(r, "ID partita")
+    if not pid:
+        continue
+    camp = col(r, "Campionato")
+    partite[pid] = {"id": pid, "stagione": col(r, "Stagione"), "campionato": camp, "girone": girone_slug(camp, col(r, "Girone")), "giornata": col(r, "Giornata"),
+        "fase": col(r, "Fase") or None, "data": col(r, "Data") or None, "ora": col(r, "Ora") or None, "casa": col(r, "Codice squadra casa"), "ospite": col(r, "Codice squadra ospite"),
+        "campo": col(r, "Campo") or None, "puntiCasa": num(col(r, "Punti casa")), "puntiOspite": num(col(r, "Punti ospite")), "meteCasa": num(col(r, "Mete casa")),
+        "meteOspite": num(col(r, "Mete ospite")), "bonusCasa": num(col(r, "Bonus casa")), "bonusOspite": num(col(r, "Bonus ospite")), "parziale": col(r, "Parziale") or None,
+        "arbitro": col(r, "Arbitro") or None, "eventi": [], "stato": col(r, "Stato") or NR, "fonte": col(r, "Fonte"), "dataFonte": col(r, "Data fonte") or None}
+for r in opt("partite.xlsx", "Eventi"):
+    p = partite.get(col(r, "ID partita"))
+    if p:
+        p["eventi"].append({"tipo": col(r, "Tipo"), "squadra": col(r, "Codice squadra"), "giocatore": col(r, "ID giocatore") or None, "nome": col(r, "Nome giocatore") or None, "minuto": num(col(r, "Minuto"))})
+
+classifiche = {}
+for r in opt("classifiche.xlsx", "Classifiche"):
+    camp = col(r, "Campionato")
+    key = (camp, girone_slug(camp, col(r, "Girone")), col(r, "Stagione"))
+    c = classifiche.setdefault(key, {"campionato": key[0], "girone": key[1], "stagione": key[2], "tipo": "ufficiale", "aggiornata": col(r, "Aggiornata al"), "fonte": col(r, "Fonte"), "righe": []})
+    c["righe"].append({"squadra": col(r, "Codice squadra"), **{k.lower() if k != "Penalità" else "penalita": num(col(r, k)) or 0 for k in ["G", "V", "N", "P", "PF", "PS", "MF", "MS", "BO", "BD", "Penalità", "Punti"]}})
+for c in classifiche.values():
+    for x in c["righe"]:
+        x["punti"] = x.pop("punti", 0)
+
 # ---------------- Fonti e agenzie ----------------
 fonti = [{"tipo": r.get("Tipo", ""), "nome": r.get("Fonte", ""), "url": r.get("URL", ""), "uso": r.get("Uso", "")} for r in rows("f1.xlsx", "Fonti")]
 fonti += [{"tipo": r.get("Tipo", ""), "nome": r.get("Fonte", ""), "url": r.get("URL", ""), "uso": r.get("Uso", "")} for r in rows("f1int.xlsx", "Fonti nuove")]
@@ -186,7 +293,7 @@ copertura = {
     "societa": len(societa), "squadre": len(squadre),
     "societaConScheda": sum(1 for s in societa.values() if s["scheda"]),
     "loghi": sum(1 for s in societa.values() if (s["scheda"] or {}).get("Logo (file sul sito ufficiale)", "").startswith("http")),
-    "statiDati": stati, "giocatori": 0, "partite": 0, "classifiche": 0,
+    "statiDati": stati, "giocatori": len(giocatori), "partite": sum(1 for p in partite.values() if p["puntiCasa"] is not None), "classifiche": len(classifiche),
     "mancanti": ["Rose e schede giocatori (Fase 2, non ancora raccolte)", "Calendari, risultati e classifiche 2026/27 e archivio dal 2015/16",
                   "Serie C Sicilia (il Comitato non ha ancora pubblicato l'elenco)", "Valori di mercato: modello v6 approvato, calcolo dopo la raccolta delle rose"],
     "correzioni": correzioni,
@@ -194,6 +301,7 @@ copertura = {
 
 OUT.mkdir(exist_ok=True)
 for name, obj in [("campionati", campionati), ("gironi", gironi), ("squadre", squadre), ("societa", sorted(societa.values(), key=lambda s: s["codice"])),
-                  ("fonti", fonti), ("agenzie", agenzie), ("copertura", copertura)]:
+                  ("fonti", fonti), ("agenzie", agenzie), ("copertura", copertura),
+                  ("giocatori", list(giocatori.values())), ("partite", list(partite.values())), ("classifiche", list(classifiche.values()))]:
     (OUT / f"{name}.json").write_text(json.dumps(obj, ensure_ascii=False, indent=1))
 print(len(campionati), len(gironi), len(squadre), len(societa), copertura["societaConScheda"], copertura["loghi"], stati)

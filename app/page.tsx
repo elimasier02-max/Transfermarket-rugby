@@ -1,5 +1,7 @@
 import Link from "next/link";
-import { campionatiPrincipali, campionatoHref, copertura, getCampionato, getSquadra, getSocieta, logoUrl, squadraHref, LIVELLO_ETICHETTA, STAGIONE } from "@/lib/data";
+import { campionatiPrincipali, campionatoHref, copertura, getCampionato, getClassifica, getGironi, getSquadra, getSocieta, giocata, logoUrl, partite, squadraHref, LIVELLO_ETICHETTA, STAGIONE } from "@/lib/data";
+import TabellaPartite from "@/components/TabellaPartite";
+import TabellaClassifica from "@/components/TabellaClassifica";
 import Logo from "@/components/Logo";
 import { DatiMancanti, Section } from "@/components/ui";
 
@@ -23,6 +25,10 @@ function BloccoGenere({ genere }: { genere: "Maschile" | "Femminile" }) {
 }
 
 export default function Home() {
+  const correnti = partite.filter((p) => p.stagione === STAGIONE);
+  const ultimi = correnti.filter(giocata).sort((a, b) => (b.data ?? "").split("/").reverse().join("").localeCompare((a.data ?? "").split("/").reverse().join(""))).slice(0, 8);
+  const prossime = correnti.filter((p) => !giocata(p)).sort((a, b) => (a.data ?? "").split("/").reverse().join("").localeCompare((b.data ?? "").split("/").reverse().join(""))).slice(0, 8);
+  const clEvidenza = campionatiPrincipali.flatMap((c) => getGironi(c.id).map((g) => ({ c, g, cl: getClassifica(c.id, g.slug) }))).filter((x) => x.cl).slice(0, 2);
   const elite = getCampionato("M-ELITE");
   const eliteF = getCampionato("F-ELITE");
   const numeri = [
@@ -48,10 +54,10 @@ export default function Home() {
 
       <div className="grid gap-x-6 md:grid-cols-2">
         <Section title="Ultimi risultati">
-          <DatiMancanti titolo="Risultati non ancora caricati" testo="Calendari e risultati della stagione 2026/27 sono in raccolta. Appariranno qui solo quelli verificati." />
+          {ultimi.length ? <TabellaPartite lista={ultimi} raggruppa={false} /> : <DatiMancanti titolo="Risultati non ancora caricati" testo="Calendari e risultati della stagione 2026/27 sono in raccolta. Appariranno qui solo quelli verificati." />}
         </Section>
         <Section title="Prossime partite">
-          <DatiMancanti titolo="Calendari non ancora caricati" testo="Le giornate da disputare compariranno quando i calendari ufficiali saranno nel database." />
+          {prossime.length ? <TabellaPartite lista={prossime} raggruppa={false} /> : <DatiMancanti titolo="Calendari non ancora caricati" testo="Le giornate da disputare compariranno quando i calendari ufficiali saranno nel database." />}
         </Section>
       </div>
 
@@ -72,9 +78,14 @@ export default function Home() {
         </Section>
       ))}
 
-      <Section title="Classifiche">
+      {clEvidenza.map(({ c, g, cl }) => (
+        <Section key={c.id + g.slug} title={`Classifica · ${c.nome} · ${g.nome}`} right={<Link href="/classifiche/" className="text-sm">Tutte le classifiche →</Link>}>
+          <TabellaClassifica c={cl!} compatta />
+        </Section>
+      ))}
+      {clEvidenza.length === 0 && <Section title="Classifiche">
         <DatiMancanti titolo="Classifiche non ancora disponibili" testo={<>Verranno pubblicate solo le classifiche ufficiali o calcolate da risultati verificati. Intanto puoi consultare la <Link href="/copertura/">copertura dei dati</Link>.</>} />
-      </Section>
+      </Section>}
     </>
   );
 }

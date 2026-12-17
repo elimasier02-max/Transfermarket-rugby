@@ -1,7 +1,8 @@
 import { Fragment } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { campionatiPrincipali, getCampionatoBySlug, getGironi, getSquadra, gironeHref, LIVELLO_ETICHETTA } from "@/lib/data";
+import { campionatiPrincipali, getCampionatoBySlug, getClassifica, getGironi, getSquadra, gironeHref, LIVELLO_ETICHETTA, partiteDi } from "@/lib/data";
+import TabellaClassifica from "@/components/TabellaClassifica";
 import TabellaSquadre from "@/components/TabellaSquadre";
 import { Breadcrumb, DatiMancanti, LinkEsterno, Section, StatoBadge } from "@/components/ui";
 
@@ -43,15 +44,17 @@ export default async function PaginaCampionato({ params }: { params: Promise<{ s
       )}
 
       {gir.map((g) => (
-        <Section key={g.slug} title={g.nome} right={<Link href={gironeHref(g)} className="text-sm">Pagina del girone →</Link>}>
-          <TabellaSquadre lista={g.squadre.map((x) => getSquadra(x)!)} />
+        <Section key={g.slug} title={g.nome} right={<Link href={gironeHref(g)} className="text-sm">Calendario e classifica →</Link>}>
+          {getClassifica(c.id, g.slug) ? <TabellaClassifica c={getClassifica(c.id, g.slug)!} compatta /> : <TabellaSquadre lista={g.squadre.map((x) => getSquadra(x)!)} />}
         </Section>
       ))}
 
-      <div className="grid gap-x-6 md:grid-cols-2">
-        <Section title="Calendario e risultati"><DatiMancanti titolo="Calendario non ancora caricato" testo="Giornate disputate e da disputare, playoff e fasi finali compariranno qui dalle fonti ufficiali." /></Section>
-        <Section title="Classifica"><DatiMancanti titolo="Classifica non ancora disponibile" testo="Verrà mostrata secondo i criteri ufficiali (punti, bonus, differenza punti) quando i risultati saranno verificati." /></Section>
-      </div>
+      {partiteDi({ campionato: c.id, stagione: c.stagione }).length === 0 && (
+        <div className="grid gap-x-6 md:grid-cols-2">
+          <Section title="Calendario e risultati"><DatiMancanti titolo="Calendario non ancora caricato" testo="Giornate disputate e da disputare, playoff e fasi finali compariranno nelle pagine dei gironi dalle fonti ufficiali." /></Section>
+          <Section title="Classifica"><DatiMancanti titolo="Classifica non ancora disponibile" testo="Verrà mostrata secondo i criteri ufficiali (punti, bonus, differenza punti) quando i risultati saranno verificati." /></Section>
+        </div>
+      )}
     </>
   );
 }
