@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --color-ink: #14213d;
+  --color-brand: #1d3557;
+  --color-line: #e3e7ee;
+  --color-soft: #f5f7fa;
+}
+
+@layer base {
+  body { @apply bg-white text-ink antialiased; }
+  a { @apply text-brand; }
+  a:hover { @apply underline; }
+}
+@layer components {
+table.dati { @apply w-full text-sm border-collapse; }
+table.dati th { @apply text-left font-semibold text-slate-600 bg-soft px-3 py-2 border-b border-line whitespace-nowrap; }
+table.dati td { @apply px-3 py-2 border-b border-line align-top; }
+table.dati tr:hover td { @apply bg-slate-50; }
+}

@@ -1,0 +1,5222 @@
+[
+ {
+  "codice": "SQ-0001-F1",
+  "nome": "Rugby Forum Iulii",
+  "genere": "Femminile",
+  "tipo": "femminile - prima squadra",
+  "campionato": "F-ELITE",
+  "girone": "Girone unico",
+  "gironeSlug": "girone-unico",
+  "societa": "SOC-0001",
+  "statoUnione": "Squadra unica",
+  "idFase1": "F-ELITE-002",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0002-F1",
+  "nome": "ArredissimA Villorba",
+  "genere": "Femminile",
+  "tipo": "femminile - prima squadra",
+  "campionato": "F-ELITE",
+  "girone": "Girone unico",
+  "gironeSlug": "girone-unico",
+  "societa": "SOC-0053",
+  "statoUnione": "Corretta: squadra femminile di Villorba Rugby (fonte ufficiale villorbarugby.com)",
+  "idFase1": "F-ELITE-006",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0003-F1",
+  "nome": "Benetton Rugby",
+  "genere": "Femminile",
+  "tipo": "femminile - prima squadra",
+  "campionato": "F-ELITE",
+  "girone": "Girone unico",
+  "gironeSlug": "girone-unico",
+  "societa": "SOC-0003",
+  "statoUnione": "Squadra unica",
+  "idFase1": "F-ELITE-007",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0004-M1",
+  "nome": "Valorugby Emilia",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-ELITE",
+  "girone": "Girone unico",
+  "gironeSlug": "girone-unico",
+  "societa": "SOC-0004",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-ELITE-001",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0004-M2",
+  "nome": "Valorugby Emilia",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-B",
+  "girone": "Girone 2",
+  "gironeSlug": "girone-2",
+  "societa": "SOC-0004",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-B-012",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0005-M1",
+  "nome": "Rugby Rovigo Delta",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-ELITE",
+  "girone": "Girone unico",
+  "gironeSlug": "girone-unico",
+  "societa": "SOC-0005",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-ELITE-002",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0006-M1",
+  "nome": "Rugby Petrarca",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-ELITE",
+  "girone": "Girone unico",
+  "gironeSlug": "girone-unico",
+  "societa": "SOC-0006",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-ELITE-003",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0007-M1",
+  "nome": "Rugby Viadana 1970",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-ELITE",
+  "girone": "Girone unico",
+  "gironeSlug": "girone-unico",
+  "societa": "SOC-0007",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-ELITE-004",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0007-M2",
+  "nome": "Rugby Viadana",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-A",
+  "girone": "Girone 2",
+  "gironeSlug": "girone-2",
+  "societa": "SOC-0007",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-A-022",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0008-M1",
+  "nome": "Fiamme Oro Rugby Roma",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-ELITE",
+  "girone": "Girone unico",
+  "gironeSlug": "girone-unico",
+  "societa": "SOC-0008",
+  "statoUnione": "Unione manuale da verificare",
+  "idFase1": "M-ELITE-005",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0008-M2",
+  "nome": "Fiamme Oro Rugby",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-B",
+  "girone": "Girone 5",
+  "gironeSlug": "girone-5",
+  "societa": "SOC-0008",
+  "statoUnione": "Unione manuale da verificare",
+  "idFase1": "M-B-050",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0009-M1",
+  "nome": "Mogliano Veneto Rugby",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-ELITE",
+  "girone": "Girone unico",
+  "gironeSlug": "girone-unico",
+  "societa": "SOC-0009",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-ELITE-006",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0009-M2",
+  "nome": "Mogliano Veneto Rugby",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-B",
+  "girone": "Girone 3",
+  "gironeSlug": "girone-3",
+  "societa": "SOC-0009",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-B-028",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0010-M1",
+  "nome": "Rugby Vicenza 2025",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-ELITE",
+  "girone": "Girone unico",
+  "gironeSlug": "girone-unico",
+  "societa": "SOC-0010",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-ELITE-007",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0010-M2",
+  "nome": "Rugby Vicenza",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-B",
+  "girone": "Girone 3",
+  "gironeSlug": "girone-3",
+  "societa": "SOC-0010",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-B-029",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0011-M1",
+  "nome": "ASD Rugby Lyons",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-ELITE",
+  "girone": "Girone unico",
+  "gironeSlug": "girone-unico",
+  "societa": "SOC-0011",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-ELITE-008",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0011-M2",
+  "nome": "Rugby Lyons",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-B",
+  "girone": "Girone 2",
+  "gironeSlug": "girone-2",
+  "societa": "SOC-0011",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-B-020",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0012-M1",
+  "nome": "Biella Rugby Club",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-ELITE",
+  "girone": "Girone unico",
+  "gironeSlug": "girone-unico",
+  "societa": "SOC-0012",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-ELITE-009",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0012-M2",
+  "nome": "Biella Rugby",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-B",
+  "girone": "Girone 1",
+  "gironeSlug": "girone-1",
+  "societa": "SOC-0012",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-B-001",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0013-M1",
+  "nome": "Rugby Parabiago",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-ELITE",
+  "girone": "Girone unico",
+  "gironeSlug": "girone-unico",
+  "societa": "SOC-0013",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-ELITE-010",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0013-M2",
+  "nome": "Rugby Parabiago",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-B",
+  "girone": "Girone 1",
+  "gironeSlug": "girone-1",
+  "societa": "SOC-0013",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-B-007",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0014-F1",
+  "nome": "Roma Women Rugby",
+  "genere": "Femminile",
+  "tipo": "femminile - prima squadra",
+  "campionato": "F-A",
+  "girone": "Girone 1 (meritocratico)",
+  "gironeSlug": "girone-1-meritocratico",
+  "societa": "SOC-0014",
+  "statoUnione": "Squadra unica",
+  "idFase1": "F-A-003",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0015-F1",
+  "nome": "Neapolis Rugby Femminile Campania Felix",
+  "genere": "Femminile",
+  "tipo": "femminile - prima squadra",
+  "campionato": "F-A",
+  "girone": "Girone 1 (meritocratico)",
+  "gironeSlug": "girone-1-meritocratico",
+  "societa": "SOC-0015",
+  "statoUnione": "Squadra unica",
+  "idFase1": "F-A-006",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0016-F1",
+  "nome": "Lyons Tortona",
+  "genere": "Femminile",
+  "tipo": "femminile - prima squadra",
+  "campionato": "F-A",
+  "girone": "Girone 2",
+  "gironeSlug": "girone-2",
+  "societa": "SOC-0016",
+  "statoUnione": "Squadra unica",
+  "idFase1": "F-A-008",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0017-F1",
+  "nome": "Rebels Rugby VI Est Asd",
+  "genere": "Femminile",
+  "tipo": "femminile - prima squadra",
+  "campionato": "F-A",
+  "girone": "Girone 3",
+  "gironeSlug": "girone-3",
+  "societa": "SOC-0017",
+  "statoUnione": "Squadra unica",
+  "idFase1": "F-A-012",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0018-F1",
+  "nome": "Linci Rugby Club Femminile Milano",
+  "genere": "Femminile",
+  "tipo": "femminile - prima squadra",
+  "campionato": "F-A",
+  "girone": "Girone 3",
+  "gironeSlug": "girone-3",
+  "societa": "SOC-0018",
+  "statoUnione": "Squadra unica",
+  "idFase1": "F-A-015",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0019-F1",
+  "nome": "Unione Rugbistica Anconitana",
+  "genere": "Femminile",
+  "tipo": "femminile - prima squadra",
+  "campionato": "F-A",
+  "girone": "Girone 4",
+  "gironeSlug": "girone-4",
+  "societa": "SOC-0019",
+  "statoUnione": "Squadra unica",
+  "idFase1": "F-A-016",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0020-F1",
+  "nome": "Cus L'Aquila",
+  "genere": "Femminile",
+  "tipo": "femminile - prima squadra",
+  "campionato": "F-A",
+  "girone": "Girone 4",
+  "gironeSlug": "girone-4",
+  "societa": "SOC-0020",
+  "statoUnione": "Squadra unica",
+  "idFase1": "F-A-017",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0021-F1",
+  "nome": "ASD Bisceglie",
+  "genere": "Femminile",
+  "tipo": "femminile - prima squadra",
+  "campionato": "F-A",
+  "girone": "Girone 4",
+  "gironeSlug": "girone-4",
+  "societa": "SOC-0021",
+  "statoUnione": "Squadra unica",
+  "idFase1": "F-A-018",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0022-F1",
+  "nome": "Asd Rugby I Briganti",
+  "genere": "Femminile",
+  "tipo": "femminile - prima squadra",
+  "campionato": "F-A",
+  "girone": "Girone 4",
+  "gironeSlug": "girone-4",
+  "societa": "SOC-0022",
+  "statoUnione": "Squadra unica",
+  "idFase1": "F-A-020",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0023-M1",
+  "nome": "Avezzano Rugby",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-A",
+  "girone": "Girone 1 (meritocratico)",
+  "gironeSlug": "girone-1-meritocratico",
+  "societa": "SOC-0023",
+  "statoUnione": "Unione manuale da verificare",
+  "idFase1": "M-A-001",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0023-M2",
+  "nome": "Isweb Avezzano Rugby",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-C",
+  "girone": "Lazio-Abruzzo - Fase qualificazione Girone Nord",
+  "gironeSlug": "lazio-abruzzo-fase-qualificazione-girone-nord",
+  "societa": "SOC-0023",
+  "statoUnione": "Unione manuale da verificare",
+  "idFase1": "M-C-030",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://lazio.federugby.it/attachments/article/4711/Programmazione%20Serie%20C%20%20Fase%20qualificazione%20-%20Girone%20Nord%20s.s.%202026_27.pdf",
+   "data": "07/10/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0024-M1",
+  "nome": "Rugby Parma",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-A",
+  "girone": "Girone 1 (meritocratico)",
+  "gironeSlug": "girone-1-meritocratico",
+  "societa": "SOC-0024",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-A-002",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0024-M2",
+  "nome": "Rugby Parma",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-B",
+  "girone": "Girone 2",
+  "gironeSlug": "girone-2",
+  "societa": "SOC-0024",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-B-016",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0024-F1",
+  "nome": "Rugby Parma FC 1931",
+  "genere": "Femminile",
+  "tipo": "femminile - prima squadra",
+  "campionato": "F-A",
+  "girone": "Girone 2",
+  "gironeSlug": "girone-2",
+  "societa": "SOC-0024",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "F-A-011",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0025-M1",
+  "nome": "Unione Rugby Capitolina",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-A",
+  "girone": "Girone 1 (meritocratico)",
+  "gironeSlug": "girone-1-meritocratico",
+  "societa": "SOC-0025",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-A-003",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0025-M2",
+  "nome": "Unione Rugby Capitolina",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-B",
+  "girone": "Girone 5",
+  "gironeSlug": "girone-5",
+  "societa": "SOC-0025",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-B-044",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0025-F1",
+  "nome": "Unione Rugby Capitolina",
+  "genere": "Femminile",
+  "tipo": "femminile - prima squadra",
+  "campionato": "F-ELITE",
+  "girone": "Girone unico",
+  "gironeSlug": "girone-unico",
+  "societa": "SOC-0025",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "F-ELITE-003",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0026-M1",
+  "nome": "Piacenza Rugby",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-A",
+  "girone": "Girone 1 (meritocratico)",
+  "gironeSlug": "girone-1-meritocratico",
+  "societa": "SOC-0026",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-A-004",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": "Ripescata (secondo Rugbymeet)"
+ },
+ {
+  "codice": "SQ-0026-M2",
+  "nome": "PIACENZA RUGBY",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-C",
+  "girone": "Lombardia - Regular season territoriale Girone 3",
+  "gironeSlug": "lombardia-regular-season-territoriale-girone-3",
+  "societa": "SOC-0026",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-C-106",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://lombardia.federugby.it/campionati-2/serie-c-campionati.html?download=3505:comunicato-serie-c",
+   "data": "14/09/2026"
+  },
+  "noteFonte": "Nome letto dal PDF ufficiale con estrazione automatica: ricontrollare la grafia a vista; società emiliana (prima squadra in Serie A, M-A-004): probabile squadra cadetta, da verificare"
+ },
+ {
+  "codice": "SQ-0027-M1",
+  "nome": "Rugby Calvisano",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-A",
+  "girone": "Girone 1 (meritocratico)",
+  "gironeSlug": "girone-1-meritocratico",
+  "societa": "SOC-0027",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-A-005",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0027-F1",
+  "nome": "Rugby Calvisano SSD",
+  "genere": "Femminile",
+  "tipo": "femminile - prima squadra",
+  "campionato": "F-A",
+  "girone": "Girone 3",
+  "gironeSlug": "girone-3",
+  "societa": "SOC-0027",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "F-A-013",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": "Nel comunicato FIR scritto 'Rugby Calvisano, SSD' (probabile refuso)"
+ },
+ {
+  "codice": "SQ-0028-M1",
+  "nome": "CUS Torino",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-A",
+  "girone": "Girone 1 (meritocratico)",
+  "gironeSlug": "girone-1-meritocratico",
+  "societa": "SOC-0028",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-A-006",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0028-M2",
+  "nome": "CUS Torino (cadetta)",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-C",
+  "girone": "Piemonte - I fase Girone 1",
+  "gironeSlug": "piemonte-i-fase-girone-1",
+  "societa": "SOC-0028",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-C-057",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.rugbypiemonte.it/campionati/campionato-regionale-serie-c/",
+   "data": "2026/27 (pagina CR)"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0028-F1",
+  "nome": "CUS Torino",
+  "genere": "Femminile",
+  "tipo": "femminile - prima squadra",
+  "campionato": "F-ELITE",
+  "girone": "Girone unico",
+  "gironeSlug": "girone-unico",
+  "societa": "SOC-0028",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "F-ELITE-005",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0029-M1",
+  "nome": "VII Rugby Torino",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-A",
+  "girone": "Girone 1 (meritocratico)",
+  "gironeSlug": "girone-1-meritocratico",
+  "societa": "SOC-0029",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-A-007",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0029-M2",
+  "nome": "VII Torino (cadetta)",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-C",
+  "girone": "Piemonte - I fase Girone 2",
+  "gironeSlug": "piemonte-i-fase-girone-2",
+  "societa": "SOC-0029",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-C-068",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.rugbypiemonte.it/campionati/campionato-regionale-serie-c/",
+   "data": "2026/27 (pagina CR)"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0030-M1",
+  "nome": "Livorno Rugby",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-A",
+  "girone": "Girone 1 (meritocratico)",
+  "gironeSlug": "girone-1-meritocratico",
+  "societa": "SOC-0030",
+  "statoUnione": "Unione manuale da verificare",
+  "idFase1": "M-A-008",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0030-M2",
+  "nome": "Livorno Rugby SSD S.r.l.",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-C",
+  "girone": "Toscana - Fase di qualificazione Girone 1",
+  "gironeSlug": "toscana-fase-di-qualificazione-girone-1",
+  "societa": "SOC-0030",
+  "statoUnione": "Unione manuale da verificare",
+  "idFase1": "M-C-115",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.rugbytoscana.it/wp-content/uploads/2026/10/C1-Com-01-181026.pdf",
+   "data": "21/10/2026"
+  },
+  "noteFonte": "Nome letto dal PDF ufficiale con estrazione automatica: ricontrollare la grafia a vista; girone letto dalla classifica del comunicato GST C1/01"
+ },
+ {
+  "codice": "SQ-0031-M1",
+  "nome": "Rugby Club Cavalieri",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-A",
+  "girone": "Girone 1 (meritocratico)",
+  "gironeSlug": "girone-1-meritocratico",
+  "societa": "SOC-0031",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-A-009",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": "Rugbymeet la chiama 'Cavalieri Union Prato Sesto'"
+ },
+ {
+  "codice": "SQ-0031-M2",
+  "nome": "Rugby Club Cavalieri",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-B",
+  "girone": "Girone 4",
+  "gironeSlug": "girone-4",
+  "societa": "SOC-0031",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-B-034",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": "Rugbymeet la chiama 'Cavalieri Union Prato Sesto'"
+ },
+ {
+  "codice": "SQ-0032-M1",
+  "nome": "Amatori Rugby Alghero",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-A",
+  "girone": "Girone 1 (meritocratico)",
+  "gironeSlug": "girone-1-meritocratico",
+  "societa": "SOC-0032",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-A-010",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": "Ripescata (secondo Rugbymeet)"
+ },
+ {
+  "codice": "SQ-0032-M2",
+  "nome": "Amatori Rugby Alghero (cadetta)",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-C",
+  "girone": "Sardegna - Campionato regionale (girone unico?)",
+  "gironeSlug": "sardegna-campionato-regionale-girone-unico",
+  "societa": "SOC-0032",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-C-133",
+  "partecipazione": {
+   "stato": "Fonte secondaria attendibile",
+   "fonte": "https://www.sassarinews.it/notizie/n.php?id=194910",
+   "data": "2026-12-07 00:00:00"
+  },
+  "noteFonte": "Prima squadra in Serie A (M-A-010); campione regionale in carica. Elenco del campionato forse incompleto: il sito del CR Sardo (rugbysardo.it) mostra contenuti estranei e non è utilizzabile"
+ },
+ {
+  "codice": "SQ-0033-M1",
+  "nome": "Valsugana Rugby",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-A",
+  "girone": "Girone 1 (meritocratico)",
+  "gironeSlug": "girone-1-meritocratico",
+  "societa": "SOC-0033",
+  "statoUnione": "Unione manuale da verificare",
+  "idFase1": "M-A-011",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0033-F1",
+  "nome": "Valsugana Rugby Padova",
+  "genere": "Femminile",
+  "tipo": "femminile - prima squadra",
+  "campionato": "F-ELITE",
+  "girone": "Girone unico",
+  "gironeSlug": "girone-unico",
+  "societa": "SOC-0033",
+  "statoUnione": "Unione manuale da verificare",
+  "idFase1": "F-ELITE-001",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0034-M1",
+  "nome": "Pesaro Rugby",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-A",
+  "girone": "Girone 1 (meritocratico)",
+  "gironeSlug": "girone-1-meritocratico",
+  "societa": "SOC-0034",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-A-012",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": "Ripescata (secondo Rugbymeet)"
+ },
+ {
+  "codice": "SQ-0035-M1",
+  "nome": "Modena Rugby",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-A",
+  "girone": "Girone 2",
+  "gironeSlug": "girone-2",
+  "societa": "SOC-0035",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-A-013",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0035-M2",
+  "nome": "Modena Rugby 1965",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-C",
+  "girone": "Emilia-Romagna - Girone Promozione (2a fase)",
+  "gironeSlug": "emilia-romagna-girone-promozione-2a-fase",
+  "societa": "SOC-0035",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-C-046",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://emiliaromagnarugby.it/2026/12/03/serie-c-pubblicati-i-gironi-promozione-e-regionale-ecco-i-criteri-per-la-promozione-in-serie-b/",
+   "data": "03/12/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0036-M1",
+  "nome": "Brixia",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-A",
+  "girone": "Girone 2",
+  "gironeSlug": "girone-2",
+  "societa": "SOC-0036",
+  "statoUnione": "Unione manuale da verificare",
+  "idFase1": "M-A-014",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": "Ripescata (secondo Rugbymeet)"
+ },
+ {
+  "codice": "SQ-0036-M2",
+  "nome": "BRIXIA A.S.D.",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-C",
+  "girone": "Lombardia - Regular season territoriale Girone 1",
+  "gironeSlug": "lombardia-regular-season-territoriale-girone-1",
+  "societa": "SOC-0036",
+  "statoUnione": "Unione manuale da verificare",
+  "idFase1": "M-C-084",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://lombardia.federugby.it/campionati-2/serie-c-campionati.html?download=3505:comunicato-serie-c",
+   "data": "14/09/2026"
+  },
+  "noteFonte": "Nome letto dal PDF ufficiale con estrazione automatica: ricontrollare la grafia a vista"
+ },
+ {
+  "codice": "SQ-0037-M1",
+  "nome": "Rugby Bergamo",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-A",
+  "girone": "Girone 2",
+  "gironeSlug": "girone-2",
+  "societa": "SOC-0037",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-A-015",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0037-M2",
+  "nome": "ASD RUGBY BERGAMO 1950",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-C",
+  "girone": "Lombardia - Regular season territoriale Girone 1",
+  "gironeSlug": "lombardia-regular-season-territoriale-girone-1",
+  "societa": "SOC-0037",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-C-080",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://lombardia.federugby.it/campionati-2/serie-c-campionati.html?download=3505:comunicato-serie-c",
+   "data": "14/09/2026"
+  },
+  "noteFonte": "Nome letto dal PDF ufficiale con estrazione automatica: ricontrollare la grafia a vista"
+ },
+ {
+  "codice": "SQ-0038-M1",
+  "nome": "Rugby Lecco",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-A",
+  "girone": "Girone 2",
+  "gironeSlug": "girone-2",
+  "societa": "SOC-0038",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-A-016",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0038-M2",
+  "nome": "ASD RUGBY LECCO",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-C",
+  "girone": "Lombardia - Regular season territoriale Girone 2",
+  "gironeSlug": "lombardia-regular-season-territoriale-girone-2",
+  "societa": "SOC-0038",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-C-092",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://lombardia.federugby.it/campionati-2/serie-c-campionati.html?download=3505:comunicato-serie-c",
+   "data": "14/09/2026"
+  },
+  "noteFonte": "Nome letto dal PDF ufficiale con estrazione automatica: ricontrollare la grafia a vista"
+ },
+ {
+  "codice": "SQ-0039-M1",
+  "nome": "Rugby Milano",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-A",
+  "girone": "Girone 2",
+  "gironeSlug": "girone-2",
+  "societa": "SOC-0039",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-A-017",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0039-M2",
+  "nome": "RUGBY MILANO ASD",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-C",
+  "girone": "Lombardia - Regular season territoriale Girone 3",
+  "gironeSlug": "lombardia-regular-season-territoriale-girone-3",
+  "societa": "SOC-0039",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-C-099",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://lombardia.federugby.it/campionati-2/serie-c-campionati.html?download=3505:comunicato-serie-c",
+   "data": "14/09/2026"
+  },
+  "noteFonte": "Nome letto dal PDF ufficiale con estrazione automatica: ricontrollare la grafia a vista"
+ },
+ {
+  "codice": "SQ-0040-M1",
+  "nome": "CUS Milano",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-A",
+  "girone": "Girone 2",
+  "gironeSlug": "girone-2",
+  "societa": "SOC-0040",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-A-018",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0040-M2",
+  "nome": "CUS Milano",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-B",
+  "girone": "Girone 1",
+  "gironeSlug": "girone-1",
+  "societa": "SOC-0040",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-B-006",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0040-F1",
+  "nome": "CUS Milano Rugby",
+  "genere": "Femminile",
+  "tipo": "femminile - prima squadra",
+  "campionato": "F-ELITE",
+  "girone": "Girone unico",
+  "gironeSlug": "girone-unico",
+  "societa": "SOC-0040",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "F-ELITE-004",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0040-F2",
+  "nome": "CUS Milano Rugby",
+  "genere": "Femminile",
+  "tipo": "femminile - 2ª squadra",
+  "campionato": "F-A",
+  "girone": "Girone 1 (meritocratico)",
+  "gironeSlug": "girone-1-meritocratico",
+  "societa": "SOC-0040",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "F-A-004",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0041-M1",
+  "nome": "Amatori & Union Rugby Milano",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-A",
+  "girone": "Girone 2",
+  "gironeSlug": "girone-2",
+  "societa": "SOC-0041",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-A-019",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0041-M2",
+  "nome": "AMATORI&UNION RUGBY MILANO SSD ARL",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-C",
+  "girone": "Lombardia - Regular season territoriale Girone 3",
+  "gironeSlug": "lombardia-regular-season-territoriale-girone-3",
+  "societa": "SOC-0041",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-C-098",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://lombardia.federugby.it/campionati-2/serie-c-campionati.html?download=3505:comunicato-serie-c",
+   "data": "14/09/2026"
+  },
+  "noteFonte": "Nome letto dal PDF ufficiale con estrazione automatica: ricontrollare la grafia a vista"
+ },
+ {
+  "codice": "SQ-0042-M1",
+  "nome": "Verona Rugby",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-A",
+  "girone": "Girone 2",
+  "gironeSlug": "girone-2",
+  "societa": "SOC-0042",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-A-020",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0043-M1",
+  "nome": "Stade Valdotain",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-A",
+  "girone": "Girone 2",
+  "gironeSlug": "girone-2",
+  "societa": "SOC-0043",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-A-021",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0044-M1",
+  "nome": "CUS Genova",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-A",
+  "girone": "Girone 2",
+  "gironeSlug": "girone-2",
+  "societa": "SOC-0044",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-A-023",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0044-M2",
+  "nome": "CUS Genova",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-C",
+  "girone": "Liguria - Girone 1 (unico)",
+  "gironeSlug": "liguria-girone-1-unico",
+  "societa": "SOC-0044",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-C-109",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://liguria.federugby.it/attachments/article/1450/Struttura%20Campionato%20Serie%20C%20Liguria-Piemonte.pdf",
+   "data": "16/09/2026"
+  },
+  "noteFonte": "Squadra cadetta (prima squadra in Serie A, M-A-023); Nome letto dal PDF ufficiale con estrazione automatica: ricontrollare la grafia a vista"
+ },
+ {
+  "codice": "SQ-0044-F1",
+  "nome": "Cus Genova",
+  "genere": "Femminile",
+  "tipo": "femminile - prima squadra",
+  "campionato": "F-A",
+  "girone": "Girone 2",
+  "gironeSlug": "girone-2",
+  "societa": "SOC-0044",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "F-A-009",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0045-M1",
+  "nome": "Unione Monferrato",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-A",
+  "girone": "Girone 2",
+  "gironeSlug": "girone-2",
+  "societa": "SOC-0045",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-A-024",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0046-M1",
+  "nome": "Romagna",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-A",
+  "girone": "Girone 3",
+  "gironeSlug": "girone-3",
+  "societa": "SOC-0046",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-A-025",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0046-M2",
+  "nome": "Romagna RFC",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-C",
+  "girone": "Emilia-Romagna - Girone Regionale (2a fase)",
+  "gironeSlug": "emilia-romagna-girone-regionale-2a-fase",
+  "societa": "SOC-0046",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-C-054",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://emiliaromagnarugby.it/2026/12/03/serie-c-pubblicati-i-gironi-promozione-e-regionale-ecco-i-criteri-per-la-promozione-in-serie-b/",
+   "data": "03/12/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0046-F1",
+  "nome": "Romagna RFC",
+  "genere": "Femminile",
+  "tipo": "femminile - prima squadra",
+  "campionato": "F-A",
+  "girone": "Girone 1 (meritocratico)",
+  "gironeSlug": "girone-1-meritocratico",
+  "societa": "SOC-0046",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "F-A-001",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0047-M1",
+  "nome": "Bologna Rugby",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-A",
+  "girone": "Girone 3",
+  "gironeSlug": "girone-3",
+  "societa": "SOC-0047",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-A-026",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0047-M2",
+  "nome": "Bologna Rugby Club",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-C",
+  "girone": "Emilia-Romagna - Girone Regionale (2a fase)",
+  "gironeSlug": "emilia-romagna-girone-regionale-2a-fase",
+  "societa": "SOC-0047",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-C-049",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://emiliaromagnarugby.it/2026/12/03/serie-c-pubblicati-i-gironi-promozione-e-regionale-ecco-i-criteri-per-la-promozione-in-serie-b/",
+   "data": "03/12/2026"
+  },
+  "noteFonte": "Squadra n.2 (la prima squadra è in Serie A)"
+ },
+ {
+  "codice": "SQ-0048-M1",
+  "nome": "Unione Rugby Firenze",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-A",
+  "girone": "Girone 3",
+  "gironeSlug": "girone-3",
+  "societa": "SOC-0048",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-A-027",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0048-M2",
+  "nome": "Unione Rugby Firenze",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-B",
+  "girone": "Girone 4",
+  "gironeSlug": "girone-4",
+  "societa": "SOC-0048",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-B-036",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0048-M3",
+  "nome": "Unione Rugby Firenze ASD",
+  "genere": "Maschile",
+  "tipo": "3ª squadra",
+  "campionato": "M-C",
+  "girone": "Toscana - Fase di qualificazione Girone 2",
+  "gironeSlug": "toscana-fase-di-qualificazione-girone-2",
+  "societa": "SOC-0048",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-C-122",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.rugbytoscana.it/wp-content/uploads/2026/10/C1-Com-01-181026.pdf",
+   "data": "21/10/2026"
+  },
+  "noteFonte": "Nome letto dal PDF ufficiale con estrazione automatica: ricontrollare la grafia a vista; girone letto dalla classifica del comunicato GST C1/01"
+ },
+ {
+  "codice": "SQ-0049-M1",
+  "nome": "Rugby Paese",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-A",
+  "girone": "Girone 3",
+  "gironeSlug": "girone-3",
+  "societa": "SOC-0049",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-A-028",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0050-M1",
+  "nome": "Rugby Feltre",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-A",
+  "girone": "Girone 3",
+  "gironeSlug": "girone-3",
+  "societa": "SOC-0050",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-A-029",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0051-M1",
+  "nome": "Rugby Casale",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-A",
+  "girone": "Girone 3",
+  "gironeSlug": "girone-3",
+  "societa": "SOC-0051",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-A-030",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0051-M2",
+  "nome": "Rugby Casale ASD",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-C",
+  "girone": "Area Veneto-FVG - Girone 3 (CR FVG)",
+  "gironeSlug": "area-veneto-fvg-girone-3-cr-fvg",
+  "societa": "SOC-0051",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-C-019",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.crvenetorugby.it/crv/wp-content/uploads/2026/09/agg.-12_09_Campionato-SERIE-C-maschile-s.s.-2026_2027.pdf",
+   "data": "22/09/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0052-M1",
+  "nome": "Ruggers Tarvisium",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-A",
+  "girone": "Girone 3",
+  "gironeSlug": "girone-3",
+  "societa": "SOC-0052",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-A-031",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0052-M2",
+  "nome": "Ruggers Tarvisium ASD",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-C",
+  "girone": "Area Veneto-FVG - Girone 3 (CR FVG)",
+  "gironeSlug": "area-veneto-fvg-girone-3-cr-fvg",
+  "societa": "SOC-0052",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-C-023",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.crvenetorugby.it/crv/wp-content/uploads/2026/09/agg.-12_09_Campionato-SERIE-C-maschile-s.s.-2026_2027.pdf",
+   "data": "22/09/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0053-M1",
+  "nome": "Villorba Rugby",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-A",
+  "girone": "Girone 3",
+  "gironeSlug": "girone-3",
+  "societa": "SOC-0053",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-A-032",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0053-M2",
+  "nome": "ASD Villorba Rugby",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-C",
+  "girone": "Area Veneto-FVG - Girone 1 (CR Veneto)",
+  "gironeSlug": "area-veneto-fvg-girone-1-cr-veneto",
+  "societa": "SOC-0053",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-C-003",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.crvenetorugby.it/crv/wp-content/uploads/2026/09/agg.-12_09_Campionato-SERIE-C-maschile-s.s.-2026_2027.pdf",
+   "data": "22/09/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0054-M1",
+  "nome": "Valpolicella Rugby",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-A",
+  "girone": "Girone 3",
+  "gironeSlug": "girone-3",
+  "societa": "SOC-0054",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-A-033",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0055-M1",
+  "nome": "Rugby Junior Badia",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-A",
+  "girone": "Girone 3",
+  "gironeSlug": "girone-3",
+  "societa": "SOC-0055",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-A-034",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0056-M1",
+  "nome": "Patavium Rugby Union",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-A",
+  "girone": "Girone 3",
+  "gironeSlug": "girone-3",
+  "societa": "SOC-0056",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-A-035",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0056-M2",
+  "nome": "Patavium Rugby Union ASD",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-C",
+  "girone": "Area Veneto-FVG - Girone 2 (CR Veneto)",
+  "gironeSlug": "area-veneto-fvg-girone-2-cr-veneto",
+  "societa": "SOC-0056",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-C-013",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.crvenetorugby.it/crv/wp-content/uploads/2026/09/agg.-12_09_Campionato-SERIE-C-maschile-s.s.-2026_2027.pdf",
+   "data": "22/09/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0057-M1",
+  "nome": "Rugby San Donà",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-A",
+  "girone": "Girone 3",
+  "gironeSlug": "girone-3",
+  "societa": "SOC-0057",
+  "statoUnione": "Unione manuale da verificare",
+  "idFase1": "M-A-036",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0057-M2",
+  "nome": "Rugby San Donà 1959 SSD a r.l.",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-C",
+  "girone": "Area Veneto-FVG - Girone 3 (CR FVG)",
+  "gironeSlug": "area-veneto-fvg-girone-3-cr-fvg",
+  "societa": "SOC-0057",
+  "statoUnione": "Unione manuale da verificare",
+  "idFase1": "M-C-022",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.crvenetorugby.it/crv/wp-content/uploads/2026/09/agg.-12_09_Campionato-SERIE-C-maschile-s.s.-2026_2027.pdf",
+   "data": "22/09/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0058-M1",
+  "nome": "Rugby Gubbio",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-A",
+  "girone": "Girone 4",
+  "gironeSlug": "girone-4",
+  "societa": "SOC-0058",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-A-037",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": "Ripescata (secondo Rugbymeet)"
+ },
+ {
+  "codice": "SQ-0059-M1",
+  "nome": "Rugby Perugia",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-A",
+  "girone": "Girone 4",
+  "gironeSlug": "girone-4",
+  "societa": "SOC-0059",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-A-038",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": "Ripescata (secondo Rugbymeet)"
+ },
+ {
+  "codice": "SQ-0059-M2",
+  "nome": "Rugby Perugia Junior",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-C",
+  "girone": "Girone umbro-marchigiano",
+  "gironeSlug": "girone-umbro-marchigiano",
+  "societa": "SOC-0059",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-C-139",
+  "partecipazione": {
+   "stato": "Fonte secondaria attendibile",
+   "fonte": "https://www.ternanarugby.com/2026/12/03/ternana-rugby-perugia-15-43-vittorie-giovanili/",
+   "data": "2026-12-03 00:00:00"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0059-M3",
+  "nome": "Perugia Rugby Club",
+  "genere": "Maschile",
+  "tipo": "3ª squadra",
+  "campionato": "M-C",
+  "girone": "Girone non indicato dalla fonte",
+  "gironeSlug": "girone-non-indicato-dalla-fonte",
+  "societa": "SOC-0059",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-C-142",
+  "partecipazione": {
+   "stato": "Fonte secondaria attendibile",
+   "fonte": "https://www.ternanarugby.com/2026/12/03/ternana-rugby-perugia-15-43-vittorie-giovanili/",
+   "data": "2026-12-03 00:00:00"
+  },
+  "noteFonte": "Probabile squadra cadetta del Rugby Perugia (prima squadra in Serie A, M-A-038): da verificare"
+ },
+ {
+  "codice": "SQ-0060-M1",
+  "nome": "La Rugby L'Aquila",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-A",
+  "girone": "Girone 4",
+  "gironeSlug": "girone-4",
+  "societa": "SOC-0060",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-A-039",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0060-M2",
+  "nome": "La Rugby L'Aquila",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-B",
+  "girone": "Girone 5",
+  "gironeSlug": "girone-5",
+  "societa": "SOC-0060",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-B-043",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0061-M1",
+  "nome": "Polisportiva Paganica",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-A",
+  "girone": "Girone 4",
+  "gironeSlug": "girone-4",
+  "societa": "SOC-0061",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-A-040",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0062-M1",
+  "nome": "Unione Rugby San Benedetto",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-A",
+  "girone": "Girone 4",
+  "gironeSlug": "girone-4",
+  "societa": "SOC-0062",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-A-041",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0063-M1",
+  "nome": "Lions Alto Lazio",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-A",
+  "girone": "Girone 4",
+  "gironeSlug": "girone-4",
+  "societa": "SOC-0063",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-A-042",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0063-M2",
+  "nome": "Rugby Lions Alto Lazio ASD",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-C",
+  "girone": "Lazio-Abruzzo - Fase qualificazione Girone Nord",
+  "gironeSlug": "lazio-abruzzo-fase-qualificazione-girone-nord",
+  "societa": "SOC-0063",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-C-031",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://lazio.federugby.it/attachments/article/4711/Programmazione%20Serie%20C%20%20Fase%20qualificazione%20-%20Girone%20Nord%20s.s.%202026_27.pdf",
+   "data": "07/10/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0064-M1",
+  "nome": "Rugby Roma Olimpic",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-A",
+  "girone": "Girone 4",
+  "gironeSlug": "girone-4",
+  "societa": "SOC-0064",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-A-043",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0064-M2",
+  "nome": "Rugby Roma Olimpic",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-B",
+  "girone": "Girone 5",
+  "gironeSlug": "girone-5",
+  "societa": "SOC-0064",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-B-046",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0065-M1",
+  "nome": "SS Lazio Rugby",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-A",
+  "girone": "Girone 4",
+  "gironeSlug": "girone-4",
+  "societa": "SOC-0065",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-A-044",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0066-M1",
+  "nome": "US Roma Rugby",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-A",
+  "girone": "Girone 4",
+  "gironeSlug": "girone-4",
+  "societa": "SOC-0066",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-A-045",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0067-M1",
+  "nome": "Primavera Rugby",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-A",
+  "girone": "Girone 4",
+  "gironeSlug": "girone-4",
+  "societa": "SOC-0067",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-A-046",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0067-M2",
+  "nome": "Primavera Rugby ASD",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-C",
+  "girone": "Lazio-Abruzzo - Fase qualificazione Girone Nord",
+  "gironeSlug": "lazio-abruzzo-fase-qualificazione-girone-nord",
+  "societa": "SOC-0067",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-C-028",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://lazio.federugby.it/attachments/article/4711/Programmazione%20Serie%20C%20%20Fase%20qualificazione%20-%20Girone%20Nord%20s.s.%202026_27.pdf",
+   "data": "07/10/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0068-M1",
+  "nome": "Rugby Amatori Napoli",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-A",
+  "girone": "Girone 4",
+  "gironeSlug": "girone-4",
+  "societa": "SOC-0068",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-A-047",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0069-M1",
+  "nome": "CUS Catania",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-A",
+  "girone": "Girone 4",
+  "gironeSlug": "girone-4",
+  "societa": "SOC-0069",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-A-048",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": "Ripescata (secondo Rugbymeet)"
+ },
+ {
+  "codice": "SQ-0070-M1",
+  "nome": "Ivrea Rugby",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-B",
+  "girone": "Girone 1",
+  "gironeSlug": "girone-1",
+  "societa": "SOC-0070",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-B-002",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0070-F1",
+  "nome": "Ivrea Rugby Club",
+  "genere": "Femminile",
+  "tipo": "femminile - prima squadra",
+  "campionato": "F-A",
+  "girone": "Girone 2",
+  "gironeSlug": "girone-2",
+  "societa": "SOC-0070",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "F-A-007",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0071-M1",
+  "nome": "Rugby San Mauro",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-B",
+  "girone": "Girone 1",
+  "gironeSlug": "girone-1",
+  "societa": "SOC-0071",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-B-003",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0071-M2",
+  "nome": "San Mauro (cadetta)",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-C",
+  "girone": "Piemonte - I fase Girone 1",
+  "gironeSlug": "piemonte-i-fase-girone-1",
+  "societa": "SOC-0071",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-C-061",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.rugbypiemonte.it/campionati/campionato-regionale-serie-c/",
+   "data": "2026/27 (pagina CR)"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0072-M1",
+  "nome": "Rugby Rho",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-B",
+  "girone": "Girone 1",
+  "gironeSlug": "girone-1",
+  "societa": "SOC-0072",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-B-004",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0072-F1",
+  "nome": "Rugby Rho",
+  "genere": "Femminile",
+  "tipo": "femminile - prima squadra",
+  "campionato": "F-A",
+  "girone": "Girone 3",
+  "gironeSlug": "girone-3",
+  "societa": "SOC-0072",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "F-A-014",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0073-M1",
+  "nome": "Rugby Cernusco",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-B",
+  "girone": "Girone 1",
+  "gironeSlug": "girone-1",
+  "societa": "SOC-0073",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-B-005",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0073-M2",
+  "nome": "ASD RUGBY CERNUSCO",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-C",
+  "girone": "Lombardia - Regular season territoriale Girone 3",
+  "gironeSlug": "lombardia-regular-season-territoriale-girone-3",
+  "societa": "SOC-0073",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-C-101",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://lombardia.federugby.it/campionati-2/serie-c-campionati.html?download=3505:comunicato-serie-c",
+   "data": "14/09/2026"
+  },
+  "noteFonte": "Nome letto dal PDF ufficiale con estrazione automatica: ricontrollare la grafia a vista"
+ },
+ {
+  "codice": "SQ-0074-M1",
+  "nome": "Rugby Varese",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-B",
+  "girone": "Girone 1",
+  "gironeSlug": "girone-1",
+  "societa": "SOC-0074",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-B-008",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0074-M2",
+  "nome": "ASD RUGBY VARESE",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-C",
+  "girone": "Lombardia - Regular season territoriale Girone 2",
+  "gironeSlug": "lombardia-regular-season-territoriale-girone-2",
+  "societa": "SOC-0074",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-C-089",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://lombardia.federugby.it/campionati-2/serie-c-campionati.html?download=3505:comunicato-serie-c",
+   "data": "14/09/2026"
+  },
+  "noteFonte": "Nome letto dal PDF ufficiale con estrazione automatica: ricontrollare la grafia a vista"
+ },
+ {
+  "codice": "SQ-0075-M1",
+  "nome": "Savona Rugby",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-B",
+  "girone": "Girone 1",
+  "gironeSlug": "girone-1",
+  "societa": "SOC-0075",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-B-009",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0076-M1",
+  "nome": "Rugby Sondrio",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-B",
+  "girone": "Girone 1",
+  "gironeSlug": "girone-1",
+  "societa": "SOC-0076",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-B-010",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0077-M1",
+  "nome": "Rugby Villadose",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-B",
+  "girone": "Girone 2",
+  "gironeSlug": "girone-2",
+  "societa": "SOC-0077",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-B-011",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0078-M1",
+  "nome": "Rugby Carpi",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-B",
+  "girone": "Girone 2",
+  "gironeSlug": "girone-2",
+  "societa": "SOC-0078",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-B-013",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0079-M1",
+  "nome": "Bassa Bresciana Leno",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-B",
+  "girone": "Girone 2",
+  "gironeSlug": "girone-2",
+  "societa": "SOC-0079",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-B-014",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0080-M1",
+  "nome": "Rugby Fiumicello",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-B",
+  "girone": "Girone 2",
+  "gironeSlug": "girone-2",
+  "societa": "SOC-0080",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-B-015",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0080-M2",
+  "nome": "ASD RUGBY FIUMICELLO",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-C",
+  "girone": "Lombardia - Regular season territoriale Girone 1",
+  "gironeSlug": "lombardia-regular-season-territoriale-girone-1",
+  "societa": "SOC-0080",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-C-082",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://lombardia.federugby.it/campionati-2/serie-c-campionati.html?download=3505:comunicato-serie-c",
+   "data": "14/09/2026"
+  },
+  "noteFonte": "Nome letto dal PDF ufficiale con estrazione automatica: ricontrollare la grafia a vista"
+ },
+ {
+  "codice": "SQ-0081-M1",
+  "nome": "Casalmaggiore Rugby",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-B",
+  "girone": "Girone 2",
+  "gironeSlug": "girone-2",
+  "societa": "SOC-0081",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-B-017",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0082-M1",
+  "nome": "Rugby Oltremella",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-B",
+  "girone": "Girone 2",
+  "gironeSlug": "girone-2",
+  "societa": "SOC-0082",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-B-018",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0083-M1",
+  "nome": "Rugby Rovato",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-B",
+  "girone": "Girone 2",
+  "gironeSlug": "girone-2",
+  "societa": "SOC-0083",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-B-019",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0083-M2",
+  "nome": "RUGBY ROVATO ASD",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-C",
+  "girone": "Lombardia - Regular season territoriale Girone 1",
+  "gironeSlug": "lombardia-regular-season-territoriale-girone-1",
+  "societa": "SOC-0083",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-C-086",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://lombardia.federugby.it/campionati-2/serie-c-campionati.html?download=3505:comunicato-serie-c",
+   "data": "14/09/2026"
+  },
+  "noteFonte": "Nome letto dal PDF ufficiale con estrazione automatica: ricontrollare la grafia a vista"
+ },
+ {
+  "codice": "SQ-0084-M1",
+  "nome": "Rugby Udine",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-B",
+  "girone": "Girone 3",
+  "gironeSlug": "girone-3",
+  "societa": "SOC-0084",
+  "statoUnione": "Unione manuale da verificare",
+  "idFase1": "M-B-021",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0084-M2",
+  "nome": "RUGBY UDINE S.R.L. SSD",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-C",
+  "girone": "Triveneto - Serie C Territoriale (Trofeo delle Venezie)",
+  "gironeSlug": "triveneto-serie-c-territoriale-trofeo-delle-venezie",
+  "societa": "SOC-0084",
+  "statoUnione": "Unione manuale da verificare",
+  "idFase1": "M-C-129",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.crvenetorugby.it/crv/2026/12/13/rugby-triveneto-i-risultati-del-weekend-rugby-altovicentino-belluno-e-pasian-di-prato-al-comando-della-serie-c-promozione/",
+   "data": "13/12/2026"
+  },
+  "noteFonte": "Girone territoriale (non promozione) organizzato con CR Veneto, CR FVG e delegati Trento e Bolzano"
+ },
+ {
+  "codice": "SQ-0085-M1",
+  "nome": "Rugby Trento",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-B",
+  "girone": "Girone 3",
+  "gironeSlug": "girone-3",
+  "societa": "SOC-0085",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-B-022",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0086-M1",
+  "nome": "Rugby Riviera",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-B",
+  "girone": "Girone 3",
+  "gironeSlug": "girone-3",
+  "societa": "SOC-0086",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-B-023",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0086-F1",
+  "nome": "Rugby Riviera 1975",
+  "genere": "Femminile",
+  "tipo": "femminile - prima squadra",
+  "campionato": "F-A",
+  "girone": "Girone 1 (meritocratico)",
+  "gironeSlug": "girone-1-meritocratico",
+  "societa": "SOC-0086",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "F-A-002",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0087-M1",
+  "nome": "Rugby Mirano",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-B",
+  "girone": "Girone 3",
+  "gironeSlug": "girone-3",
+  "societa": "SOC-0087",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-B-024",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0088-M1",
+  "nome": "Rugby Bassano",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-B",
+  "girone": "Girone 3",
+  "gironeSlug": "girone-3",
+  "societa": "SOC-0088",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-B-025",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0088-M2",
+  "nome": "Rugby Bassano 1976 ASD",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-C",
+  "girone": "Area Veneto-FVG - Girone 1 (CR Veneto)",
+  "gironeSlug": "area-veneto-fvg-girone-1-cr-veneto",
+  "societa": "SOC-0088",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-C-005",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.crvenetorugby.it/crv/wp-content/uploads/2026/09/agg.-12_09_Campionato-SERIE-C-maschile-s.s.-2026_2027.pdf",
+   "data": "22/09/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0089-M1",
+  "nome": "CUS Padova",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-B",
+  "girone": "Girone 3",
+  "gironeSlug": "girone-3",
+  "societa": "SOC-0089",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-B-026",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0090-M1",
+  "nome": "Castellana Rugby",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-B",
+  "girone": "Girone 3",
+  "gironeSlug": "girone-3",
+  "societa": "SOC-0090",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-B-027",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0091-M1",
+  "nome": "Montebelluna Rugby",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-B",
+  "girone": "Girone 3",
+  "gironeSlug": "girone-3",
+  "societa": "SOC-0091",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-B-030",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0092-M1",
+  "nome": "Rugby Pieve",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-B",
+  "girone": "Girone 4",
+  "gironeSlug": "girone-4",
+  "societa": "SOC-0092",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-B-031",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0093-M1",
+  "nome": "Fano Rugby",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-B",
+  "girone": "Girone 4",
+  "gironeSlug": "girone-4",
+  "societa": "SOC-0093",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-B-032",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0094-M1",
+  "nome": "Lions Amaranto",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-B",
+  "girone": "Girone 4",
+  "gironeSlug": "girone-4",
+  "societa": "SOC-0094",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-B-033",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0095-M1",
+  "nome": "Gispi Rugby Prato",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-B",
+  "girone": "Girone 4",
+  "gironeSlug": "girone-4",
+  "societa": "SOC-0095",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-B-035",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0096-M1",
+  "nome": "CUS Siena",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-B",
+  "girone": "Girone 4",
+  "gironeSlug": "girone-4",
+  "societa": "SOC-0096",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-B-037",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0097-M1",
+  "nome": "Olbia",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-B",
+  "girone": "Girone 4",
+  "gironeSlug": "girone-4",
+  "societa": "SOC-0097",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-B-038",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0098-M1",
+  "nome": "Rugby Fradis",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-B",
+  "girone": "Girone 4",
+  "gironeSlug": "girone-4",
+  "societa": "SOC-0098",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-B-039",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0099-M1",
+  "nome": "Tirreno Rugby",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-B",
+  "girone": "Girone 4",
+  "gironeSlug": "girone-4",
+  "societa": "SOC-0099",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-B-040",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": "Ripescata (secondo Rugbymeet)"
+ },
+ {
+  "codice": "SQ-0099-M2",
+  "nome": "ASD Tirreno Rugby Club",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-C",
+  "girone": "Toscana - Fase di qualificazione Girone 1",
+  "gironeSlug": "toscana-fase-di-qualificazione-girone-1",
+  "societa": "SOC-0099",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-C-118",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.rugbytoscana.it/wp-content/uploads/2026/10/C1-Com-01-181026.pdf",
+   "data": "21/10/2026"
+  },
+  "noteFonte": "Nome letto dal PDF ufficiale con estrazione automatica: ricontrollare la grafia a vista; girone letto dalla classifica del comunicato GST C1/01"
+ },
+ {
+  "codice": "SQ-0100-M1",
+  "nome": "Polisportiva Abruzzo Rugby",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-B",
+  "girone": "Girone 5",
+  "gironeSlug": "girone-5",
+  "societa": "SOC-0100",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-B-041",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": "Ripescata (secondo Rugbymeet)"
+ },
+ {
+  "codice": "SQ-0101-M1",
+  "nome": "Amatori Rugby Capoterra",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-B",
+  "girone": "Girone 5",
+  "gironeSlug": "girone-5",
+  "societa": "SOC-0101",
+  "statoUnione": "Unione manuale da verificare",
+  "idFase1": "M-B-042",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0101-M2",
+  "nome": "Rugby Capoterra Cadetta",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-C",
+  "girone": "Sardegna - Campionato regionale (girone unico?)",
+  "gironeSlug": "sardegna-campionato-regionale-girone-unico",
+  "societa": "SOC-0101",
+  "statoUnione": "Unione manuale da verificare",
+  "idFase1": "M-C-135",
+  "partecipazione": {
+   "stato": "Fonte secondaria attendibile",
+   "fonte": "https://rugbycapoterra.it/news/serie-c/",
+   "data": "2026-11-21 00:00:00"
+  },
+  "noteFonte": "Cadetta dell'ASD Amatori Rugby Capoterra (prima squadra in Serie B, M-B-042)"
+ },
+ {
+  "codice": "SQ-0102-M1",
+  "nome": "Rugby Nuovo Salario",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-B",
+  "girone": "Girone 5",
+  "gironeSlug": "girone-5",
+  "societa": "SOC-0102",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-B-045",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0103-M1",
+  "nome": "Frascati Rugby Club",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-B",
+  "girone": "Girone 5",
+  "gironeSlug": "girone-5",
+  "societa": "SOC-0103",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-B-047",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0103-M2",
+  "nome": "Frascati Rugby Club 1949 SSD ARL",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-C",
+  "girone": "Lazio-Abruzzo - Fase qualificazione Girone Sud",
+  "gironeSlug": "lazio-abruzzo-fase-qualificazione-girone-sud",
+  "societa": "SOC-0103",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-C-041",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://lazio.federugby.it/attachments/article/4711/Programmazione%20Serie%20C%20%20Fase%20qualificazione%20-%20Girone%20Sud%20s.s.%202026_27.pdf",
+   "data": "07/10/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0104-M1",
+  "nome": "Villa Pamphili",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-B",
+  "girone": "Girone 5",
+  "gironeSlug": "girone-5",
+  "societa": "SOC-0104",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-B-048",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0105-M1",
+  "nome": "Old Colleferro",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-B",
+  "girone": "Girone 5",
+  "gironeSlug": "girone-5",
+  "societa": "SOC-0105",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-B-049",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0106-M1",
+  "nome": "US Rugby Benevento",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-B",
+  "girone": "Girone 6",
+  "gironeSlug": "girone-6",
+  "societa": "SOC-0106",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-B-051",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0107-M1",
+  "nome": "Partenope",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-B",
+  "girone": "Girone 6",
+  "gironeSlug": "girone-6",
+  "societa": "SOC-0107",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-B-052",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0108-M1",
+  "nome": "Appia Rugby Puglia",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-B",
+  "girone": "Girone 6",
+  "gironeSlug": "girone-6",
+  "societa": "SOC-0108",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-B-053",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0109-M1",
+  "nome": "Tigri Rugby Bari",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-B",
+  "girone": "Girone 6",
+  "gironeSlug": "girone-6",
+  "societa": "SOC-0109",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-B-054",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0109-M2",
+  "nome": "Tigri R. Bari 1980 ASD (cadetta)",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-C",
+  "girone": "Puglia-Calabria - 1a fase",
+  "gironeSlug": "puglia-calabria-1a-fase",
+  "societa": "SOC-0109",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-C-076",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://puglia.federugby.it/attachments/article/2721/Calendario%20Serie%20C%20Regionale.%201%5E%20Fase%20-%20Puglia-Calabria%20S.S.%20%202026-2027.pdf",
+   "data": "ottobre 2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0109-F1",
+  "nome": "Tigri Rugby Bari 1980",
+  "genere": "Femminile",
+  "tipo": "femminile - prima squadra",
+  "campionato": "F-A",
+  "girone": "Girone 4",
+  "gironeSlug": "girone-4",
+  "societa": "SOC-0109",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "F-A-019",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0110-M1",
+  "nome": "Messina Rugby",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-B",
+  "girone": "Girone 6",
+  "gironeSlug": "girone-6",
+  "societa": "SOC-0110",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-B-055",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0111-M1",
+  "nome": "Syrako Rugby",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-B",
+  "girone": "Girone 6",
+  "gironeSlug": "girone-6",
+  "societa": "SOC-0111",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-B-056",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0112-M1",
+  "nome": "San Gregorio Catania",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-B",
+  "girone": "Girone 6",
+  "gironeSlug": "girone-6",
+  "societa": "SOC-0112",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-B-057",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0113-M1",
+  "nome": "Rugby Palermo",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-B",
+  "girone": "Girone 6",
+  "gironeSlug": "girone-6",
+  "societa": "SOC-0113",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-B-058",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": "Ripescata (secondo Rugbymeet)"
+ },
+ {
+  "codice": "SQ-0114-M1",
+  "nome": "IV Circolo Benevento",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-B",
+  "girone": "Girone 6",
+  "gironeSlug": "girone-6",
+  "societa": "SOC-0114",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-B-059",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": "Ripescata (secondo Rugbymeet)"
+ },
+ {
+  "codice": "SQ-0115-M1",
+  "nome": "Salento Trepuzzi Rugby",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-B",
+  "girone": "Girone 6",
+  "gironeSlug": "girone-6",
+  "societa": "SOC-0115",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-B-060",
+  "partecipazione": {
+   "stato": "Non verificato",
+   "fonte": "https://www.rugbymeet.com/news/43420913158/rugby-composizione-campionati-e-formule-stagione-202627",
+   "data": "luglio 2026"
+  },
+  "noteFonte": "Presente solo su Rugbymeet (ripescata); il comunicato FIR elenca 9 squadre nel Girone 6. Da verificare"
+ },
+ {
+  "codice": "SQ-0116-M1",
+  "nome": "ASD Checco Camposampiero Rugby",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Area Veneto-FVG - Girone 1 (CR Veneto)",
+  "gironeSlug": "area-veneto-fvg-girone-1-cr-veneto",
+  "societa": "SOC-0116",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-001",
+  "partecipazione": {
+   "stato": "Non verificato",
+   "fonte": "https://www.crvenetorugby.it/crv/wp-content/uploads/2026/09/agg.-12_09_Campionato-SERIE-C-maschile-s.s.-2026_2027.pdf",
+   "data": "22/09/2026"
+  },
+  "noteFonte": "Nel documento compare in due gironi: composizione da verificare sui calendari"
+ },
+ {
+  "codice": "SQ-0117-M1",
+  "nome": "ASD Rugby Conegliano",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Area Veneto-FVG - Girone 1 (CR Veneto)",
+  "gironeSlug": "area-veneto-fvg-girone-1-cr-veneto",
+  "societa": "SOC-0117",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-002",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.crvenetorugby.it/crv/wp-content/uploads/2026/09/agg.-12_09_Campionato-SERIE-C-maschile-s.s.-2026_2027.pdf",
+   "data": "22/09/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0118-M1",
+  "nome": "San Marco Rugby Venezia Mestre ASD",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Area Veneto-FVG - Girone 1 (CR Veneto)",
+  "gironeSlug": "area-veneto-fvg-girone-1-cr-veneto",
+  "societa": "SOC-0118",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-004",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.crvenetorugby.it/crv/wp-content/uploads/2026/09/agg.-12_09_Campionato-SERIE-C-maschile-s.s.-2026_2027.pdf",
+   "data": "22/09/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0119-M1",
+  "nome": "Rugby Altovicentino ASD",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Area Veneto-FVG - Girone 1 (CR Veneto)",
+  "gironeSlug": "area-veneto-fvg-girone-1-cr-veneto",
+  "societa": "SOC-0119",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-006",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.crvenetorugby.it/crv/wp-content/uploads/2026/09/agg.-12_09_Campionato-SERIE-C-maschile-s.s.-2026_2027.pdf",
+   "data": "22/09/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0120-M1",
+  "nome": "West Verona Rugby Union ASD",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Area Veneto-FVG - Girone 1 (CR Veneto)",
+  "gironeSlug": "area-veneto-fvg-girone-1-cr-veneto",
+  "societa": "SOC-0120",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-007",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.crvenetorugby.it/crv/wp-content/uploads/2026/09/agg.-12_09_Campionato-SERIE-C-maschile-s.s.-2026_2027.pdf",
+   "data": "22/09/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0121-M1",
+  "nome": "Scaligera Rugby Verona ASD",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Area Veneto-FVG - Girone 1 (CR Veneto)",
+  "gironeSlug": "area-veneto-fvg-girone-1-cr-veneto",
+  "societa": "SOC-0121",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-008",
+  "partecipazione": {
+   "stato": "Non verificato",
+   "fonte": "https://www.crvenetorugby.it/crv/wp-content/uploads/2026/09/agg.-12_09_Campionato-SERIE-C-maschile-s.s.-2026_2027.pdf",
+   "data": "22/09/2026"
+  },
+  "noteFonte": "Nel documento compare in due gironi: composizione da verificare sui calendari"
+ },
+ {
+  "codice": "SQ-0122-M1",
+  "nome": "Silea Rugby 1981 ASD",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Area Veneto-FVG - Girone 1 (CR Veneto)",
+  "gironeSlug": "area-veneto-fvg-girone-1-cr-veneto",
+  "societa": "SOC-0122",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-009",
+  "partecipazione": {
+   "stato": "Non verificato",
+   "fonte": "https://www.crvenetorugby.it/crv/wp-content/uploads/2026/09/agg.-12_09_Campionato-SERIE-C-maschile-s.s.-2026_2027.pdf",
+   "data": "22/09/2026"
+  },
+  "noteFonte": "Nel documento compare in due gironi: composizione da verificare sui calendari"
+ },
+ {
+  "codice": "SQ-0123-M1",
+  "nome": "ASD Rugby Belluno",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Area Veneto-FVG - Girone 2 (CR Veneto)",
+  "gironeSlug": "area-veneto-fvg-girone-2-cr-veneto",
+  "societa": "SOC-0123",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-010",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.crvenetorugby.it/crv/wp-content/uploads/2026/09/agg.-12_09_Campionato-SERIE-C-maschile-s.s.-2026_2027.pdf",
+   "data": "22/09/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0124-M1",
+  "nome": "Rugby Alpago ASD",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Area Veneto-FVG - Girone 2 (CR Veneto)",
+  "gironeSlug": "area-veneto-fvg-girone-2-cr-veneto",
+  "societa": "SOC-0124",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-011",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.crvenetorugby.it/crv/wp-content/uploads/2026/09/agg.-12_09_Campionato-SERIE-C-maschile-s.s.-2026_2027.pdf",
+   "data": "22/09/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0125-M1",
+  "nome": "Rugby Monselice ASD",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Area Veneto-FVG - Girone 2 (CR Veneto)",
+  "gironeSlug": "area-veneto-fvg-girone-2-cr-veneto",
+  "societa": "SOC-0125",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-012",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.crvenetorugby.it/crv/wp-content/uploads/2026/09/agg.-12_09_Campionato-SERIE-C-maschile-s.s.-2026_2027.pdf",
+   "data": "22/09/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0126-M1",
+  "nome": "Arieti Rugby Este ASD",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Area Veneto-FVG - Girone 2 (CR Veneto)",
+  "gironeSlug": "area-veneto-fvg-girone-2-cr-veneto",
+  "societa": "SOC-0126",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-014",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.crvenetorugby.it/crv/wp-content/uploads/2026/09/agg.-12_09_Campionato-SERIE-C-maschile-s.s.-2026_2027.pdf",
+   "data": "22/09/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0127-M1",
+  "nome": "Venezia Rugby ASD",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Area Veneto-FVG - Girone 2 (CR Veneto)",
+  "gironeSlug": "area-veneto-fvg-girone-2-cr-veneto",
+  "societa": "SOC-0127",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-015",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.crvenetorugby.it/crv/wp-content/uploads/2026/09/agg.-12_09_Campionato-SERIE-C-maschile-s.s.-2026_2027.pdf",
+   "data": "22/09/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0128-M1",
+  "nome": "Pordenone Rugby ASD",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Area Veneto-FVG - Girone 3 (CR FVG)",
+  "gironeSlug": "area-veneto-fvg-girone-3-cr-fvg",
+  "societa": "SOC-0128",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-C-016",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.crvenetorugby.it/crv/wp-content/uploads/2026/09/agg.-12_09_Campionato-SERIE-C-maschile-s.s.-2026_2027.pdf",
+   "data": "22/09/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0128-M2",
+  "nome": "PORDENONE RUGBY ASD/2",
+  "genere": "Maschile",
+  "tipo": "cadetta (seconda squadra)",
+  "campionato": "M-C",
+  "girone": "Triveneto - Serie C Territoriale (Trofeo delle Venezie)",
+  "gironeSlug": "triveneto-serie-c-territoriale-trofeo-delle-venezie",
+  "societa": "SOC-0128",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-C-130",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.crvenetorugby.it/crv/2026/12/13/rugby-triveneto-i-risultati-del-weekend-rugby-altovicentino-belluno-e-pasian-di-prato-al-comando-della-serie-c-promozione/",
+   "data": "13/12/2026"
+  },
+  "noteFonte": "Girone territoriale (non promozione) organizzato con CR Veneto, CR FVG e delegati Trento e Bolzano"
+ },
+ {
+  "codice": "SQ-0129-M1",
+  "nome": "Venjulia Rugby Trieste ASD",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Area Veneto-FVG - Girone 3 (CR FVG)",
+  "gironeSlug": "area-veneto-fvg-girone-3-cr-fvg",
+  "societa": "SOC-0129",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-017",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.crvenetorugby.it/crv/wp-content/uploads/2026/09/agg.-12_09_Campionato-SERIE-C-maschile-s.s.-2026_2027.pdf",
+   "data": "22/09/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0130-M1",
+  "nome": "Rugby Club Pasian di Prato ASD",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Area Veneto-FVG - Girone 3 (CR FVG)",
+  "gironeSlug": "area-veneto-fvg-girone-3-cr-fvg",
+  "societa": "SOC-0130",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-018",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.crvenetorugby.it/crv/wp-content/uploads/2026/09/agg.-12_09_Campionato-SERIE-C-maschile-s.s.-2026_2027.pdf",
+   "data": "22/09/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0131-M1",
+  "nome": "Grifoni Rugby Club ASD",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Area Veneto-FVG - Girone 3 (CR FVG)",
+  "gironeSlug": "area-veneto-fvg-girone-3-cr-fvg",
+  "societa": "SOC-0131",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-020",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.crvenetorugby.it/crv/wp-content/uploads/2026/09/agg.-12_09_Campionato-SERIE-C-maschile-s.s.-2026_2027.pdf",
+   "data": "22/09/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0132-M1",
+  "nome": "ASD Rugby Dosson di Casier",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Area Veneto-FVG - Girone 3 (CR FVG)",
+  "gironeSlug": "area-veneto-fvg-girone-3-cr-fvg",
+  "societa": "SOC-0132",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-021",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.crvenetorugby.it/crv/wp-content/uploads/2026/09/agg.-12_09_Campionato-SERIE-C-maschile-s.s.-2026_2027.pdf",
+   "data": "22/09/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0133-M1",
+  "nome": "Aniene Rugby Club ASD",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Lazio-Abruzzo - Fase qualificazione Girone Nord",
+  "gironeSlug": "lazio-abruzzo-fase-qualificazione-girone-nord",
+  "societa": "SOC-0133",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-024",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://lazio.federugby.it/attachments/article/4711/Programmazione%20Serie%20C%20%20Fase%20qualificazione%20-%20Girone%20Nord%20s.s.%202026_27.pdf",
+   "data": "07/10/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0134-M1",
+  "nome": "ASD Arnold Rugby 2013",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Lazio-Abruzzo - Fase qualificazione Girone Nord",
+  "gironeSlug": "lazio-abruzzo-fase-qualificazione-girone-nord",
+  "societa": "SOC-0134",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-025",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://lazio.federugby.it/attachments/article/4711/Programmazione%20Serie%20C%20%20Fase%20qualificazione%20-%20Girone%20Nord%20s.s.%202026_27.pdf",
+   "data": "07/10/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0135-M1",
+  "nome": "ASD Civitavecchia R. Centumcellae",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Lazio-Abruzzo - Fase qualificazione Girone Nord",
+  "gironeSlug": "lazio-abruzzo-fase-qualificazione-girone-nord",
+  "societa": "SOC-0135",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-026",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://lazio.federugby.it/attachments/article/4711/Programmazione%20Serie%20C%20%20Fase%20qualificazione%20-%20Girone%20Nord%20s.s.%202026_27.pdf",
+   "data": "07/10/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0136-M1",
+  "nome": "ASD Arieti Rugby Rieti 2014",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Lazio-Abruzzo - Fase qualificazione Girone Nord",
+  "gironeSlug": "lazio-abruzzo-fase-qualificazione-girone-nord",
+  "societa": "SOC-0136",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-027",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://lazio.federugby.it/attachments/article/4711/Programmazione%20Serie%20C%20%20Fase%20qualificazione%20-%20Girone%20Nord%20s.s.%202026_27.pdf",
+   "data": "07/10/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0137-M1",
+  "nome": "Pol. L'Aquila Rugby ASD",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Lazio-Abruzzo - Fase qualificazione Girone Nord",
+  "gironeSlug": "lazio-abruzzo-fase-qualificazione-girone-nord",
+  "societa": "SOC-0137",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-029",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://lazio.federugby.it/attachments/article/4711/Programmazione%20Serie%20C%20%20Fase%20qualificazione%20-%20Girone%20Nord%20s.s.%202026_27.pdf",
+   "data": "07/10/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0138-M1",
+  "nome": "LUISS SSD ARL",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Lazio-Abruzzo - Fase qualificazione Girone Nord",
+  "gironeSlug": "lazio-abruzzo-fase-qualificazione-girone-nord",
+  "societa": "SOC-0138",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-032",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://lazio.federugby.it/attachments/article/4711/Programmazione%20Serie%20C%20%20Fase%20qualificazione%20-%20Girone%20Nord%20s.s.%202026_27.pdf",
+   "data": "07/10/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0139-M1",
+  "nome": "SPQL Tracked Rugby ASD",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Lazio-Abruzzo - Fase qualificazione Girone Sud",
+  "gironeSlug": "lazio-abruzzo-fase-qualificazione-girone-sud",
+  "societa": "SOC-0139",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-033",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://lazio.federugby.it/attachments/article/4711/Programmazione%20Serie%20C%20%20Fase%20qualificazione%20-%20Girone%20Sud%20s.s.%202026_27.pdf",
+   "data": "07/10/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0140-M1",
+  "nome": "Pescara Rugby ASD",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Lazio-Abruzzo - Fase qualificazione Girone Sud",
+  "gironeSlug": "lazio-abruzzo-fase-qualificazione-girone-sud",
+  "societa": "SOC-0140",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-034",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://lazio.federugby.it/attachments/article/4711/Programmazione%20Serie%20C%20%20Fase%20qualificazione%20-%20Girone%20Sud%20s.s.%202026_27.pdf",
+   "data": "07/10/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0141-M1",
+  "nome": "All Reds Rugby Roma ASD",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Lazio-Abruzzo - Fase qualificazione Girone Sud",
+  "gironeSlug": "lazio-abruzzo-fase-qualificazione-girone-sud",
+  "societa": "SOC-0141",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-035",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://lazio.federugby.it/attachments/article/4711/Programmazione%20Serie%20C%20%20Fase%20qualificazione%20-%20Girone%20Sud%20s.s.%202026_27.pdf",
+   "data": "07/10/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0142-M1",
+  "nome": "Rugby Segni ASD",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Lazio-Abruzzo - Fase qualificazione Girone Sud",
+  "gironeSlug": "lazio-abruzzo-fase-qualificazione-girone-sud",
+  "societa": "SOC-0142",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-036",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://lazio.federugby.it/attachments/article/4711/Programmazione%20Serie%20C%20%20Fase%20qualificazione%20-%20Girone%20Sud%20s.s.%202026_27.pdf",
+   "data": "07/10/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0143-M1",
+  "nome": "Cisterna Rugby ASD",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Lazio-Abruzzo - Fase qualificazione Girone Sud",
+  "gironeSlug": "lazio-abruzzo-fase-qualificazione-girone-sud",
+  "societa": "SOC-0143",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-037",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://lazio.federugby.it/attachments/article/4711/Programmazione%20Serie%20C%20%20Fase%20qualificazione%20-%20Girone%20Sud%20s.s.%202026_27.pdf",
+   "data": "07/10/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0144-M1",
+  "nome": "Rugby Club Latina ASD",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Lazio-Abruzzo - Fase qualificazione Girone Sud",
+  "gironeSlug": "lazio-abruzzo-fase-qualificazione-girone-sud",
+  "societa": "SOC-0144",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-038",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://lazio.federugby.it/attachments/article/4711/Programmazione%20Serie%20C%20%20Fase%20qualificazione%20-%20Girone%20Sud%20s.s.%202026_27.pdf",
+   "data": "07/10/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0145-M1",
+  "nome": "Fabraternum Rugby Club ASD",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Lazio-Abruzzo - Fase qualificazione Girone Sud",
+  "gironeSlug": "lazio-abruzzo-fase-qualificazione-girone-sud",
+  "societa": "SOC-0145",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-039",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://lazio.federugby.it/attachments/article/4711/Programmazione%20Serie%20C%20%20Fase%20qualificazione%20-%20Girone%20Sud%20s.s.%202026_27.pdf",
+   "data": "07/10/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0146-M1",
+  "nome": "Rugby Anzio Club ASD",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Lazio-Abruzzo - Fase qualificazione Girone Sud",
+  "gironeSlug": "lazio-abruzzo-fase-qualificazione-girone-sud",
+  "societa": "SOC-0146",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-040",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://lazio.federugby.it/attachments/article/4711/Programmazione%20Serie%20C%20%20Fase%20qualificazione%20-%20Girone%20Sud%20s.s.%202026_27.pdf",
+   "data": "07/10/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0147-M1",
+  "nome": "Nuova Rugby Roma S.S.D. a r.l.",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Lazio-Abruzzo - Fase qualificazione Girone Sud",
+  "gironeSlug": "lazio-abruzzo-fase-qualificazione-girone-sud",
+  "societa": "SOC-0147",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-042",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://lazio.federugby.it/attachments/article/4711/Programmazione%20Serie%20C%20%20Fase%20qualificazione%20-%20Girone%20Sud%20s.s.%202026_27.pdf",
+   "data": "07/10/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0148-M1",
+  "nome": "Cus Ferrara Rugby",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Emilia-Romagna - Girone Promozione (2a fase)",
+  "gironeSlug": "emilia-romagna-girone-promozione-2a-fase",
+  "societa": "SOC-0148",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-043",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://emiliaromagnarugby.it/2026/12/03/serie-c-pubblicati-i-gironi-promozione-e-regionale-ecco-i-criteri-per-la-promozione-in-serie-b/",
+   "data": "03/12/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0149-M1",
+  "nome": "Colorno Rugby Football Club 75",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Emilia-Romagna - Girone Promozione (2a fase)",
+  "gironeSlug": "emilia-romagna-girone-promozione-2a-fase",
+  "societa": "SOC-0149",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-044",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://emiliaromagnarugby.it/2026/12/03/serie-c-pubblicati-i-gironi-promozione-e-regionale-ecco-i-criteri-per-la-promozione-in-serie-b/",
+   "data": "03/12/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0150-M1",
+  "nome": "Imola Rugby",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Emilia-Romagna - Girone Promozione (2a fase)",
+  "gironeSlug": "emilia-romagna-girone-promozione-2a-fase",
+  "societa": "SOC-0150",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-045",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://emiliaromagnarugby.it/2026/12/03/serie-c-pubblicati-i-gironi-promozione-e-regionale-ecco-i-criteri-per-la-promozione-in-serie-b/",
+   "data": "03/12/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0151-M1",
+  "nome": "Rugby Forlì 1979",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Emilia-Romagna - Girone Promozione (2a fase)",
+  "gironeSlug": "emilia-romagna-girone-promozione-2a-fase",
+  "societa": "SOC-0151",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-047",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://emiliaromagnarugby.it/2026/12/03/serie-c-pubblicati-i-gironi-promozione-e-regionale-ecco-i-criteri-per-la-promozione-in-serie-b/",
+   "data": "03/12/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0152-M1",
+  "nome": "Rugby Noceto",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Emilia-Romagna - Girone Promozione (2a fase)",
+  "gironeSlug": "emilia-romagna-girone-promozione-2a-fase",
+  "societa": "SOC-0152",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-048",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://emiliaromagnarugby.it/2026/12/03/serie-c-pubblicati-i-gironi-promozione-e-regionale-ecco-i-criteri-per-la-promozione-in-serie-b/",
+   "data": "03/12/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0153-M1",
+  "nome": "Faenza Rugby",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Emilia-Romagna - Girone Regionale (2a fase)",
+  "gironeSlug": "emilia-romagna-girone-regionale-2a-fase",
+  "societa": "SOC-0153",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-050",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://emiliaromagnarugby.it/2026/12/03/serie-c-pubblicati-i-gironi-promozione-e-regionale-ecco-i-criteri-per-la-promozione-in-serie-b/",
+   "data": "03/12/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0154-M1",
+  "nome": "Giallo Dozza Bologna",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Emilia-Romagna - Girone Regionale (2a fase)",
+  "gironeSlug": "emilia-romagna-girone-regionale-2a-fase",
+  "societa": "SOC-0154",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-051",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://emiliaromagnarugby.it/2026/12/03/serie-c-pubblicati-i-gironi-promozione-e-regionale-ecco-i-criteri-per-la-promozione-in-serie-b/",
+   "data": "03/12/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0155-M1",
+  "nome": "Highlanders Formigine",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Emilia-Romagna - Girone Regionale (2a fase)",
+  "gironeSlug": "emilia-romagna-girone-regionale-2a-fase",
+  "societa": "SOC-0155",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-C-052",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://emiliaromagnarugby.it/2026/12/03/serie-c-pubblicati-i-gironi-promozione-e-regionale-ecco-i-criteri-per-la-promozione-in-serie-b/",
+   "data": "03/12/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0155-F1",
+  "nome": "Highlanders Formigine Rugby",
+  "genere": "Femminile",
+  "tipo": "femminile - prima squadra",
+  "campionato": "F-A",
+  "girone": "Girone 2",
+  "gironeSlug": "girone-2",
+  "societa": "SOC-0155",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "F-A-010",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0156-M1",
+  "nome": "Ravenna Rugby FC",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Emilia-Romagna - Girone Regionale (2a fase)",
+  "gironeSlug": "emilia-romagna-girone-regionale-2a-fase",
+  "societa": "SOC-0156",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-053",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://emiliaromagnarugby.it/2026/12/03/serie-c-pubblicati-i-gironi-promozione-e-regionale-ecco-i-criteri-per-la-promozione-in-serie-b/",
+   "data": "03/12/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0157-M1",
+  "nome": "Rugby Guastalla 2008",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Emilia-Romagna - Girone Regionale (2a fase)",
+  "gironeSlug": "emilia-romagna-girone-regionale-2a-fase",
+  "societa": "SOC-0157",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-055",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://emiliaromagnarugby.it/2026/12/03/serie-c-pubblicati-i-gironi-promozione-e-regionale-ecco-i-criteri-per-la-promozione-in-serie-b/",
+   "data": "03/12/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0158-M1",
+  "nome": "Saviors Social Rugby",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Emilia-Romagna - Girone Regionale (2a fase)",
+  "gironeSlug": "emilia-romagna-girone-regionale-2a-fase",
+  "societa": "SOC-0158",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-056",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://emiliaromagnarugby.it/2026/12/03/serie-c-pubblicati-i-gironi-promozione-e-regionale-ecco-i-criteri-per-la-promozione-in-serie-b/",
+   "data": "03/12/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0159-M1",
+  "nome": "URP Alessandria",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Piemonte - I fase Girone 1",
+  "gironeSlug": "piemonte-i-fase-girone-1",
+  "societa": "SOC-0159",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-058",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.rugbypiemonte.it/campionati/campionato-regionale-serie-c/",
+   "data": "2026/27 (pagina CR)"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0160-M1",
+  "nome": "Amatori Novara",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Piemonte - I fase Girone 1",
+  "gironeSlug": "piemonte-i-fase-girone-1",
+  "societa": "SOC-0160",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-059",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.rugbypiemonte.it/campionati/campionato-regionale-serie-c/",
+   "data": "2026/27 (pagina CR)"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0161-M1",
+  "nome": "Tre Rose",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Piemonte - I fase Girone 1",
+  "gironeSlug": "piemonte-i-fase-girone-1",
+  "societa": "SOC-0161",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-060",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.rugbypiemonte.it/campionati/campionato-regionale-serie-c/",
+   "data": "2026/27 (pagina CR)"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0162-M1",
+  "nome": "Rivoli",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Piemonte - I fase Girone 1",
+  "gironeSlug": "piemonte-i-fase-girone-1",
+  "societa": "SOC-0162",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-062",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.rugbypiemonte.it/campionati/campionato-regionale-serie-c/",
+   "data": "2026/27 (pagina CR)"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0163-M1",
+  "nome": "Cuneo Pedona",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Piemonte - I fase Girone 2",
+  "gironeSlug": "piemonte-i-fase-girone-2",
+  "societa": "SOC-0163",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-063",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.rugbypiemonte.it/campionati/campionato-regionale-serie-c/",
+   "data": "2026/27 (pagina CR)"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0164-M1",
+  "nome": "Volvera",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Piemonte - I fase Girone 2",
+  "gironeSlug": "piemonte-i-fase-girone-2",
+  "societa": "SOC-0164",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-C-064",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.rugbypiemonte.it/campionati/campionato-regionale-serie-c/",
+   "data": "2026/27 (pagina CR)"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0164-F1",
+  "nome": "Volvera Rugby",
+  "genere": "Femminile",
+  "tipo": "femminile - prima squadra",
+  "campionato": "F-ELITE",
+  "girone": "Girone unico",
+  "gironeSlug": "girone-unico",
+  "societa": "SOC-0164",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "F-ELITE-008",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0165-M1",
+  "nome": "Collegno",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Piemonte - I fase Girone 2",
+  "gironeSlug": "piemonte-i-fase-girone-2",
+  "societa": "SOC-0165",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-065",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.rugbypiemonte.it/campionati/campionato-regionale-serie-c/",
+   "data": "2026/27 (pagina CR)"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0166-M1",
+  "nome": "Moncalieri",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Piemonte - I fase Girone 2",
+  "gironeSlug": "piemonte-i-fase-girone-2",
+  "societa": "SOC-0166",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-066",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.rugbypiemonte.it/campionati/campionato-regionale-serie-c/",
+   "data": "2026/27 (pagina CR)"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0167-M1",
+  "nome": "Ovale oltre le sbarre",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Piemonte - I fase Girone 2",
+  "gironeSlug": "piemonte-i-fase-girone-2",
+  "societa": "SOC-0167",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-067",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.rugbypiemonte.it/campionati/campionato-regionale-serie-c/",
+   "data": "2026/27 (pagina CR)"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0168-M1",
+  "nome": "Rugby Clan Santa Maria C.V.",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Campania-Molise-Calabria - Prima fase",
+  "gironeSlug": "campania-molise-calabria-prima-fase",
+  "societa": "SOC-0168",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-069",
+  "partecipazione": {
+   "stato": "Fonte secondaria attendibile",
+   "fonte": "https://www.napolimagazine.com/altri-sport/articolo/rugby-campania-al-via-la-prima-fase-del-campionato-di-serie-c-ecco-formula-squadre-e-calendario-05-10-2026",
+   "data": "05/10/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0169-M1",
+  "nome": "Rugby Napoli Afragola",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Campania-Molise-Calabria - Prima fase",
+  "gironeSlug": "campania-molise-calabria-prima-fase",
+  "societa": "SOC-0169",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-070",
+  "partecipazione": {
+   "stato": "Fonte secondaria attendibile",
+   "fonte": "https://www.napolimagazine.com/altri-sport/articolo/rugby-campania-al-via-la-prima-fase-del-campionato-di-serie-c-ecco-formula-squadre-e-calendario-05-10-2026",
+   "data": "05/10/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0170-M1",
+  "nome": "Arechi Rugby",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Campania-Molise-Calabria - Prima fase",
+  "gironeSlug": "campania-molise-calabria-prima-fase",
+  "societa": "SOC-0170",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-071",
+  "partecipazione": {
+   "stato": "Fonte secondaria attendibile",
+   "fonte": "https://www.napolimagazine.com/altri-sport/articolo/rugby-campania-al-via-la-prima-fase-del-campionato-di-serie-c-ecco-formula-squadre-e-calendario-05-10-2026",
+   "data": "05/10/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0171-M1",
+  "nome": "Salerno Rugby",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Campania-Molise-Calabria - Prima fase",
+  "gironeSlug": "campania-molise-calabria-prima-fase",
+  "societa": "SOC-0171",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-072",
+  "partecipazione": {
+   "stato": "Fonte secondaria attendibile",
+   "fonte": "https://www.napolimagazine.com/altri-sport/articolo/rugby-campania-al-via-la-prima-fase-del-campionato-di-serie-c-ecco-formula-squadre-e-calendario-05-10-2026",
+   "data": "05/10/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0172-M1",
+  "nome": "Hammers Rugby Campobasso",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Campania-Molise-Calabria - Prima fase",
+  "gironeSlug": "campania-molise-calabria-prima-fase",
+  "societa": "SOC-0172",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-073",
+  "partecipazione": {
+   "stato": "Fonte secondaria attendibile",
+   "fonte": "https://www.napolimagazine.com/altri-sport/articolo/rugby-campania-al-via-la-prima-fase-del-campionato-di-serie-c-ecco-formula-squadre-e-calendario-05-10-2026",
+   "data": "05/10/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0173-M1",
+  "nome": "Rugby Cosenza",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Campania-Molise-Calabria - Prima fase",
+  "gironeSlug": "campania-molise-calabria-prima-fase",
+  "societa": "SOC-0173",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-074",
+  "partecipazione": {
+   "stato": "Fonte secondaria attendibile",
+   "fonte": "https://www.napolimagazine.com/altri-sport/articolo/rugby-campania-al-via-la-prima-fase-del-campionato-di-serie-c-ecco-formula-squadre-e-calendario-05-10-2026",
+   "data": "05/10/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0174-M1",
+  "nome": "Draghi BAT",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Puglia-Calabria - 1a fase",
+  "gironeSlug": "puglia-calabria-1a-fase",
+  "societa": "SOC-0174",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-075",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://puglia.federugby.it/attachments/article/2721/Calendario%20Serie%20C%20Regionale.%201%5E%20Fase%20-%20Puglia-Calabria%20S.S.%20%202026-2027.pdf",
+   "data": "ottobre 2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0175-M1",
+  "nome": "R. Union Santeramo",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Puglia-Calabria - 1a fase",
+  "gironeSlug": "puglia-calabria-1a-fase",
+  "societa": "SOC-0175",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-077",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://puglia.federugby.it/attachments/article/2721/Calendario%20Serie%20C%20Regionale.%201%5E%20Fase%20-%20Puglia-Calabria%20S.S.%20%202026-2027.pdf",
+   "data": "ottobre 2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0176-M1",
+  "nome": "EuroTaxi - Amatori R. Monopoli 2019 ASD",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Puglia-Calabria - 1a fase",
+  "gironeSlug": "puglia-calabria-1a-fase",
+  "societa": "SOC-0176",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-078",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://puglia.federugby.it/attachments/article/2721/Calendario%20Serie%20C%20Regionale.%201%5E%20Fase%20-%20Puglia-Calabria%20S.S.%20%202026-2027.pdf",
+   "data": "ottobre 2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0177-M1",
+  "nome": "ASD Rugby Rende",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Puglia-Calabria - 1a fase",
+  "gironeSlug": "puglia-calabria-1a-fase",
+  "societa": "SOC-0177",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-079",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://puglia.federugby.it/attachments/article/2721/Calendario%20Serie%20C%20Regionale.%201%5E%20Fase%20-%20Puglia-Calabria%20S.S.%20%202026-2027.pdf",
+   "data": "ottobre 2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0178-M1",
+  "nome": "HARLEQUINS RUGBY CLUB ASD",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Lombardia - Regular season territoriale Girone 1",
+  "gironeSlug": "lombardia-regular-season-territoriale-girone-1",
+  "societa": "SOC-0178",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-081",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://lombardia.federugby.it/campionati-2/serie-c-campionati.html?download=3505:comunicato-serie-c",
+   "data": "14/09/2026"
+  },
+  "noteFonte": "Nome letto dal PDF ufficiale con estrazione automatica: ricontrollare la grafia a vista"
+ },
+ {
+  "codice": "SQ-0179-M1",
+  "nome": "ASD RUGBY VALLE CAMONICA",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Lombardia - Regular season territoriale Girone 1",
+  "gironeSlug": "lombardia-regular-season-territoriale-girone-1",
+  "societa": "SOC-0179",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-083",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://lombardia.federugby.it/campionati-2/serie-c-campionati.html?download=3505:comunicato-serie-c",
+   "data": "14/09/2026"
+  },
+  "noteFonte": "Nome letto dal PDF ufficiale con estrazione automatica: ricontrollare la grafia a vista"
+ },
+ {
+  "codice": "SQ-0180-M1",
+  "nome": "I CENTURIONI RUGBY SSD A R.L.",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Lombardia - Regular season territoriale Girone 1",
+  "gironeSlug": "lombardia-regular-season-territoriale-girone-1",
+  "societa": "SOC-0180",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-085",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://lombardia.federugby.it/campionati-2/serie-c-campionati.html?download=3505:comunicato-serie-c",
+   "data": "14/09/2026"
+  },
+  "noteFonte": "Nome letto dal PDF ufficiale con estrazione automatica: ricontrollare la grafia a vista"
+ },
+ {
+  "codice": "SQ-0181-M1",
+  "nome": "ASD UNION RUGBY DEL GARDA",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Lombardia - Regular season territoriale Girone 1",
+  "gironeSlug": "lombardia-regular-season-territoriale-girone-1",
+  "societa": "SOC-0181",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-087",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://lombardia.federugby.it/campionati-2/serie-c-campionati.html?download=3505:comunicato-serie-c",
+   "data": "14/09/2026"
+  },
+  "noteFonte": "Nome letto dal PDF ufficiale con estrazione automatica: ricontrollare la grafia a vista"
+ },
+ {
+  "codice": "SQ-0182-M1",
+  "nome": "BOTTICINO RUGBY UNION ASD",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Lombardia - Regular season territoriale Girone 1",
+  "gironeSlug": "lombardia-regular-season-territoriale-girone-1",
+  "societa": "SOC-0182",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-088",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://lombardia.federugby.it/campionati-2/serie-c-campionati.html?download=3505:comunicato-serie-c",
+   "data": "14/09/2026"
+  },
+  "noteFonte": "Nome letto dal PDF ufficiale con estrazione automatica: ricontrollare la grafia a vista"
+ },
+ {
+  "codice": "SQ-0183-M1",
+  "nome": "AMATORI TRADATE RUGBY CLUB ASD",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Lombardia - Regular season territoriale Girone 2",
+  "gironeSlug": "lombardia-regular-season-territoriale-girone-2",
+  "societa": "SOC-0183",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-090",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://lombardia.federugby.it/campionati-2/serie-c-campionati.html?download=3505:comunicato-serie-c",
+   "data": "14/09/2026"
+  },
+  "noteFonte": "Nome letto dal PDF ufficiale con estrazione automatica: ricontrollare la grafia a vista"
+ },
+ {
+  "codice": "SQ-0184-M1",
+  "nome": "RUGBY COMO ASD",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Lombardia - Regular season territoriale Girone 2",
+  "gironeSlug": "lombardia-regular-season-territoriale-girone-2",
+  "societa": "SOC-0184",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-091",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://lombardia.federugby.it/campionati-2/serie-c-campionati.html?download=3505:comunicato-serie-c",
+   "data": "14/09/2026"
+  },
+  "noteFonte": "Nome letto dal PDF ufficiale con estrazione automatica: ricontrollare la grafia a vista"
+ },
+ {
+  "codice": "SQ-0185-M1",
+  "nome": "ASD DELEBIO RUGBY",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Lombardia - Regular season territoriale Girone 2",
+  "gironeSlug": "lombardia-regular-season-territoriale-girone-2",
+  "societa": "SOC-0185",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-093",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://lombardia.federugby.it/campionati-2/serie-c-campionati.html?download=3505:comunicato-serie-c",
+   "data": "14/09/2026"
+  },
+  "noteFonte": "Nome letto dal PDF ufficiale con estrazione automatica: ricontrollare la grafia a vista"
+ },
+ {
+  "codice": "SQ-0186-M1",
+  "nome": "ASD RUGBY LAINATE",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Lombardia - Regular season territoriale Girone 2",
+  "gironeSlug": "lombardia-regular-season-territoriale-girone-2",
+  "societa": "SOC-0186",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-094",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://lombardia.federugby.it/campionati-2/serie-c-campionati.html?download=3505:comunicato-serie-c",
+   "data": "14/09/2026"
+  },
+  "noteFonte": "Nome letto dal PDF ufficiale con estrazione automatica: ricontrollare la grafia a vista"
+ },
+ {
+  "codice": "SQ-0187-M1",
+  "nome": "VELATE RUGBY 1981 ASD",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Lombardia - Regular season territoriale Girone 2",
+  "gironeSlug": "lombardia-regular-season-territoriale-girone-2",
+  "societa": "SOC-0187",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-095",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://lombardia.federugby.it/campionati-2/serie-c-campionati.html?download=3505:comunicato-serie-c",
+   "data": "14/09/2026"
+  },
+  "noteFonte": "Nome letto dal PDF ufficiale con estrazione automatica: ricontrollare la grafia a vista"
+ },
+ {
+  "codice": "SQ-0188-M1",
+  "nome": "SSD SEREGNO RUGBY A R.L.",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Lombardia - Regular season territoriale Girone 2",
+  "gironeSlug": "lombardia-regular-season-territoriale-girone-2",
+  "societa": "SOC-0188",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-096",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://lombardia.federugby.it/campionati-2/serie-c-campionati.html?download=3505:comunicato-serie-c",
+   "data": "14/09/2026"
+  },
+  "noteFonte": "Nome letto dal PDF ufficiale con estrazione automatica: ricontrollare la grafia a vista"
+ },
+ {
+  "codice": "SQ-0189-M1",
+  "nome": "LAMBRO RUGBY ASD",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Lombardia - Regular season territoriale Girone 2",
+  "gironeSlug": "lombardia-regular-season-territoriale-girone-2",
+  "societa": "SOC-0189",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-097",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://lombardia.federugby.it/campionati-2/serie-c-campionati.html?download=3505:comunicato-serie-c",
+   "data": "14/09/2026"
+  },
+  "noteFonte": "Nome letto dal PDF ufficiale con estrazione automatica: ricontrollare la grafia a vista"
+ },
+ {
+  "codice": "SQ-0190-M1",
+  "nome": "MILANO RUGBY SUD ASD",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Lombardia - Regular season territoriale Girone 3",
+  "gironeSlug": "lombardia-regular-season-territoriale-girone-3",
+  "societa": "SOC-0190",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-100",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://lombardia.federugby.it/campionati-2/serie-c-campionati.html?download=3505:comunicato-serie-c",
+   "data": "14/09/2026"
+  },
+  "noteFonte": "Nome letto dal PDF ufficiale con estrazione automatica: ricontrollare la grafia a vista"
+ },
+ {
+  "codice": "SQ-0191-M1",
+  "nome": "PHOENIX RUGBY ASD",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Lombardia - Regular season territoriale Girone 3",
+  "gironeSlug": "lombardia-regular-season-territoriale-girone-3",
+  "societa": "SOC-0191",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-102",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://lombardia.federugby.it/campionati-2/serie-c-campionati.html?download=3505:comunicato-serie-c",
+   "data": "14/09/2026"
+  },
+  "noteFonte": "Nome letto dal PDF ufficiale con estrazione automatica: ricontrollare la grafia a vista"
+ },
+ {
+  "codice": "SQ-0192-M1",
+  "nome": "ASD CREMA RUGBY",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Lombardia - Regular season territoriale Girone 3",
+  "gironeSlug": "lombardia-regular-season-territoriale-girone-3",
+  "societa": "SOC-0192",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-103",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://lombardia.federugby.it/campionati-2/serie-c-campionati.html?download=3505:comunicato-serie-c",
+   "data": "14/09/2026"
+  },
+  "noteFonte": "Nome letto dal PDF ufficiale con estrazione automatica: ricontrollare la grafia a vista"
+ },
+ {
+  "codice": "SQ-0193-M1",
+  "nome": "RUGBY CLUB CODOGNO ASD",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Lombardia - Regular season territoriale Girone 3",
+  "gironeSlug": "lombardia-regular-season-territoriale-girone-3",
+  "societa": "SOC-0193",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-104",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://lombardia.federugby.it/campionati-2/serie-c-campionati.html?download=3505:comunicato-serie-c",
+   "data": "14/09/2026"
+  },
+  "noteFonte": "Nome letto dal PDF ufficiale con estrazione automatica: ricontrollare la grafia a vista"
+ },
+ {
+  "codice": "SQ-0194-M1",
+  "nome": "C.U.S. PAVIA ASD",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Lombardia - Regular season territoriale Girone 3",
+  "gironeSlug": "lombardia-regular-season-territoriale-girone-3",
+  "societa": "SOC-0194",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-105",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://lombardia.federugby.it/campionati-2/serie-c-campionati.html?download=3505:comunicato-serie-c",
+   "data": "14/09/2026"
+  },
+  "noteFonte": "Nome letto dal PDF ufficiale con estrazione automatica: ricontrollare la grafia a vista"
+ },
+ {
+  "codice": "SQ-0195-M1",
+  "nome": "Amatori Genova",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Liguria - Girone 1 (unico)",
+  "gironeSlug": "liguria-girone-1-unico",
+  "societa": "SOC-0195",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-107",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://liguria.federugby.it/attachments/article/1450/Struttura%20Campionato%20Serie%20C%20Liguria-Piemonte.pdf",
+   "data": "16/09/2026"
+  },
+  "noteFonte": "Nome letto dal PDF ufficiale con estrazione automatica: ricontrollare la grafia a vista"
+ },
+ {
+  "codice": "SQ-0196-M1",
+  "nome": "CFFS Vespe Cogoleto",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Liguria - Girone 1 (unico)",
+  "gironeSlug": "liguria-girone-1-unico",
+  "societa": "SOC-0196",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-108",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://liguria.federugby.it/attachments/article/1450/Struttura%20Campionato%20Serie%20C%20Liguria-Piemonte.pdf",
+   "data": "16/09/2026"
+  },
+  "noteFonte": "Nome letto dal PDF ufficiale con estrazione automatica: ricontrollare la grafia a vista"
+ },
+ {
+  "codice": "SQ-0197-M1",
+  "nome": "Imperia",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Liguria - Girone 1 (unico)",
+  "gironeSlug": "liguria-girone-1-unico",
+  "societa": "SOC-0197",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-110",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://liguria.federugby.it/attachments/article/1450/Struttura%20Campionato%20Serie%20C%20Liguria-Piemonte.pdf",
+   "data": "16/09/2026"
+  },
+  "noteFonte": "Nome letto dal PDF ufficiale con estrazione automatica: ricontrollare la grafia a vista"
+ },
+ {
+  "codice": "SQ-0198-M1",
+  "nome": "Pro Recco",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Liguria - Girone 1 (unico)",
+  "gironeSlug": "liguria-girone-1-unico",
+  "societa": "SOC-0198",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-111",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://liguria.federugby.it/attachments/article/1450/Struttura%20Campionato%20Serie%20C%20Liguria-Piemonte.pdf",
+   "data": "16/09/2026"
+  },
+  "noteFonte": "Nome letto dal PDF ufficiale con estrazione automatica: ricontrollare la grafia a vista"
+ },
+ {
+  "codice": "SQ-0199-M1",
+  "nome": "Province dell'Ovest",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Liguria - Girone 1 (unico)",
+  "gironeSlug": "liguria-girone-1-unico",
+  "societa": "SOC-0199",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-112",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://liguria.federugby.it/attachments/article/1450/Struttura%20Campionato%20Serie%20C%20Liguria-Piemonte.pdf",
+   "data": "16/09/2026"
+  },
+  "noteFonte": "Nome letto dal PDF ufficiale con estrazione automatica: ricontrollare la grafia a vista"
+ },
+ {
+  "codice": "SQ-0200-M1",
+  "nome": "RC Spezia",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Liguria - Girone 1 (unico)",
+  "gironeSlug": "liguria-girone-1-unico",
+  "societa": "SOC-0200",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-113",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://liguria.federugby.it/attachments/article/1450/Struttura%20Campionato%20Serie%20C%20Liguria-Piemonte.pdf",
+   "data": "16/09/2026"
+  },
+  "noteFonte": "Nel calendario compare come 'RFC SPEZIA': grafia da verificare; Nome letto dal PDF ufficiale con estrazione automatica: ricontrollare la grafia a vista"
+ },
+ {
+  "codice": "SQ-0201-M1",
+  "nome": "URPA",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Liguria - Girone 1 (unico)",
+  "gironeSlug": "liguria-girone-1-unico",
+  "societa": "SOC-0201",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-114",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://liguria.federugby.it/attachments/article/1450/Struttura%20Campionato%20Serie%20C%20Liguria-Piemonte.pdf",
+   "data": "16/09/2026"
+  },
+  "noteFonte": "Squadra cadetta; Nome letto dal PDF ufficiale con estrazione automatica: ricontrollare la grafia a vista"
+ },
+ {
+  "codice": "SQ-0202-M1",
+  "nome": "Società Sportiva Elba Rugby",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Toscana - Fase di qualificazione Girone 1",
+  "gironeSlug": "toscana-fase-di-qualificazione-girone-1",
+  "societa": "SOC-0202",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-116",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.rugbytoscana.it/wp-content/uploads/2026/10/C1-Com-01-181026.pdf",
+   "data": "21/10/2026"
+  },
+  "noteFonte": "Nome letto dal PDF ufficiale con estrazione automatica: ricontrollare la grafia a vista; girone letto dalla classifica del comunicato GST C1/01"
+ },
+ {
+  "codice": "SQ-0203-M1",
+  "nome": "G.S. Bellaria Cappuccini ASD",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Toscana - Fase di qualificazione Girone 1",
+  "gironeSlug": "toscana-fase-di-qualificazione-girone-1",
+  "societa": "SOC-0203",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-117",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.rugbytoscana.it/wp-content/uploads/2026/10/C1-Com-01-181026.pdf",
+   "data": "21/10/2026"
+  },
+  "noteFonte": "Nome letto dal PDF ufficiale con estrazione automatica: ricontrollare la grafia a vista; girone letto dalla classifica del comunicato GST C1/01"
+ },
+ {
+  "codice": "SQ-0204-M1",
+  "nome": "Rugby Lucca ASD",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Toscana - Fase di qualificazione Girone 1",
+  "gironeSlug": "toscana-fase-di-qualificazione-girone-1",
+  "societa": "SOC-0204",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-119",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.rugbytoscana.it/wp-content/uploads/2026/10/C1-Com-01-181026.pdf",
+   "data": "21/10/2026"
+  },
+  "noteFonte": "Nome letto dal PDF ufficiale con estrazione automatica: ricontrollare la grafia a vista; girone letto dalla classifica del comunicato GST C1/01"
+ },
+ {
+  "codice": "SQ-0205-M1",
+  "nome": "Rugby Pistoia ASD",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Toscana - Fase di qualificazione Girone 2",
+  "gironeSlug": "toscana-fase-di-qualificazione-girone-2",
+  "societa": "SOC-0205",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-120",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.rugbytoscana.it/wp-content/uploads/2026/10/C1-Com-01-181026.pdf",
+   "data": "21/10/2026"
+  },
+  "noteFonte": "Nome letto dal PDF ufficiale con estrazione automatica: ricontrollare la grafia a vista; girone letto dalla classifica del comunicato GST C1/01"
+ },
+ {
+  "codice": "SQ-0206-M1",
+  "nome": "Scandicci Rugby ASD",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Toscana - Fase di qualificazione Girone 2",
+  "gironeSlug": "toscana-fase-di-qualificazione-girone-2",
+  "societa": "SOC-0206",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "M-C-121",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.rugbytoscana.it/wp-content/uploads/2026/10/C1-Com-01-181026.pdf",
+   "data": "21/10/2026"
+  },
+  "noteFonte": "Nome letto dal PDF ufficiale con estrazione automatica: ricontrollare la grafia a vista; girone letto dalla classifica del comunicato GST C1/01"
+ },
+ {
+  "codice": "SQ-0206-F1",
+  "nome": "Scandicci Rugby",
+  "genere": "Femminile",
+  "tipo": "femminile - prima squadra",
+  "campionato": "F-A",
+  "girone": "Girone 1 (meritocratico)",
+  "gironeSlug": "girone-1-meritocratico",
+  "societa": "SOC-0206",
+  "statoUnione": "Unione automatica da verificare",
+  "idFase1": "F-A-005",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+   "data": "28/07/2026"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0207-M1",
+  "nome": "Vasari Arezzo Rugby SSD A R.L.",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Toscana - Fase di qualificazione Girone 2",
+  "gironeSlug": "toscana-fase-di-qualificazione-girone-2",
+  "societa": "SOC-0207",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-123",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.rugbytoscana.it/wp-content/uploads/2026/10/C1-Com-01-181026.pdf",
+   "data": "21/10/2026"
+  },
+  "noteFonte": "Nome letto dal PDF ufficiale con estrazione automatica: ricontrollare la grafia a vista; girone letto dalla classifica del comunicato GST C1/01"
+ },
+ {
+  "codice": "SQ-0208-M1",
+  "nome": "ASD Unione Rugby Montelupo Empoli",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Toscana - Fase di qualificazione Girone 2",
+  "gironeSlug": "toscana-fase-di-qualificazione-girone-2",
+  "societa": "SOC-0208",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-124",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.rugbytoscana.it/wp-content/uploads/2026/10/C1-Com-01-181026.pdf",
+   "data": "21/10/2026"
+  },
+  "noteFonte": "Nome letto dal PDF ufficiale con estrazione automatica: ricontrollare la grafia a vista; girone letto dalla classifica del comunicato GST C1/01"
+ },
+ {
+  "codice": "SQ-0209-M1",
+  "nome": "BOLZANO RUGBY ASD",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Triveneto - Serie C Territoriale (Trofeo delle Venezie)",
+  "gironeSlug": "triveneto-serie-c-territoriale-trofeo-delle-venezie",
+  "societa": "SOC-0209",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-125",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.crvenetorugby.it/crv/2026/12/13/rugby-triveneto-i-risultati-del-weekend-rugby-altovicentino-belluno-e-pasian-di-prato-al-comando-della-serie-c-promozione/",
+   "data": "13/12/2026"
+  },
+  "noteFonte": "Girone territoriale (non promozione) organizzato con CR Veneto, CR FVG e delegati Trento e Bolzano"
+ },
+ {
+  "codice": "SQ-0210-M1",
+  "nome": "RUGBY PIAVE ASD",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Triveneto - Serie C Territoriale (Trofeo delle Venezie)",
+  "gironeSlug": "triveneto-serie-c-territoriale-trofeo-delle-venezie",
+  "societa": "SOC-0210",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-126",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.crvenetorugby.it/crv/2026/12/13/rugby-triveneto-i-risultati-del-weekend-rugby-altovicentino-belluno-e-pasian-di-prato-al-comando-della-serie-c-promozione/",
+   "data": "13/12/2026"
+  },
+  "noteFonte": "Girone territoriale (non promozione) organizzato con CR Veneto, CR FVG e delegati Trento e Bolzano"
+ },
+ {
+  "codice": "SQ-0211-M1",
+  "nome": "SCALIGERA VALEGGIO R. SOC.COOP ARL",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Triveneto - Serie C Territoriale (Trofeo delle Venezie)",
+  "gironeSlug": "triveneto-serie-c-territoriale-trofeo-delle-venezie",
+  "societa": "SOC-0211",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-127",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.crvenetorugby.it/crv/2026/12/13/rugby-triveneto-i-risultati-del-weekend-rugby-altovicentino-belluno-e-pasian-di-prato-al-comando-della-serie-c-promozione/",
+   "data": "13/12/2026"
+  },
+  "noteFonte": "Girone territoriale (non promozione) organizzato con CR Veneto, CR FVG e delegati Trento e Bolzano"
+ },
+ {
+  "codice": "SQ-0212-M1",
+  "nome": "RUGBY FRASSINELLE ASD",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Triveneto - Serie C Territoriale (Trofeo delle Venezie)",
+  "gironeSlug": "triveneto-serie-c-territoriale-trofeo-delle-venezie",
+  "societa": "SOC-0212",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-128",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.crvenetorugby.it/crv/2026/12/13/rugby-triveneto-i-risultati-del-weekend-rugby-altovicentino-belluno-e-pasian-di-prato-al-comando-della-serie-c-promozione/",
+   "data": "13/12/2026"
+  },
+  "noteFonte": "Girone territoriale (non promozione) organizzato con CR Veneto, CR FVG e delegati Trento e Bolzano"
+ },
+ {
+  "codice": "SQ-0213-M1",
+  "nome": "POLISPORTIVA OLTREFERSINA ASD",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Triveneto - Serie C Territoriale (Trofeo delle Venezie)",
+  "gironeSlug": "triveneto-serie-c-territoriale-trofeo-delle-venezie",
+  "societa": "SOC-0213",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-131",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.crvenetorugby.it/crv/2026/12/13/rugby-triveneto-i-risultati-del-weekend-rugby-altovicentino-belluno-e-pasian-di-prato-al-comando-della-serie-c-promozione/",
+   "data": "13/12/2026"
+  },
+  "noteFonte": "Girone territoriale (non promozione) organizzato con CR Veneto, CR FVG e delegati Trento e Bolzano"
+ },
+ {
+  "codice": "SQ-0214-M1",
+  "nome": "LAGARIA RUGBY ROVERETO ASD",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Triveneto - Serie C Territoriale (Trofeo delle Venezie)",
+  "gironeSlug": "triveneto-serie-c-territoriale-trofeo-delle-venezie",
+  "societa": "SOC-0214",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-132",
+  "partecipazione": {
+   "stato": "Verificato - fonte ufficiale",
+   "fonte": "https://www.crvenetorugby.it/crv/2026/12/13/rugby-triveneto-i-risultati-del-weekend-rugby-altovicentino-belluno-e-pasian-di-prato-al-comando-della-serie-c-promozione/",
+   "data": "13/12/2026"
+  },
+  "noteFonte": "Girone territoriale (non promozione) organizzato con CR Veneto, CR FVG e delegati Trento e Bolzano"
+ },
+ {
+  "codice": "SQ-0215-M1",
+  "nome": "Bulldog Sassari",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Sardegna - Campionato regionale (girone unico?)",
+  "gironeSlug": "sardegna-campionato-regionale-girone-unico",
+  "societa": "SOC-0215",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-134",
+  "partecipazione": {
+   "stato": "Fonte secondaria attendibile",
+   "fonte": "https://www.sassarinews.it/notizie/n.php?id=194910",
+   "data": "2026-12-07 00:00:00"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0216-M1",
+  "nome": "Alguer Rugby",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Sardegna - Campionato regionale (girone unico?)",
+  "gironeSlug": "sardegna-campionato-regionale-girone-unico",
+  "societa": "SOC-0216",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-136",
+  "partecipazione": {
+   "stato": "Fonte secondaria attendibile",
+   "fonte": "https://www.algheroeco.com/rugby-lalguer-cerca-il-riscatto-a-maria-pia-contro-i-bulldog-sassari/",
+   "data": "2026-12-05 00:00:00"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0217-M1",
+  "nome": "Cagliari Rugby Club",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Sardegna - Campionato regionale (girone unico?)",
+  "gironeSlug": "sardegna-campionato-regionale-girone-unico",
+  "societa": "SOC-0217",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-137",
+  "partecipazione": {
+   "stato": "Fonte secondaria attendibile",
+   "fonte": "https://www.sassarinews.it/notizie/n.php?id=194910",
+   "data": "2026-12-07 00:00:00"
+  },
+  "noteFonte": "Nome come riportato da Sassari News; altre fonti scrivono solo 'Cagliari'"
+ },
+ {
+  "codice": "SQ-0218-M1",
+  "nome": "Jesi",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Girone umbro-marchigiano",
+  "gironeSlug": "girone-umbro-marchigiano",
+  "societa": "SOC-0218",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-138",
+  "partecipazione": {
+   "stato": "Fonte secondaria attendibile",
+   "fonte": "https://www.ternanarugby.com/2026/12/03/ternana-rugby-perugia-15-43-vittorie-giovanili/",
+   "data": "2026-12-03 00:00:00"
+  },
+  "noteFonte": "Girone confermato dalla classifica pubblicata dalla Ternana Rugby (6 squadre). Nome completo della società da verificare"
+ },
+ {
+  "codice": "SQ-0219-M1",
+  "nome": "Città di Castello",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Girone umbro-marchigiano",
+  "gironeSlug": "girone-umbro-marchigiano",
+  "societa": "SOC-0219",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-140",
+  "partecipazione": {
+   "stato": "Fonte secondaria attendibile",
+   "fonte": "https://www.ternanarugby.com/2026/12/03/ternana-rugby-perugia-15-43-vittorie-giovanili/",
+   "data": "2026-12-03 00:00:00"
+  },
+  "noteFonte": "Nome completo della società da verificare"
+ },
+ {
+  "codice": "SQ-0220-M1",
+  "nome": "Ternana Rugby Club",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Girone non indicato dalla fonte",
+  "gironeSlug": "girone-non-indicato-dalla-fonte",
+  "societa": "SOC-0220",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-141",
+  "partecipazione": {
+   "stato": "Fonte secondaria attendibile",
+   "fonte": "https://www.ternanarugby.com/2026/10/22/esordio-col-botto-per-la-ternana-rugby-club-battuto-il-perugia-junior-23-5-al-debutto-in-serie-c/",
+   "data": "2026-10-22 00:00:00"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0221-M1",
+  "nome": "Fabriano Rugby",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Girone non indicato dalla fonte",
+  "gironeSlug": "girone-non-indicato-dalla-fonte",
+  "societa": "SOC-0221",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-143",
+  "partecipazione": {
+   "stato": "Fonte secondaria attendibile",
+   "fonte": "https://www.ternanarugby.com/2026/10/22/esordio-col-botto-per-la-ternana-rugby-club-battuto-il-perugia-junior-23-5-al-debutto-in-serie-c/",
+   "data": "2026-10-22 00:00:00"
+  },
+  "noteFonte": ""
+ },
+ {
+  "codice": "SQ-0222-M1",
+  "nome": "Aquile del Tirreno Milazzo",
+  "genere": "Maschile",
+  "tipo": "prima squadra",
+  "campionato": "M-C",
+  "girone": "Girone non indicato dalla fonte",
+  "gironeSlug": "girone-non-indicato-dalla-fonte",
+  "societa": "SOC-0222",
+  "statoUnione": "Squadra unica",
+  "idFase1": "M-C-144",
+  "partecipazione": {
+   "stato": "Non verificato",
+   "fonte": "https://www.ragusaoggi.it/rugby-il-xv-del-sud-est-cerca-il-riscatto-domenica-il-derby-con-palermo-in-serie-b/",
+   "data": "2026-11-21 00:00:00"
+  },
+  "noteFonte": "Unica squadra siciliana di Serie C 2026/27 citata da una cronaca; elenco ufficiale non pubblicato dal CR Sicilia"
+ }
+]

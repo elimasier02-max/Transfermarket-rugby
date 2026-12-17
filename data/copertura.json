@@ -1,0 +1,90 @@
+{
+ "aggiornato": "17/12/2026",
+ "campionati": 6,
+ "societa": 221,
+ "squadre": 290,
+ "societaConScheda": 221,
+ "loghi": 85,
+ "statiDati": {
+  "Dato non reperito": 714,
+  "Verificato (fonte ufficiale)": 757,
+  "Fonte secondaria attendibile": 789,
+  "Non verificato": 104,
+  "Fonte ufficiale": 2
+ },
+ "giocatori": 0,
+ "partite": 0,
+ "classifiche": 0,
+ "mancanti": [
+  "Rose e schede giocatori (Fase 2, non ancora raccolte)",
+  "Calendari, risultati e classifiche 2026/27 e archivio dal 2015/16",
+  "Serie C Sicilia (il Comitato non ha ancora pubblicato l'elenco)",
+  "Valori di mercato: modello v6 approvato, calcolo dopo la raccolta delle rose"
+ ],
+ "correzioni": [
+  {
+   "Tipo": "Correzione unione",
+   "Riguarda": "SQ-0002-F1 ArredissimA Villorba",
+   "Com'era nei file di Elia": "Nel foglio è SOC-0002 a sé",
+   "Correzione / esito": "Va collegata a SOC-0053 Villorba Rugby: è la sua squadra femminile",
+   "Stato": "Fonte ufficiale + secondaria",
+   "Fonte": "villorbarugby.com (sezione Serie A Femminile \"ArredissimA Villorba\"), Wikipedia EN \"Villorba Rugby Women\", 16/12/2026"
+  },
+  {
+   "Tipo": "Correzione unione",
+   "Riguarda": "SQ-0059-M3 Perugia Rugby Club",
+   "Com'era nei file di Elia": "Terza squadra di SOC-0059 Rugby Perugia",
+   "Correzione / esito": "Probabilmente società diversa: \"Perugia Rugby Club 1969\" / Rugby Perugia 1969 (sezione rugby del CUS Perugia, sito rugbyperugia1969.it), distinta da Rugby Perugia Junior ASD (rugbyperugia.it). Proposta: nuova società separata. Da confermare quale delle due è la \"Rugby Perugia\" di Serie A.",
+   "Stato": "Fonte ufficiale (siti delle società)",
+   "Fonte": "rugbyperugia1969.it/blog e rugbyperugia.it (piè di pagina \"Rugby Perugia Junior asd\"), 16/12/2026"
+  },
+  {
+   "Tipo": "Chiarimento",
+   "Riguarda": "SOC-0010 Rugby Vicenza 2025",
+   "Com'era nei file di Elia": "Legame con i Rangers da chiarire",
+   "Correzione / esito": "Rangers Rugby Vicenza è un gruppo di tre società: Rugby Vicenza ASD (madre, fondata 1974, giovanili e cadetti), Amatori Rugby Vicenza ASD (minirugby) e Rugby Vicenza 2025 SSD RL (prima squadra in Serie A Elite, dalla stagione 2025/26 con il titolo sportivo ceduto da Rugby Vicenza ASD). Quindi SQ-0010-M1 è di Rugby Vicenza 2025 SSD RL e la cadetta SQ-0010-M2 (Serie B) è di Rugby Vicenza ASD: stesso gruppo, società legalmente diverse. Anno di fondazione per la scheda: 2025 (SSD), storia del club dal 1974.",
+   "Stato": "Fonte ufficiale",
+   "Fonte": "rangersrugbyvicenza.it/societa e comunicato Comune di Vicenza del 02/10/2025"
+  },
+  {
+   "Tipo": "Chiarimento",
+   "Riguarda": "SOC-0009 Mogliano",
+   "Com'era nei file di Elia": "Fondazione 1956 o 1969",
+   "Correzione / esito": "1956. \"1969\" è solo nel nome della società attuale (Mogliano Rugby 1969 S.S.D.).",
+   "Stato": "Fonte ufficiale",
+   "Fonte": "brochure \"In meta\" sul sito rugbymogliano.it (\"Club di Rugby dal 1956\"); Wikipedia EN \"Mogliano Rugby\""
+  },
+  {
+   "Tipo": "Chiarimento",
+   "Riguarda": "SOC-0006 Petrarca",
+   "Com'era nei file di Elia": "Impianto: Centro Memo Geremia (da confermare)",
+   "Correzione / esito": "Le partite casalinghe di Serie A Elite si giocano allo Stadio Plebiscito di Padova (anche le semifinali 2025/26). Il Centro Memo Geremia resta la sede/centro di allenamento (da confermare).",
+   "Stato": "Fonte secondaria attendibile",
+   "Fonte": "Corriere dello Sport, 10/05/2026 (semifinale Petrarca-Rovigo \"al Plebiscito\"); Wikipedia EN \"Stadio Plebiscito\""
+  },
+  {
+   "Tipo": "Chiarimento",
+   "Riguarda": "SOC-0011 Lyons",
+   "Com'era nei file di Elia": "Logo: l'intestazione è un'immagine composta",
+   "Correzione / esito": "File del logo sul sito ufficiale: https://www.rugbylyons.it/wp-content/uploads/2018/09/2023-New-LOGO-nero-1.png (versione bianca: https://www.rugbylyons.it/wp-content/uploads/2025/10/2023-New-LOGO-LYONS_bianco.png)",
+   "Stato": "Fonte ufficiale",
+   "Fonte": "rugbylyons.it, metadati e corpo della home, 16/12/2026"
+  },
+  {
+   "Tipo": "Da verificare",
+   "Riguarda": "SOC-0007 Viadana",
+   "Com'era nei file di Elia": "Rugby Viadana 1970 (Elite) + Rugby Viadana (Serie A)",
+   "Correzione / esito": "La prima squadra è gestita dal 2014 da Rugby Viadana 1970 S.r.l.; non trovato chi gestisce la squadra di Serie A \"Rugby Viadana\". Unione lasciata da verificare.",
+   "Stato": "Fonte secondaria attendibile",
+   "Fonte": "Wikipedia EN \"Rugby Viadana\""
+  },
+  {
+   "Tipo": "Da verificare",
+   "Riguarda": "Avezzano, L'Aquila, Scaligera",
+   "Com'era nei file di Elia": "Unioni dubbie dal foglio Leggimi",
+   "Correzione / esito": "Nessuna fonte trovata stasera: restano da verificare con il codice FIR delle società.",
+   "Stato": "—",
+   "Fonte": "—"
+  }
+ ]
+}

@@ -1,0 +1,551 @@
+[
+ {
+  "campionato": "F-A",
+  "slug": "girone-1-meritocratico",
+  "nome": "Girone 1 (meritocratico)",
+  "squadre": [
+   "SQ-0014-F1",
+   "SQ-0015-F1",
+   "SQ-0040-F2",
+   "SQ-0046-F1",
+   "SQ-0086-F1",
+   "SQ-0206-F1"
+  ]
+ },
+ {
+  "campionato": "F-A",
+  "slug": "girone-2",
+  "nome": "Girone 2",
+  "squadre": [
+   "SQ-0016-F1",
+   "SQ-0024-F1",
+   "SQ-0044-F1",
+   "SQ-0070-F1",
+   "SQ-0155-F1"
+  ]
+ },
+ {
+  "campionato": "F-A",
+  "slug": "girone-3",
+  "nome": "Girone 3",
+  "squadre": [
+   "SQ-0017-F1",
+   "SQ-0018-F1",
+   "SQ-0027-F1",
+   "SQ-0072-F1"
+  ]
+ },
+ {
+  "campionato": "F-A",
+  "slug": "girone-4",
+  "nome": "Girone 4",
+  "squadre": [
+   "SQ-0019-F1",
+   "SQ-0020-F1",
+   "SQ-0021-F1",
+   "SQ-0022-F1",
+   "SQ-0109-F1"
+  ]
+ },
+ {
+  "campionato": "F-ELITE",
+  "slug": "girone-unico",
+  "nome": "Girone unico",
+  "squadre": [
+   "SQ-0001-F1",
+   "SQ-0002-F1",
+   "SQ-0003-F1",
+   "SQ-0025-F1",
+   "SQ-0028-F1",
+   "SQ-0033-F1",
+   "SQ-0040-F1",
+   "SQ-0164-F1"
+  ]
+ },
+ {
+  "campionato": "M-A",
+  "slug": "girone-1-meritocratico",
+  "nome": "Girone 1 (meritocratico)",
+  "squadre": [
+   "SQ-0023-M1",
+   "SQ-0024-M1",
+   "SQ-0025-M1",
+   "SQ-0026-M1",
+   "SQ-0027-M1",
+   "SQ-0028-M1",
+   "SQ-0029-M1",
+   "SQ-0030-M1",
+   "SQ-0031-M1",
+   "SQ-0032-M1",
+   "SQ-0033-M1",
+   "SQ-0034-M1"
+  ]
+ },
+ {
+  "campionato": "M-A",
+  "slug": "girone-2",
+  "nome": "Girone 2",
+  "squadre": [
+   "SQ-0007-M2",
+   "SQ-0035-M1",
+   "SQ-0036-M1",
+   "SQ-0037-M1",
+   "SQ-0038-M1",
+   "SQ-0039-M1",
+   "SQ-0040-M1",
+   "SQ-0041-M1",
+   "SQ-0042-M1",
+   "SQ-0043-M1",
+   "SQ-0044-M1",
+   "SQ-0045-M1"
+  ]
+ },
+ {
+  "campionato": "M-A",
+  "slug": "girone-3",
+  "nome": "Girone 3",
+  "squadre": [
+   "SQ-0046-M1",
+   "SQ-0047-M1",
+   "SQ-0048-M1",
+   "SQ-0049-M1",
+   "SQ-0050-M1",
+   "SQ-0051-M1",
+   "SQ-0052-M1",
+   "SQ-0053-M1",
+   "SQ-0054-M1",
+   "SQ-0055-M1",
+   "SQ-0056-M1",
+   "SQ-0057-M1"
+  ]
+ },
+ {
+  "campionato": "M-A",
+  "slug": "girone-4",
+  "nome": "Girone 4",
+  "squadre": [
+   "SQ-0058-M1",
+   "SQ-0059-M1",
+   "SQ-0060-M1",
+   "SQ-0061-M1",
+   "SQ-0062-M1",
+   "SQ-0063-M1",
+   "SQ-0064-M1",
+   "SQ-0065-M1",
+   "SQ-0066-M1",
+   "SQ-0067-M1",
+   "SQ-0068-M1",
+   "SQ-0069-M1"
+  ]
+ },
+ {
+  "campionato": "M-B",
+  "slug": "girone-1",
+  "nome": "Girone 1",
+  "squadre": [
+   "SQ-0012-M2",
+   "SQ-0013-M2",
+   "SQ-0040-M2",
+   "SQ-0070-M1",
+   "SQ-0071-M1",
+   "SQ-0072-M1",
+   "SQ-0073-M1",
+   "SQ-0074-M1",
+   "SQ-0075-M1",
+   "SQ-0076-M1"
+  ]
+ },
+ {
+  "campionato": "M-B",
+  "slug": "girone-2",
+  "nome": "Girone 2",
+  "squadre": [
+   "SQ-0004-M2",
+   "SQ-0011-M2",
+   "SQ-0024-M2",
+   "SQ-0077-M1",
+   "SQ-0078-M1",
+   "SQ-0079-M1",
+   "SQ-0080-M1",
+   "SQ-0081-M1",
+   "SQ-0082-M1",
+   "SQ-0083-M1"
+  ]
+ },
+ {
+  "campionato": "M-B",
+  "slug": "girone-3",
+  "nome": "Girone 3",
+  "squadre": [
+   "SQ-0009-M2",
+   "SQ-0010-M2",
+   "SQ-0084-M1",
+   "SQ-0085-M1",
+   "SQ-0086-M1",
+   "SQ-0087-M1",
+   "SQ-0088-M1",
+   "SQ-0089-M1",
+   "SQ-0090-M1",
+   "SQ-0091-M1"
+  ]
+ },
+ {
+  "campionato": "M-B",
+  "slug": "girone-4",
+  "nome": "Girone 4",
+  "squadre": [
+   "SQ-0031-M2",
+   "SQ-0048-M2",
+   "SQ-0092-M1",
+   "SQ-0093-M1",
+   "SQ-0094-M1",
+   "SQ-0095-M1",
+   "SQ-0096-M1",
+   "SQ-0097-M1",
+   "SQ-0098-M1",
+   "SQ-0099-M1"
+  ]
+ },
+ {
+  "campionato": "M-B",
+  "slug": "girone-5",
+  "nome": "Girone 5",
+  "squadre": [
+   "SQ-0008-M2",
+   "SQ-0025-M2",
+   "SQ-0060-M2",
+   "SQ-0064-M2",
+   "SQ-0100-M1",
+   "SQ-0101-M1",
+   "SQ-0102-M1",
+   "SQ-0103-M1",
+   "SQ-0104-M1",
+   "SQ-0105-M1"
+  ]
+ },
+ {
+  "campionato": "M-B",
+  "slug": "girone-6",
+  "nome": "Girone 6",
+  "squadre": [
+   "SQ-0106-M1",
+   "SQ-0107-M1",
+   "SQ-0108-M1",
+   "SQ-0109-M1",
+   "SQ-0110-M1",
+   "SQ-0111-M1",
+   "SQ-0112-M1",
+   "SQ-0113-M1",
+   "SQ-0114-M1",
+   "SQ-0115-M1"
+  ]
+ },
+ {
+  "campionato": "M-C",
+  "slug": "area-veneto-fvg-girone-1-cr-veneto",
+  "nome": "Area Veneto-FVG - Girone 1 (CR Veneto)",
+  "squadre": [
+   "SQ-0053-M2",
+   "SQ-0088-M2",
+   "SQ-0116-M1",
+   "SQ-0117-M1",
+   "SQ-0118-M1",
+   "SQ-0119-M1",
+   "SQ-0120-M1",
+   "SQ-0121-M1",
+   "SQ-0122-M1"
+  ]
+ },
+ {
+  "campionato": "M-C",
+  "slug": "area-veneto-fvg-girone-2-cr-veneto",
+  "nome": "Area Veneto-FVG - Girone 2 (CR Veneto)",
+  "squadre": [
+   "SQ-0056-M2",
+   "SQ-0123-M1",
+   "SQ-0124-M1",
+   "SQ-0125-M1",
+   "SQ-0126-M1",
+   "SQ-0127-M1"
+  ]
+ },
+ {
+  "campionato": "M-C",
+  "slug": "area-veneto-fvg-girone-3-cr-fvg",
+  "nome": "Area Veneto-FVG - Girone 3 (CR FVG)",
+  "squadre": [
+   "SQ-0051-M2",
+   "SQ-0052-M2",
+   "SQ-0057-M2",
+   "SQ-0128-M1",
+   "SQ-0129-M1",
+   "SQ-0130-M1",
+   "SQ-0131-M1",
+   "SQ-0132-M1"
+  ]
+ },
+ {
+  "campionato": "M-C",
+  "slug": "campania-molise-calabria-prima-fase",
+  "nome": "Campania-Molise-Calabria - Prima fase",
+  "squadre": [
+   "SQ-0168-M1",
+   "SQ-0169-M1",
+   "SQ-0170-M1",
+   "SQ-0171-M1",
+   "SQ-0172-M1",
+   "SQ-0173-M1"
+  ]
+ },
+ {
+  "campionato": "M-C",
+  "slug": "emilia-romagna-girone-promozione-2a-fase",
+  "nome": "Emilia-Romagna - Girone Promozione (2a fase)",
+  "squadre": [
+   "SQ-0035-M2",
+   "SQ-0148-M1",
+   "SQ-0149-M1",
+   "SQ-0150-M1",
+   "SQ-0151-M1",
+   "SQ-0152-M1"
+  ]
+ },
+ {
+  "campionato": "M-C",
+  "slug": "emilia-romagna-girone-regionale-2a-fase",
+  "nome": "Emilia-Romagna - Girone Regionale (2a fase)",
+  "squadre": [
+   "SQ-0046-M2",
+   "SQ-0047-M2",
+   "SQ-0153-M1",
+   "SQ-0154-M1",
+   "SQ-0155-M1",
+   "SQ-0156-M1",
+   "SQ-0157-M1",
+   "SQ-0158-M1"
+  ]
+ },
+ {
+  "campionato": "M-C",
+  "slug": "girone-non-indicato-dalla-fonte",
+  "nome": "Girone non indicato dalla fonte",
+  "squadre": [
+   "SQ-0059-M3",
+   "SQ-0220-M1",
+   "SQ-0221-M1",
+   "SQ-0222-M1"
+  ]
+ },
+ {
+  "campionato": "M-C",
+  "slug": "girone-umbro-marchigiano",
+  "nome": "Girone umbro-marchigiano",
+  "squadre": [
+   "SQ-0059-M2",
+   "SQ-0218-M1",
+   "SQ-0219-M1"
+  ]
+ },
+ {
+  "campionato": "M-C",
+  "slug": "lazio-abruzzo-fase-qualificazione-girone-nord",
+  "nome": "Lazio-Abruzzo - Fase qualificazione Girone Nord",
+  "squadre": [
+   "SQ-0023-M2",
+   "SQ-0063-M2",
+   "SQ-0067-M2",
+   "SQ-0133-M1",
+   "SQ-0134-M1",
+   "SQ-0135-M1",
+   "SQ-0136-M1",
+   "SQ-0137-M1",
+   "SQ-0138-M1"
+  ]
+ },
+ {
+  "campionato": "M-C",
+  "slug": "lazio-abruzzo-fase-qualificazione-girone-sud",
+  "nome": "Lazio-Abruzzo - Fase qualificazione Girone Sud",
+  "squadre": [
+   "SQ-0103-M2",
+   "SQ-0139-M1",
+   "SQ-0140-M1",
+   "SQ-0141-M1",
+   "SQ-0142-M1",
+   "SQ-0143-M1",
+   "SQ-0144-M1",
+   "SQ-0145-M1",
+   "SQ-0146-M1",
+   "SQ-0147-M1"
+  ]
+ },
+ {
+  "campionato": "M-C",
+  "slug": "liguria-girone-1-unico",
+  "nome": "Liguria - Girone 1 (unico)",
+  "squadre": [
+   "SQ-0044-M2",
+   "SQ-0195-M1",
+   "SQ-0196-M1",
+   "SQ-0197-M1",
+   "SQ-0198-M1",
+   "SQ-0199-M1",
+   "SQ-0200-M1",
+   "SQ-0201-M1"
+  ]
+ },
+ {
+  "campionato": "M-C",
+  "slug": "lombardia-regular-season-territoriale-girone-1",
+  "nome": "Lombardia - Regular season territoriale Girone 1",
+  "squadre": [
+   "SQ-0036-M2",
+   "SQ-0037-M2",
+   "SQ-0080-M2",
+   "SQ-0083-M2",
+   "SQ-0178-M1",
+   "SQ-0179-M1",
+   "SQ-0180-M1",
+   "SQ-0181-M1",
+   "SQ-0182-M1"
+  ]
+ },
+ {
+  "campionato": "M-C",
+  "slug": "lombardia-regular-season-territoriale-girone-2",
+  "nome": "Lombardia - Regular season territoriale Girone 2",
+  "squadre": [
+   "SQ-0038-M2",
+   "SQ-0074-M2",
+   "SQ-0183-M1",
+   "SQ-0184-M1",
+   "SQ-0185-M1",
+   "SQ-0186-M1",
+   "SQ-0187-M1",
+   "SQ-0188-M1",
+   "SQ-0189-M1"
+  ]
+ },
+ {
+  "campionato": "M-C",
+  "slug": "lombardia-regular-season-territoriale-girone-3",
+  "nome": "Lombardia - Regular season territoriale Girone 3",
+  "squadre": [
+   "SQ-0026-M2",
+   "SQ-0039-M2",
+   "SQ-0041-M2",
+   "SQ-0073-M2",
+   "SQ-0190-M1",
+   "SQ-0191-M1",
+   "SQ-0192-M1",
+   "SQ-0193-M1",
+   "SQ-0194-M1"
+  ]
+ },
+ {
+  "campionato": "M-C",
+  "slug": "piemonte-i-fase-girone-1",
+  "nome": "Piemonte - I fase Girone 1",
+  "squadre": [
+   "SQ-0028-M2",
+   "SQ-0071-M2",
+   "SQ-0159-M1",
+   "SQ-0160-M1",
+   "SQ-0161-M1",
+   "SQ-0162-M1"
+  ]
+ },
+ {
+  "campionato": "M-C",
+  "slug": "piemonte-i-fase-girone-2",
+  "nome": "Piemonte - I fase Girone 2",
+  "squadre": [
+   "SQ-0029-M2",
+   "SQ-0163-M1",
+   "SQ-0164-M1",
+   "SQ-0165-M1",
+   "SQ-0166-M1",
+   "SQ-0167-M1"
+  ]
+ },
+ {
+  "campionato": "M-C",
+  "slug": "puglia-calabria-1a-fase",
+  "nome": "Puglia-Calabria - 1a fase",
+  "squadre": [
+   "SQ-0109-M2",
+   "SQ-0174-M1",
+   "SQ-0175-M1",
+   "SQ-0176-M1",
+   "SQ-0177-M1"
+  ]
+ },
+ {
+  "campionato": "M-C",
+  "slug": "sardegna-campionato-regionale-girone-unico",
+  "nome": "Sardegna - Campionato regionale (girone unico?)",
+  "squadre": [
+   "SQ-0032-M2",
+   "SQ-0101-M2",
+   "SQ-0215-M1",
+   "SQ-0216-M1",
+   "SQ-0217-M1"
+  ]
+ },
+ {
+  "campionato": "M-C",
+  "slug": "toscana-fase-di-qualificazione-girone-1",
+  "nome": "Toscana - Fase di qualificazione Girone 1",
+  "squadre": [
+   "SQ-0030-M2",
+   "SQ-0099-M2",
+   "SQ-0202-M1",
+   "SQ-0203-M1",
+   "SQ-0204-M1"
+  ]
+ },
+ {
+  "campionato": "M-C",
+  "slug": "toscana-fase-di-qualificazione-girone-2",
+  "nome": "Toscana - Fase di qualificazione Girone 2",
+  "squadre": [
+   "SQ-0048-M3",
+   "SQ-0205-M1",
+   "SQ-0206-M1",
+   "SQ-0207-M1",
+   "SQ-0208-M1"
+  ]
+ },
+ {
+  "campionato": "M-C",
+  "slug": "triveneto-serie-c-territoriale-trofeo-delle-venezie",
+  "nome": "Triveneto - Serie C Territoriale (Trofeo delle Venezie)",
+  "squadre": [
+   "SQ-0084-M2",
+   "SQ-0128-M2",
+   "SQ-0209-M1",
+   "SQ-0210-M1",
+   "SQ-0211-M1",
+   "SQ-0212-M1",
+   "SQ-0213-M1",
+   "SQ-0214-M1"
+  ]
+ },
+ {
+  "campionato": "M-ELITE",
+  "slug": "girone-unico",
+  "nome": "Girone unico",
+  "squadre": [
+   "SQ-0004-M1",
+   "SQ-0005-M1",
+   "SQ-0006-M1",
+   "SQ-0007-M1",
+   "SQ-0008-M1",
+   "SQ-0009-M1",
+   "SQ-0010-M1",
+   "SQ-0011-M1",
+   "SQ-0012-M1",
+   "SQ-0013-M1"
+  ]
+ }
+]

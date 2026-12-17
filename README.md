@@ -1,15 +1,37 @@
-# rovigogo-data
+# TransferMarket Rugby – portale (Fase 3)
 
-Prezzi aggiornati ogni giorno da una squadra di agenti AI per **RovigoGo** (calcolatore costi di viaggio).
-Nessuna API key: gli agenti lavorano nel cloud, interrogano le fonti pubbliche ufficiali e pubblicano qui file JSON
-che la pagina HTML legge direttamente.
+Portale sul rugby italiano seniores, maschile e femminile. Stack approvato il 16/12/2026:
+Next.js + TypeScript + Tailwind, PostgreSQL su Supabase (dalla prossima iterazione), script Python per i dati, hosting Vercel.
 
-- `data/fuel.json` – carburanti (Italia: media nazionale SISEN e prezzi locali MIMIT; estero: Spagna, Austria, Francia)
-- `data/trains.json` – calendario prezzi Trenitalia da Rovigo, prossimi 8 weekend
-- `data/flights.json` – voli da Venezia, Treviso e Bologna (Ryanair + ricerca web verificata)
-- `data/flights-trend.json` e `data/flights-history.json` – andamento dei prezzi dei voli (cali, minimi)
-- `data/tolls.json` – pedaggi esatti da Rovigo e vignette estere, verificati sulle pagine ufficiali
-- `data/status.json` – stato della squadra, freschezza dei dati e anomalie
+## Avvio
 
-Regole e istruzioni degli agenti: [AGENTS.md](AGENTS.md), cartella `agents/` e orari in [agents/PIANIFICAZIONE.md](agents/PIANIFICAZIONE.md).
-I prezzi sono informativi: verifica sempre sul sito del vettore prima di acquistare.
+```bash
+npm install
+npm run dev        # http://localhost:3000
+npm run build      # sito statico completo nella cartella out/
+```
+
+## Dati
+
+I dati arrivano dai Google Sheet delle Fasi 1 e 2 (cartella Drive "PROGETTO MATTE + ELIO"),
+esportati in `.xlsx` nella cartella `fonti-xlsx/`. Per aggiornarli:
+
+1. riesportare i fogli in `fonti-xlsx/` con gli stessi nomi;
+2. `npm run import-dati` (rigenera i JSON in `data/`);
+3. `npm run build`.
+
+Lo script `scripts/import_sheets.py` non inventa nulla: i campi vuoti diventano "Dato non reperito",
+ogni dato porta stato di verifica e fonte, e applica le correzioni del foglio "Correzioni e verifiche".
+
+## Struttura
+
+- `app/` pagine: home, campionati, gironi, squadre, società, giocatori, partite, classifiche, statistiche, ricerca, fonti, copertura
+- `components/` elementi comuni (logo con segnaposto, badge dello stato del dato, tabelle)
+- `lib/data.ts` accesso ai dati: è l'unico punto da cambiare quando i dati passeranno su Supabase
+- `data/` JSON generati, `fonti-xlsx/` esportazioni dei fogli
+
+## Regole rispettate
+
+- Loghi solo dal sito ufficiale della società; se mancano o non si caricano, "Logo ufficiale non reperito".
+- Rose, calendari, risultati, classifiche e statistiche non ancora raccolti: le pagine lo dicono esplicitamente.
+- I valori di mercato, quando ci saranno, saranno etichettati "Stima del portale".

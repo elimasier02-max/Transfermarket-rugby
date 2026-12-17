@@ -1,0 +1,176 @@
+[
+ {
+  "tipo": "Federazione",
+  "nome": "Federazione Italiana Rugby",
+  "url": "https://www.federugby.it/",
+  "uso": "Comunicati, formule, calendari nazionali"
+ },
+ {
+  "tipo": "Federazione",
+  "nome": "Comunicato FIR 28/07/2026 - formule e composizione campionati 26/27",
+  "url": "https://www.federugby.it/comunicato-stampa-del-consiglio-federale-fir-di-lunedi-27-luglio/",
+  "uso": "Composizione Elite, A, B, femminili"
+ },
+ {
+  "tipo": "Federazione",
+  "nome": "Circolare Informativa FIR 2026/27",
+  "url": "https://www.federugby.it/wp-content/uploads/C.I.-2026-27-def.pdf",
+  "uso": "Regolamenti campionati, regole di formazione giocatori"
+ },
+ {
+  "tipo": "Federazione",
+  "nome": "Comunicato Federale n.1 2026/27 (Settore Tecnico)",
+  "url": "https://www.federugby.it/wp-content/uploads/COMUNICATO-FEDERALE-N.1-2026-2027-SETTORE-TECNICO.pdf",
+  "uso": "Da leggere in Fase 2"
+ },
+ {
+  "tipo": "Federazione",
+  "nome": "FIR - calendario Serie A Elite Femminile 2026/27",
+  "url": "https://www.federugby.it/serie-a-elite-femminile-il-calendario-2026-27/",
+  "uso": "Calendari (Fase 2)"
+ },
+ {
+  "tipo": "Comitato regionale",
+  "nome": "CR Veneto",
+  "url": "https://www.crvenetorugby.it/",
+  "uso": "Serie C Veneto-FVG"
+ },
+ {
+  "tipo": "Comitato regionale",
+  "nome": "CR Lazio",
+  "url": "https://lazio.federugby.it/campionati/serie-c/news-serie-c.html",
+  "uso": "Serie C Lazio-Abruzzo"
+ },
+ {
+  "tipo": "Comitato regionale",
+  "nome": "CR Lombardia",
+  "url": "https://lombardia.federugby.it/campionati/serie-c-campionati.html",
+  "uso": "Serie C Lombardia"
+ },
+ {
+  "tipo": "Comitato regionale",
+  "nome": "CR Emilia-Romagna",
+  "url": "https://emiliaromagnarugby.it/",
+  "uso": "Serie C Emilia-Romagna"
+ },
+ {
+  "tipo": "Comitato regionale",
+  "nome": "CR Piemonte",
+  "url": "https://www.rugbypiemonte.it/",
+  "uso": "Serie C Piemonte"
+ },
+ {
+  "tipo": "Comitato regionale",
+  "nome": "CR Liguria",
+  "url": "https://liguria.federugby.it/campionati/serie-c/girone-1.html",
+  "uso": "Serie C Liguria"
+ },
+ {
+  "tipo": "Comitato regionale",
+  "nome": "CR Campania",
+  "url": "https://www.federugbycampania.it/",
+  "uso": "Serie C Campania"
+ },
+ {
+  "tipo": "Comitato regionale",
+  "nome": "CR Puglia",
+  "url": "https://puglia.federugby.it/",
+  "uso": "Serie C Puglia-Calabria"
+ },
+ {
+  "tipo": "Comitato regionale",
+  "nome": "CR Toscana",
+  "url": "https://www.rugbytoscana.it/",
+  "uso": "Serie C Toscana"
+ },
+ {
+  "tipo": "Comitato regionale",
+  "nome": "CR Sicilia",
+  "url": "https://www.sicilia.federugby.it/",
+  "uso": "Serie C Sicilia"
+ },
+ {
+  "tipo": "Comitato regionale",
+  "nome": "CR Sardegna",
+  "url": "http://www.rugbysardo.it/",
+  "uso": "Serie C Sardegna"
+ },
+ {
+  "tipo": "Testata",
+  "nome": "OnRugby",
+  "url": "https://www.onrugby.it/",
+  "uso": "Notizie, classifiche Serie B"
+ },
+ {
+  "tipo": "Testata",
+  "nome": "Rugbymeet",
+  "url": "https://www.rugbymeet.com/",
+  "uso": "Composizioni, risultati, interviste procuratori"
+ },
+ {
+  "tipo": "Testata",
+  "nome": "Allrugby",
+  "url": "https://www.allrugby.it/",
+  "uso": "Calendari, notizie"
+ },
+ {
+  "tipo": "Forum",
+  "nome": "forum.rugby.it",
+  "url": "https://forum.rugby.it/",
+  "uso": "Segnalazioni su Serie C e categorie minori"
+ },
+ {
+  "tipo": "Registro",
+  "nome": "Registro nazionale agenti sportivi (CONI / Dipartimento Sport)",
+  "url": "https://www.coni.it/",
+  "uso": "Verifica procuratori abilitati"
+ },
+ {
+  "tipo": "Comitato regionale",
+  "nome": "CR Lombardia - Comunicato 1 Serie C (14/09/2026)",
+  "url": "https://lombardia.federugby.it/campionati-2/serie-c-campionati.html?download=3505:comunicato-serie-c",
+  "uso": "Gironi Serie C Lombardia"
+ },
+ {
+  "tipo": "Comitato regionale",
+  "nome": "CR Liguria - Struttura Serie C 2026/27",
+  "url": "https://liguria.federugby.it/attachments/article/1450/Struttura%20Campionato%20Serie%20C%20Liguria-Piemonte.pdf",
+  "uso": "Girone Serie C Liguria"
+ },
+ {
+  "tipo": "Comitato regionale",
+  "nome": "CR Liguria - Calendario Serie C 2026/27",
+  "url": "https://liguria.federugby.it/attachments/article/1450/Calendario%20Serie%20C%20Liguria-Piemonte.pdf",
+  "uso": "Calendario (Fase 2)"
+ },
+ {
+  "tipo": "Comitato regionale",
+  "nome": "CR Toscana - Comunicati GST Serie C 2026/27",
+  "url": "https://www.rugbytoscana.it/category/classifiche/serie-c-toscana/",
+  "uso": "Risultati e classifiche (Fase 2)"
+ },
+ {
+  "tipo": "Comitato regionale",
+  "nome": "CR Veneto - risultati e classifiche 13/12/2026",
+  "url": "https://www.crvenetorugby.it/crv/2026/12/13/rugby-triveneto-i-risultati-del-weekend-rugby-altovicentino-belluno-e-pasian-di-prato-al-comando-della-serie-c-promozione/",
+  "uso": "Gironi, risultati, classifiche Triveneto"
+ },
+ {
+  "tipo": "Federazione",
+  "nome": "Comunicato Federale n.1 2026/27",
+  "url": "https://www.federugby.it/wp-content/uploads/COMUNICATO-FEDERALE-N.1-2026-2027-SETTORE-TECNICO.pdf",
+  "uso": "Femminile minore, accorpamenti Serie C"
+ },
+ {
+  "tipo": "Comitato regionale",
+  "nome": "CR Sicilia",
+  "url": "https://crsiciliarugby.it/",
+  "uso": "Serie C Sicilia (dati 2026/27 non ancora pubblicati)"
+ },
+ {
+  "tipo": "Società",
+  "nome": "ASD Amatori Rugby Capoterra - news Serie C",
+  "url": "https://rugbycapoterra.it/news/serie-c/",
+  "uso": "Serie C Sardegna (fonte secondaria)"
+ }
+]
